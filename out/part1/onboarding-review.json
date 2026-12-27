@@ -1,0 +1,1961 @@
+{
+ "file": "onboarding-review.pdf",
+ "analyzer": "prebuilt-layout",
+ "seconds": 5.1,
+ "warnings": [],
+ "content": {
+  "path": "input1",
+  "markdown": "# Merchant Onboarding Review\n\n\n## Applicant: Bluefin Travel LLC Reviewed by Dana Whitfield (dana.whitfield@example.com, 302-555-0142) on March 9, 2026.\n\n\n### Documents received\n\n\n<table>\n<tr>\n<th>Document</th>\n<th>Received</th>\n<th>Status</th>\n</tr>\n<tr>\n<td>Certificate of incorporation</td>\n<td>March 2, 2026</td>\n<td>Accepted</td>\n</tr>\n<tr>\n<td>Proof of address</td>\n<td>March 2, 2026</td>\n<td>Accepted</td>\n</tr>\n<tr>\n<td>Owner identification</td>\n<td>March 6, 2026</td>\n<td>Expired</td>\n</tr>\n</table>\n\n\nThe applicant sells package holidays. Customers pay on average 74 days before travel, so NovaPay\ncarries refund risk for that time.\n\n<!-- PageFooter: NovaPay internal -->\n<!-- PageNumber: Page 1 -->\n<!-- PageBreak -->\n\n\n## Decision\n\nApprove with a 10% rolling reserve, once a valid owner ID is received.\n\n\n## Next steps\n\n1\\. Request a current passport or driving licence for owner Elena Marsh.\n\n2\\. Confirm the reserve in the merchant agreement.\n\n3\\. Review chargebacks after 90 days.\n\n<!-- PageFooter: NovaPay internal -->\n<!-- PageNumber: Page 2 -->\n",
+  "kind": "document",
+  "startPageNumber": 1,
+  "endPageNumber": 2,
+  "unit": "inch",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": 0,
+    "width": 8.5,
+    "height": 11,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 729
+     }
+    ],
+    "words": [
+     {
+      "content": "Merchant",
+      "span": {
+       "offset": 2,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.4778,1.1199,3.5977,1.1191,3.5976,1.3908,2.4778,1.3822)"
+     },
+     {
+      "content": "Onboarding",
+      "span": {
+       "offset": 11,
+       "length": 10
+      },
+      "confidence": 0.997,
+      "source": "D(1,3.6564,1.1191,5.0607,1.1213,5.0607,1.3949,3.6564,1.3913)"
+     },
+     {
+      "content": "Review",
+      "span": {
+       "offset": 22,
+       "length": 6
+      },
+      "confidence": 0.997,
+      "source": "D(1,5.1511,1.1216,6.0181,1.1244,6.0181,1.3939,5.151,1.3948)"
+     },
+     {
+      "content": "Applicant",
+      "span": {
+       "offset": 34,
+       "length": 9
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.0677,1.5794,1.959,1.579,1.959,1.796,1.0677,1.8022)"
+     },
+     {
+      "content": ":",
+      "span": {
+       "offset": 43,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.9662,1.579,2.009,1.579,2.0089,1.7957,1.9662,1.796)"
+     },
+     {
+      "content": "Bluefin",
+      "span": {
+       "offset": 45,
+       "length": 7
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.0838,1.5788,2.7292,1.5775,2.7292,1.791,2.0838,1.7952)"
+     },
+     {
+      "content": "Travel",
+      "span": {
+       "offset": 53,
+       "length": 6
+      },
+      "confidence": 0.996,
+      "source": "D(1,2.7898,1.5774,3.3602,1.5755,3.3602,1.7872,2.7898,1.7906)"
+     },
+     {
+      "content": "LLC",
+      "span": {
+       "offset": 60,
+       "length": 3
+      },
+      "confidence": 0.997,
+      "source": "D(1,3.4315,1.5753,3.8059,1.5739,3.8059,1.7845,3.4315,1.7867)"
+     },
+     {
+      "content": "Reviewed",
+      "span": {
+       "offset": 64,
+       "length": 8
+      },
+      "confidence": 0.984,
+      "source": "D(1,1.0718,1.8939,1.6777,1.8926,1.6777,2.0715,1.0718,2.072)"
+     },
+     {
+      "content": "by",
+      "span": {
+       "offset": 73,
+       "length": 2
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.7282,1.8925,1.8767,1.8922,1.8767,2.0713,1.7282,2.0714)"
+     },
+     {
+      "content": "Dana",
+      "span": {
+       "offset": 76,
+       "length": 4
+      },
+      "confidence": 0.996,
+      "source": "D(1,1.9182,1.8921,2.239,1.8914,2.239,2.071,1.9182,2.0713)"
+     },
+     {
+      "content": "Whitfield",
+      "span": {
+       "offset": 81,
+       "length": 9
+      },
+      "confidence": 0.987,
+      "source": "D(1,2.2776,1.8913,2.8032,1.8902,2.8032,2.0705,2.2776,2.0709)"
+     },
+     {
+      "content": "(",
+      "span": {
+       "offset": 91,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.8567,1.89,2.8983,1.8899,2.8983,2.0704,2.8567,2.0704)"
+     },
+     {
+      "content": "dana.whitfield@example.com",
+      "span": {
+       "offset": 92,
+       "length": 26
+      },
+      "confidence": 0.531,
+      "source": "D(1,2.8983,1.8899,4.7009,1.8886,4.7009,2.068,2.8983,2.0704)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 118,
+       "length": 1
+      },
+      "confidence": 0.992,
+      "source": "D(1,4.7069,1.8886,4.7366,1.8886,4.7366,2.0679,4.7069,2.068)"
+     },
+     {
+      "content": "302-555-0142",
+      "span": {
+       "offset": 120,
+       "length": 12
+      },
+      "confidence": 0.919,
+      "source": "D(1,4.79,1.8886,5.6542,1.8891,5.6542,2.0663,4.79,2.0678)"
+     },
+     {
+      "content": ")",
+      "span": {
+       "offset": 132,
+       "length": 1
+      },
+      "confidence": 0.991,
+      "source": "D(1,5.6572,1.8891,5.7018,1.8892,5.7018,2.0662,5.6572,2.0663)"
+     },
+     {
+      "content": "on",
+      "span": {
+       "offset": 134,
+       "length": 2
+      },
+      "confidence": 0.99,
+      "source": "D(1,5.7404,1.8892,5.8918,1.8893,5.8918,2.0658,5.7404,2.0661)"
+     },
+     {
+      "content": "March",
+      "span": {
+       "offset": 137,
+       "length": 5
+      },
+      "confidence": 0.955,
+      "source": "D(1,5.9334,1.8894,6.3135,1.8897,6.3135,2.065,5.9334,2.0658)"
+     },
+     {
+      "content": "9",
+      "span": {
+       "offset": 143,
+       "length": 1
+      },
+      "confidence": 0.876,
+      "source": "D(1,6.3581,1.8898,6.4323,1.8898,6.4323,2.0648,6.3581,2.065)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 144,
+       "length": 1
+      },
+      "confidence": 0.912,
+      "source": "D(1,6.4383,1.8898,6.468,1.8898,6.468,2.0648,6.4383,2.0648)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 146,
+       "length": 4
+      },
+      "confidence": 0.867,
+      "source": "D(1,6.5125,1.8899,6.8154,1.8902,6.8154,2.0641,6.5125,2.0647)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 150,
+       "length": 1
+      },
+      "confidence": 0.972,
+      "source": "D(1,6.8243,1.8902,6.8689,1.8902,6.8689,2.064,6.8243,2.0641)"
+     },
+     {
+      "content": "Documents",
+      "span": {
+       "offset": 158,
+       "length": 9
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.0708,2.3926,2.1279,2.392,2.1279,2.5884,1.0708,2.5886)"
+     },
+     {
+      "content": "received",
+      "span": {
+       "offset": 168,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.1895,2.3919,2.9904,2.3913,2.9904,2.5891,2.1895,2.5884)"
+     },
+     {
+      "content": "Document",
+      "span": {
+       "offset": 196,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.4059,2.7505,2.0617,2.7517,2.0617,2.8972,1.4059,2.8954)"
+     },
+     {
+      "content": "Received",
+      "span": {
+       "offset": 214,
+       "length": 8
+      },
+      "confidence": 0.993,
+      "source": "D(1,4.1836,2.7457,4.7812,2.7453,4.7812,2.8946,4.1836,2.8947)"
+     },
+     {
+      "content": "Status",
+      "span": {
+       "offset": 232,
+       "length": 6
+      },
+      "confidence": 0.996,
+      "source": "D(1,6.6738,2.7488,7.0847,2.752,7.0847,2.8969,6.6738,2.8922)"
+     },
+     {
+      "content": "Certificate",
+      "span": {
+       "offset": 259,
+       "length": 11
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.4059,2.9948,2.0392,2.9942,2.0392,3.156,1.4059,3.1555)"
+     },
+     {
+      "content": "of",
+      "span": {
+       "offset": 271,
+       "length": 2
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.0742,2.9942,2.2009,2.9944,2.2009,3.1562,2.0742,3.156)"
+     },
+     {
+      "content": "incorporation",
+      "span": {
+       "offset": 274,
+       "length": 13
+      },
+      "confidence": 0.994,
+      "source": "D(1,2.2305,2.9945,3.0443,2.9972,3.0443,3.158,2.2305,3.1563)"
+     },
+     {
+      "content": "March",
+      "span": {
+       "offset": 297,
+       "length": 5
+      },
+      "confidence": 0.99,
+      "source": "D(1,4.1794,2.997,4.5668,2.9956,4.5668,3.1513,4.1794,3.1527)"
+     },
+     {
+      "content": "2",
+      "span": {
+       "offset": 303,
+       "length": 1
+      },
+      "confidence": 0.967,
+      "source": "D(1,4.6003,2.9955,4.6804,2.9953,4.6804,3.1511,4.6003,3.1513)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 304,
+       "length": 1
+      },
+      "confidence": 0.969,
+      "source": "D(1,4.683,2.9953,4.714,2.9953,4.714,3.151,4.683,3.1511)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 306,
+       "length": 4
+      },
+      "confidence": 0.979,
+      "source": "D(1,4.7579,2.9952,5.0884,2.9952,5.0884,3.151,4.7579,3.151)"
+     },
+     {
+      "content": "Accepted",
+      "span": {
+       "offset": 320,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.4871,2.9944,7.0889,2.9941,7.0889,3.1538,6.4871,3.1555)"
+     },
+     {
+      "content": "Proof",
+      "span": {
+       "offset": 349,
+       "length": 5
+      },
+      "confidence": 0.993,
+      "source": "D(1,1.4028,3.2435,1.7538,3.2501,1.7551,3.4045,1.4049,3.3952)"
+     },
+     {
+      "content": "of",
+      "span": {
+       "offset": 355,
+       "length": 2
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.7762,3.2503,1.9056,3.2518,1.9067,3.4057,1.7775,3.4047)"
+     },
+     {
+      "content": "address",
+      "span": {
+       "offset": 358,
+       "length": 7
+      },
+      "confidence": 0.993,
+      "source": "D(1,1.933,3.2521,2.4384,3.255,2.4384,3.4033,1.934,3.4059)"
+     },
+     {
+      "content": "March",
+      "span": {
+       "offset": 375,
+       "length": 5
+      },
+      "confidence": 0.99,
+      "source": "D(1,4.1794,3.2496,4.5668,3.2522,4.5668,3.408,4.1794,3.4054)"
+     },
+     {
+      "content": "2",
+      "span": {
+       "offset": 381,
+       "length": 1
+      },
+      "confidence": 0.966,
+      "source": "D(1,4.6003,3.2522,4.6804,3.2521,4.6804,3.4079,4.6003,3.408)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 382,
+       "length": 1
+      },
+      "confidence": 0.97,
+      "source": "D(1,4.683,3.2521,4.714,3.2521,4.714,3.4079,4.683,3.4079)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 384,
+       "length": 4
+      },
+      "confidence": 0.979,
+      "source": "D(1,4.7579,3.2521,5.0884,3.2489,5.0884,3.4047,4.7579,3.4078)"
+     },
+     {
+      "content": "Accepted",
+      "span": {
+       "offset": 398,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.4871,3.2498,7.0889,3.2556,7.0889,3.4136,6.4871,3.4099)"
+     },
+     {
+      "content": "Owner",
+      "span": {
+       "offset": 427,
+       "length": 5
+      },
+      "confidence": 0.996,
+      "source": "D(1,1.4059,3.502,1.8238,3.502,1.8238,3.6523,1.4059,3.6511)"
+     },
+     {
+      "content": "identification",
+      "span": {
+       "offset": 433,
+       "length": 14
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.8611,3.502,2.6396,3.502,2.6396,3.652,1.8611,3.6523)"
+     },
+     {
+      "content": "March",
+      "span": {
+       "offset": 457,
+       "length": 5
+      },
+      "confidence": 0.987,
+      "source": "D(1,4.1794,3.4993,4.5668,3.4993,4.5668,3.655,4.1794,3.655)"
+     },
+     {
+      "content": "6",
+      "span": {
+       "offset": 463,
+       "length": 1
+      },
+      "confidence": 0.958,
+      "source": "D(1,4.6029,3.4993,4.6778,3.4993,4.6778,3.655,4.6029,3.655)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 464,
+       "length": 1
+      },
+      "confidence": 0.964,
+      "source": "D(1,4.683,3.4993,4.714,3.4993,4.714,3.655,4.683,3.655)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 466,
+       "length": 4
+      },
+      "confidence": 0.965,
+      "source": "D(1,4.7553,3.4993,5.0884,3.4993,5.0884,3.655,4.7553,3.655)"
+     },
+     {
+      "content": "Expired",
+      "span": {
+       "offset": 480,
+       "length": 7
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.595,3.4993,7.0889,3.5005,7.0889,3.655,6.595,3.6557)"
+     },
+     {
+      "content": "The",
+      "span": {
+       "offset": 510,
+       "length": 3
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.0698,3.9213,1.3117,3.922,1.3117,4.0981,1.0698,4.0971)"
+     },
+     {
+      "content": "applicant",
+      "span": {
+       "offset": 514,
+       "length": 9
+      },
+      "confidence": 0.993,
+      "source": "D(1,1.3531,3.9222,1.9137,3.924,1.9137,4.1007,1.353,4.0983)"
+     },
+     {
+      "content": "sells",
+      "span": {
+       "offset": 524,
+       "length": 5
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.9521,3.9241,2.2236,3.925,2.2236,4.102,1.9521,4.1008)"
+     },
+     {
+      "content": "package",
+      "span": {
+       "offset": 530,
+       "length": 7
+      },
+      "confidence": 0.996,
+      "source": "D(1,2.2678,3.9251,2.7842,3.9268,2.7842,4.1044,2.2678,4.1022)"
+     },
+     {
+      "content": "holidays",
+      "span": {
+       "offset": 538,
+       "length": 8
+      },
+      "confidence": 0.523,
+      "source": "D(1,2.8315,3.9269,3.3361,3.928,3.3361,4.106,2.8315,4.1046)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 546,
+       "length": 1
+      },
+      "confidence": 0.917,
+      "source": "D(1,3.3449,3.928,3.3744,3.928,3.3744,4.106,3.3449,4.106)"
+     },
+     {
+      "content": "Customers",
+      "span": {
+       "offset": 548,
+       "length": 9
+      },
+      "confidence": 0.495,
+      "source": "D(1,3.4128,3.928,4.0826,3.9284,4.0826,4.1066,3.4128,4.1061)"
+     },
+     {
+      "content": "pay",
+      "span": {
+       "offset": 558,
+       "length": 3
+      },
+      "confidence": 0.982,
+      "source": "D(1,4.124,3.9284,4.3482,3.9286,4.3482,4.1069,4.124,4.1067)"
+     },
+     {
+      "content": "on",
+      "span": {
+       "offset": 562,
+       "length": 2
+      },
+      "confidence": 0.951,
+      "source": "D(1,4.3836,3.9286,4.5341,3.9287,4.5341,4.107,4.3836,4.1069)"
+     },
+     {
+      "content": "average",
+      "span": {
+       "offset": 565,
+       "length": 7
+      },
+      "confidence": 0.846,
+      "source": "D(1,4.5784,3.9287,5.0771,3.929,5.0771,4.1075,4.5784,4.107)"
+     },
+     {
+      "content": "74",
+      "span": {
+       "offset": 573,
+       "length": 2
+      },
+      "confidence": 0.876,
+      "source": "D(1,5.1184,3.929,5.2719,3.9289,5.2719,4.1074,5.1184,4.1075)"
+     },
+     {
+      "content": "days",
+      "span": {
+       "offset": 576,
+       "length": 4
+      },
+      "confidence": 0.896,
+      "source": "D(1,5.3102,3.9288,5.6024,3.9282,5.6024,4.1065,5.3102,4.1073)"
+     },
+     {
+      "content": "before",
+      "span": {
+       "offset": 581,
+       "length": 6
+      },
+      "confidence": 0.963,
+      "source": "D(1,5.6466,3.9281,6.0362,3.9273,6.0362,4.1054,5.6466,4.1064)"
+     },
+     {
+      "content": "travel",
+      "span": {
+       "offset": 588,
+       "length": 6
+      },
+      "confidence": 0.975,
+      "source": "D(1,6.0745,3.9272,6.4139,3.9265,6.4139,4.1045,6.0745,4.1053)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 594,
+       "length": 1
+      },
+      "confidence": 0.997,
+      "source": "D(1,6.4227,3.9265,6.4522,3.9264,6.4522,4.1044,6.4227,4.1045)"
+     },
+     {
+      "content": "so",
+      "span": {
+       "offset": 596,
+       "length": 2
+      },
+      "confidence": 0.969,
+      "source": "D(1,6.4995,3.9263,6.6411,3.926,6.6411,4.1039,6.4994,4.1043)"
+     },
+     {
+      "content": "NovaPay",
+      "span": {
+       "offset": 599,
+       "length": 7
+      },
+      "confidence": 0.844,
+      "source": "D(1,6.6824,3.926,7.2549,3.9248,7.2549,4.1024,6.6824,4.1038)"
+     },
+     {
+      "content": "carries",
+      "span": {
+       "offset": 607,
+       "length": 7
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.0718,4.1014,1.4903,4.1004,1.4911,4.2565,1.0729,4.2568)"
+     },
+     {
+      "content": "refund",
+      "span": {
+       "offset": 615,
+       "length": 6
+      },
+      "confidence": 0.993,
+      "source": "D(1,1.5347,4.1003,1.9165,4.0998,1.9171,4.2563,1.5355,4.2565)"
+     },
+     {
+      "content": "risk",
+      "span": {
+       "offset": 622,
+       "length": 4
+      },
+      "confidence": 0.984,
+      "source": "D(1,1.9688,4.0998,2.1833,4.0998,2.1837,4.2563,1.9694,4.2563)"
+     },
+     {
+      "content": "for",
+      "span": {
+       "offset": 627,
+       "length": 3
+      },
+      "confidence": 0.951,
+      "source": "D(1,2.2147,4.0998,2.3846,4.0999,2.385,4.2563,2.2151,4.2563)"
+     },
+     {
+      "content": "that",
+      "span": {
+       "offset": 631,
+       "length": 4
+      },
+      "confidence": 0.916,
+      "source": "D(1,2.416,4.1,2.6566,4.1006,2.6568,4.2564,2.4163,4.2563)"
+     },
+     {
+      "content": "time",
+      "span": {
+       "offset": 636,
+       "length": 4
+      },
+      "confidence": 0.97,
+      "source": "D(1,2.688,4.1006,2.9521,4.1013,2.9521,4.2565,2.6882,4.2564)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 640,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.9574,4.1013,2.9966,4.1014,2.9966,4.2566,2.9574,4.2565)"
+     },
+     {
+      "content": "NovaPay",
+      "span": {
+       "offset": 660,
+       "length": 7
+      },
+      "confidence": 0.952,
+      "source": "D(1,0.9852,10.3931,1.4457,10.3931,1.4462,10.5327,0.9862,10.5327)"
+     },
+     {
+      "content": "internal",
+      "span": {
+       "offset": 668,
+       "length": 8
+      },
+      "confidence": 0.985,
+      "source": "D(1,1.474,10.3931,1.8542,10.3931,1.8542,10.5327,1.4745,10.5327)"
+     },
+     {
+      "content": "Page",
+      "span": {
+       "offset": 698,
+       "length": 4
+      },
+      "confidence": 0.988,
+      "source": "D(1,7.1304,10.3984,7.4011,10.3984,7.4012,10.5305,7.1304,10.5274)"
+     },
+     {
+      "content": "1",
+      "span": {
+       "offset": 703,
+       "length": 1
+      },
+      "confidence": 0.976,
+      "source": "D(1,7.4347,10.3984,7.4998,10.3984,7.4998,10.5342,7.4347,10.5318)"
+     }
+    ],
+    "lines": [
+     {
+      "content": "Merchant Onboarding Review",
+      "source": "D(1,2.4778,1.1183,6.0184,1.1221,6.0181,1.3967,2.4774,1.3922)",
+      "span": {
+       "offset": 2,
+       "length": 26
+      }
+     },
+     {
+      "content": "Applicant: Bluefin Travel LLC",
+      "source": "D(1,1.0672,1.5794,3.8059,1.5739,3.8064,1.7968,1.0677,1.8022)",
+      "span": {
+       "offset": 34,
+       "length": 29
+      }
+     },
+     {
+      "content": "Reviewed by Dana Whitfield (dana.whitfield@example.com, 302-555-0142) on March 9, 2026.",
+      "source": "D(1,1.0717,1.8914,6.8689,1.8878,6.8691,2.0669,1.0718,2.072)",
+      "span": {
+       "offset": 64,
+       "length": 87
+      }
+     },
+     {
+      "content": "Documents received",
+      "source": "D(1,1.0708,2.3913,2.9904,2.3913,2.9904,2.5891,1.0708,2.5891)",
+      "span": {
+       "offset": 158,
+       "length": 18
+      }
+     },
+     {
+      "content": "Document",
+      "source": "D(1,1.4059,2.7488,2.0621,2.7506,2.0617,2.8972,1.4056,2.8954)",
+      "span": {
+       "offset": 196,
+       "length": 8
+      }
+     },
+     {
+      "content": "Received",
+      "source": "D(1,4.1836,2.7457,4.7812,2.7453,4.7812,2.8955,4.1836,2.8959)",
+      "span": {
+       "offset": 214,
+       "length": 8
+      }
+     },
+     {
+      "content": "Status",
+      "source": "D(1,6.6738,2.7474,7.0863,2.7518,7.0847,2.8969,6.6738,2.8925)",
+      "span": {
+       "offset": 232,
+       "length": 6
+      }
+     },
+     {
+      "content": "Certificate of incorporation",
+      "source": "D(1,1.4059,2.9932,3.0446,2.9957,3.0443,3.158,1.4057,3.1555)",
+      "span": {
+       "offset": 259,
+       "length": 28
+      }
+     },
+     {
+      "content": "March 2, 2026",
+      "source": "D(1,4.1791,2.9963,5.0884,2.995,5.0887,3.151,4.1794,3.1527)",
+      "span": {
+       "offset": 297,
+       "length": 13
+      }
+     },
+     {
+      "content": "Accepted",
+      "source": "D(1,6.487,2.9944,7.0889,2.9941,7.0889,3.1593,6.4871,3.1596)",
+      "span": {
+       "offset": 320,
+       "length": 8
+      }
+     },
+     {
+      "content": "Proof of address",
+      "source": "D(1,1.4028,3.2435,2.44,3.255,2.4383,3.4102,1.4011,3.4006)",
+      "span": {
+       "offset": 349,
+       "length": 16
+      }
+     },
+     {
+      "content": "March 2, 2026",
+      "source": "D(1,4.1793,3.2496,5.0884,3.2489,5.0885,3.4076,4.1794,3.4083)",
+      "span": {
+       "offset": 375,
+       "length": 13
+      }
+     },
+     {
+      "content": "Accepted",
+      "source": "D(1,6.4871,3.2483,7.0889,3.252,7.0889,3.4136,6.4861,3.4099)",
+      "span": {
+       "offset": 398,
+       "length": 8
+      }
+     },
+     {
+      "content": "Owner identification",
+      "source": "D(1,1.4059,3.502,2.6396,3.502,2.6396,3.6526,1.4059,3.6526)",
+      "span": {
+       "offset": 427,
+       "length": 20
+      }
+     },
+     {
+      "content": "March 6, 2026",
+      "source": "D(1,4.1794,3.4993,5.0884,3.4993,5.0884,3.655,4.1794,3.655)",
+      "span": {
+       "offset": 457,
+       "length": 13
+      }
+     },
+     {
+      "content": "Expired",
+      "source": "D(1,6.5949,3.4993,7.0889,3.4992,7.0889,3.6556,6.595,3.6557)",
+      "span": {
+       "offset": 480,
+       "length": 7
+      }
+     },
+     {
+      "content": "The applicant sells package holidays. Customers pay on average 74 days before travel, so NovaPay",
+      "source": "D(1,1.0698,3.9213,7.2549,3.9248,7.2549,4.1077,1.0697,4.1052)",
+      "span": {
+       "offset": 510,
+       "length": 96
+      }
+     },
+     {
+      "content": "carries refund risk for that time.",
+      "source": "D(1,1.0718,4.0999,2.9966,4.0996,2.9966,4.2566,1.0719,4.2568)",
+      "span": {
+       "offset": 607,
+       "length": 34
+      }
+     },
+     {
+      "content": "NovaPay internal",
+      "source": "D(1,0.9852,10.3931,1.8542,10.3931,1.8542,10.5327,0.9852,10.5327)",
+      "span": {
+       "offset": 660,
+       "length": 16
+      }
+     },
+     {
+      "content": "Page 1",
+      "source": "D(1,7.1304,10.3984,7.4998,10.3984,7.4998,10.5342,7.1304,10.5342)",
+      "span": {
+       "offset": 698,
+       "length": 6
+      }
+     }
+    ]
+   },
+   {
+    "pageNumber": 2,
+    "angle": 0,
+    "width": 8.5,
+    "height": 11,
+    "spans": [
+     {
+      "offset": 729,
+      "length": 333
+     }
+    ],
+    "words": [
+     {
+      "content": "Decision",
+      "span": {
+       "offset": 733,
+       "length": 8
+      },
+      "confidence": 0.996,
+      "source": "D(2,1.0708,1.1075,1.8947,1.1048,1.8947,1.306,1.0708,1.3045)"
+     },
+     {
+      "content": "Approve",
+      "span": {
+       "offset": 743,
+       "length": 7
+      },
+      "confidence": 0.995,
+      "source": "D(2,1.0635,1.4256,1.5888,1.4254,1.5906,1.6024,1.0656,1.602)"
+     },
+     {
+      "content": "with",
+      "span": {
+       "offset": 751,
+       "length": 4
+      },
+      "confidence": 0.949,
+      "source": "D(2,1.6299,1.4254,1.8793,1.4253,1.881,1.6027,1.6317,1.6025)"
+     },
+     {
+      "content": "a",
+      "span": {
+       "offset": 756,
+       "length": 1
+      },
+      "confidence": 0.935,
+      "source": "D(2,1.9233,1.4253,1.9938,1.4252,1.9954,1.6028,1.925,1.6027)"
+     },
+     {
+      "content": "10",
+      "span": {
+       "offset": 758,
+       "length": 2
+      },
+      "confidence": 0.839,
+      "source": "D(2,2.0495,1.4252,2.1845,1.4251,2.186,1.6029,2.0511,1.6028)"
+     },
+     {
+      "content": "%",
+      "span": {
+       "offset": 760,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(2,2.1845,1.4251,2.2989,1.4251,2.3004,1.603,2.186,1.6029)"
+     },
+     {
+      "content": "rolling",
+      "span": {
+       "offset": 762,
+       "length": 7
+      },
+      "confidence": 0.988,
+      "source": "D(2,2.3459,1.4251,2.7127,1.4248,2.714,1.6027,2.3474,1.603)"
+     },
+     {
+      "content": "reserve",
+      "span": {
+       "offset": 770,
+       "length": 7
+      },
+      "confidence": 0.996,
+      "source": "D(2,2.7597,1.4247,3.2204,1.4241,3.2214,1.6016,2.7609,1.6026)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 777,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(2,3.2233,1.4241,3.2526,1.4241,3.2537,1.6015,3.2243,1.6016)"
+     },
+     {
+      "content": "once",
+      "span": {
+       "offset": 779,
+       "length": 4
+      },
+      "confidence": 0.981,
+      "source": "D(2,3.2967,1.424,3.5989,1.4237,3.5998,1.6007,3.2977,1.6014)"
+     },
+     {
+      "content": "a",
+      "span": {
+       "offset": 784,
+       "length": 1
+      },
+      "confidence": 0.952,
+      "source": "D(2,3.64,1.4236,3.7104,1.4235,3.7112,1.6005,3.6408,1.6006)"
+     },
+     {
+      "content": "valid",
+      "span": {
+       "offset": 786,
+       "length": 5
+      },
+      "confidence": 0.878,
+      "source": "D(2,3.7574,1.4235,4.0303,1.4231,4.0309,1.5995,3.7582,1.6004)"
+     },
+     {
+      "content": "owner",
+      "span": {
+       "offset": 792,
+       "length": 5
+      },
+      "confidence": 0.864,
+      "source": "D(2,4.0772,1.423,4.4616,1.4222,4.4621,1.5972,4.0779,1.5992)"
+     },
+     {
+      "content": "ID",
+      "span": {
+       "offset": 798,
+       "length": 2
+      },
+      "confidence": 0.854,
+      "source": "D(2,4.5027,1.4221,4.6289,1.4219,4.6293,1.5963,4.5031,1.597)"
+     },
+     {
+      "content": "is",
+      "span": {
+       "offset": 801,
+       "length": 2
+      },
+      "confidence": 0.845,
+      "source": "D(2,4.6729,1.4218,4.7698,1.4216,4.7701,1.5956,4.6733,1.5961)"
+     },
+     {
+      "content": "received",
+      "span": {
+       "offset": 804,
+       "length": 8
+      },
+      "confidence": 0.735,
+      "source": "D(2,4.8167,1.4215,5.3332,1.4205,5.3332,1.5926,4.817,1.5953)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 812,
+       "length": 1
+      },
+      "confidence": 0.996,
+      "source": "D(2,5.342,1.4205,5.3831,1.4204,5.3831,1.5924,5.342,1.5926)"
+     },
+     {
+      "content": "Next",
+      "span": {
+       "offset": 819,
+       "length": 4
+      },
+      "confidence": 0.997,
+      "source": "D(2,1.0708,1.7738,1.4961,1.7746,1.4961,1.9882,1.0708,1.9874)"
+     },
+     {
+      "content": "steps",
+      "span": {
+       "offset": 824,
+       "length": 5
+      },
+      "confidence": 0.998,
+      "source": "D(2,1.5437,1.7749,2.0679,1.7804,2.0679,1.9967,1.5437,1.9886)"
+     },
+     {
+      "content": "1",
+      "span": {
+       "offset": 831,
+       "length": 1
+      },
+      "confidence": 0.841,
+      "source": "D(2,1.0801,2.089,1.1332,2.0889,1.1343,2.2651,1.0812,2.2651)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 832,
+       "length": 2
+      },
+      "confidence": 0.878,
+      "source": "D(2,1.1539,2.0889,1.1834,2.0889,1.1844,2.2651,1.1549,2.2651)"
+     },
+     {
+      "content": "Request",
+      "span": {
+       "offset": 835,
+       "length": 7
+      },
+      "confidence": 0.2,
+      "source": "D(2,1.2306,2.0889,1.7499,2.0885,1.7507,2.2654,1.2316,2.2651)"
+     },
+     {
+      "content": "a",
+      "span": {
+       "offset": 843,
+       "length": 1
+      },
+      "confidence": 0.994,
+      "source": "D(2,1.7823,2.0885,1.8561,2.0884,1.8569,2.2654,1.7832,2.2654)"
+     },
+     {
+      "content": "current",
+      "span": {
+       "offset": 845,
+       "length": 7
+      },
+      "confidence": 0.986,
+      "source": "D(2,1.8944,2.0884,2.337,2.0881,2.3377,2.2657,1.8953,2.2655)"
+     },
+     {
+      "content": "passport",
+      "span": {
+       "offset": 853,
+       "length": 8
+      },
+      "confidence": 0.987,
+      "source": "D(2,2.3724,2.0881,2.9123,2.0874,2.9129,2.2652,2.3731,2.2657)"
+     },
+     {
+      "content": "or",
+      "span": {
+       "offset": 862,
+       "length": 2
+      },
+      "confidence": 0.993,
+      "source": "D(2,2.9477,2.0873,3.0716,2.0871,3.0722,2.265,2.9483,2.2652)"
+     },
+     {
+      "content": "driving",
+      "span": {
+       "offset": 865,
+       "length": 7
+      },
+      "confidence": 0.981,
+      "source": "D(2,3.1011,2.0871,3.5142,2.0864,3.5146,2.2643,3.1017,2.2649)"
+     },
+     {
+      "content": "licence",
+      "span": {
+       "offset": 873,
+       "length": 7
+      },
+      "confidence": 0.986,
+      "source": "D(2,3.5555,2.0864,3.9892,2.0857,3.9895,2.2635,3.5559,2.2642)"
+     },
+     {
+      "content": "for",
+      "span": {
+       "offset": 881,
+       "length": 3
+      },
+      "confidence": 0.98,
+      "source": "D(2,4.0216,2.0856,4.1927,2.0852,4.193,2.2628,4.022,2.2635)"
+     },
+     {
+      "content": "owner",
+      "span": {
+       "offset": 885,
+       "length": 5
+      },
+      "confidence": 0.962,
+      "source": "D(2,4.2193,2.0851,4.6087,2.0842,4.6089,2.2613,4.2196,2.2627)"
+     },
+     {
+      "content": "Elena",
+      "span": {
+       "offset": 891,
+       "length": 5
+      },
+      "confidence": 0.947,
+      "source": "D(2,4.6441,2.0841,4.9952,2.0832,4.9953,2.2599,4.6443,2.2612)"
+     },
+     {
+      "content": "Marsh",
+      "span": {
+       "offset": 897,
+       "length": 5
+      },
+      "confidence": 0.945,
+      "source": "D(2,5.0365,2.0831,5.4201,2.0822,5.4201,2.2584,5.0366,2.2598)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 902,
+       "length": 1
+      },
+      "confidence": 0.996,
+      "source": "D(2,5.426,2.0822,5.4702,2.082,5.4702,2.2582,5.426,2.2584)"
+     },
+     {
+      "content": "2",
+      "span": {
+       "offset": 905,
+       "length": 1
+      },
+      "confidence": 0.876,
+      "source": "D(2,1.0635,2.3379,1.147,2.3383,1.148,2.5083,1.0646,2.5077)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 906,
+       "length": 2
+      },
+      "confidence": 0.892,
+      "source": "D(2,1.1499,2.3383,1.1815,2.3384,1.1825,2.5085,1.1509,2.5083)"
+     },
+     {
+      "content": "Confirm",
+      "span": {
+       "offset": 909,
+       "length": 7
+      },
+      "confidence": 0.476,
+      "source": "D(2,1.2275,2.3386,1.7052,2.3407,1.706,2.5119,1.2285,2.5088)"
+     },
+     {
+      "content": "the",
+      "span": {
+       "offset": 917,
+       "length": 3
+      },
+      "confidence": 0.995,
+      "source": "D(2,1.7483,2.3409,1.944,2.3417,1.9447,2.5135,1.7491,2.5122)"
+     },
+     {
+      "content": "reserve",
+      "span": {
+       "offset": 921,
+       "length": 7
+      },
+      "confidence": 0.981,
+      "source": "D(2,1.99,2.3419,2.4504,2.3434,2.4509,2.5159,1.9907,2.5138)"
+     },
+     {
+      "content": "in",
+      "span": {
+       "offset": 929,
+       "length": 2
+      },
+      "confidence": 0.982,
+      "source": "D(2,2.4906,2.3436,2.5913,2.3439,2.5919,2.5164,2.4912,2.5161)"
+     },
+     {
+      "content": "the",
+      "span": {
+       "offset": 932,
+       "length": 3
+      },
+      "confidence": 0.953,
+      "source": "D(2,2.6316,2.344,2.8244,2.3446,2.8248,2.5173,2.6321,2.5166)"
+     },
+     {
+      "content": "merchant",
+      "span": {
+       "offset": 936,
+       "length": 8
+      },
+      "confidence": 0.987,
+      "source": "D(2,2.8676,2.3447,3.4516,2.3461,3.4519,2.519,2.868,2.5175)"
+     },
+     {
+      "content": "agreement",
+      "span": {
+       "offset": 945,
+       "length": 9
+      },
+      "confidence": 0.994,
+      "source": "D(2,3.4862,2.3462,4.1566,2.3473,4.1566,2.5198,3.4864,2.519)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 954,
+       "length": 1
+      },
+      "confidence": 0.997,
+      "source": "D(2,4.1537,2.3473,4.194,2.3474,4.194,2.5198,4.1537,2.5198)"
+     },
+     {
+      "content": "3",
+      "span": {
+       "offset": 957,
+       "length": 1
+      },
+      "confidence": 0.964,
+      "source": "D(2,1.0646,2.5865,1.1466,2.5864,1.1466,2.7664,1.0646,2.7664)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 958,
+       "length": 2
+      },
+      "confidence": 0.971,
+      "source": "D(2,1.1527,2.5864,1.183,2.5863,1.183,2.7664,1.1527,2.7664)"
+     },
+     {
+      "content": "Review",
+      "span": {
+       "offset": 961,
+       "length": 6
+      },
+      "confidence": 0.947,
+      "source": "D(2,1.2316,2.5863,1.6781,2.5857,1.6781,2.7663,1.2316,2.7664)"
+     },
+     {
+      "content": "chargebacks",
+      "span": {
+       "offset": 968,
+       "length": 11
+      },
+      "confidence": 0.995,
+      "source": "D(2,1.7176,2.5856,2.5103,2.5872,2.5103,2.7686,1.7176,2.7663)"
+     },
+     {
+      "content": "after",
+      "span": {
+       "offset": 980,
+       "length": 5
+      },
+      "confidence": 0.98,
+      "source": "D(2,2.5497,2.5873,2.8383,2.589,2.8383,2.7704,2.5497,2.7687)"
+     },
+     {
+      "content": "90",
+      "span": {
+       "offset": 986,
+       "length": 2
+      },
+      "confidence": 0.836,
+      "source": "D(2,2.8717,2.5892,3.0235,2.5902,3.0235,2.7717,2.8717,2.7706)"
+     },
+     {
+      "content": "days",
+      "span": {
+       "offset": 989,
+       "length": 4
+      },
+      "confidence": 0.878,
+      "source": "D(2,3.06,2.5904,3.3515,2.5924,3.3515,2.7739,3.06,2.7719)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 993,
+       "length": 1
+      },
+      "confidence": 0.997,
+      "source": "D(2,3.3576,2.5924,3.3971,2.5927,3.3971,2.7742,3.3576,2.774)"
+     },
+     {
+      "content": "NovaPay",
+      "span": {
+       "offset": 1013,
+       "length": 7
+      },
+      "confidence": 0.929,
+      "source": "D(2,0.9836,10.3931,1.4462,10.3931,1.4467,10.5327,0.9847,10.5327)"
+     },
+     {
+      "content": "internal",
+      "span": {
+       "offset": 1021,
+       "length": 8
+      },
+      "confidence": 0.983,
+      "source": "D(2,1.4745,10.3931,1.8521,10.3931,1.8521,10.5327,1.475,10.5327)"
+     },
+     {
+      "content": "Page",
+      "span": {
+       "offset": 1051,
+       "length": 4
+      },
+      "confidence": 0.993,
+      "source": "D(2,7.1345,10.398,7.402,10.3962,7.402,10.5309,7.1345,10.5269)"
+     },
+     {
+      "content": "2",
+      "span": {
+       "offset": 1056,
+       "length": 1
+      },
+      "confidence": 0.986,
+      "source": "D(2,7.4274,10.3952,7.5081,10.392,7.5081,10.5341,7.4274,10.5316)"
+     }
+    ],
+    "lines": [
+     {
+      "content": "Decision",
+      "source": "D(2,1.0704,1.1066,1.8947,1.1048,1.8951,1.306,1.0708,1.3077)",
+      "span": {
+       "offset": 733,
+       "length": 8
+      }
+     },
+     {
+      "content": "Approve with a 10% rolling reserve, once a valid owner ID is received.",
+      "source": "D(2,1.0635,1.4256,5.3831,1.4204,5.3833,1.5997,1.0638,1.6049)",
+      "span": {
+       "offset": 743,
+       "length": 70
+      }
+     },
+     {
+      "content": "Next steps",
+      "source": "D(2,1.0708,1.7715,2.0697,1.7793,2.0679,1.9967,1.0688,1.9874)",
+      "span": {
+       "offset": 819,
+       "length": 10
+      }
+     },
+     {
+      "content": "1. Request a current passport or driving licence for owner Elena Marsh.",
+      "source": "D(2,1.0801,2.089,5.4702,2.082,5.4705,2.2612,1.0804,2.2681)",
+      "span": {
+       "offset": 831,
+       "length": 72
+      }
+     },
+     {
+      "content": "2. Confirm the reserve in the merchant agreement.",
+      "source": "D(2,1.0635,2.3379,4.1945,2.3474,4.194,2.5218,1.063,2.5123)",
+      "span": {
+       "offset": 905,
+       "length": 50
+      }
+     },
+     {
+      "content": "3. Review chargebacks after 90 days.",
+      "source": "D(2,1.0646,2.5853,3.3977,2.5901,3.3971,2.7742,1.064,2.7664)",
+      "span": {
+       "offset": 957,
+       "length": 37
+      }
+     },
+     {
+      "content": "NovaPay internal",
+      "source": "D(2,0.9836,10.3931,1.8521,10.3931,1.8521,10.5327,0.9836,10.5327)",
+      "span": {
+       "offset": 1013,
+       "length": 16
+      }
+     },
+     {
+      "content": "Page 2",
+      "source": "D(2,7.1345,10.392,7.5081,10.392,7.5081,10.5341,7.1345,10.5341)",
+      "span": {
+       "offset": 1051,
+       "length": 6
+      }
+     }
+    ]
+   }
+  ],
+  "paragraphs": [
+   {
+    "role": "title",
+    "content": "Merchant Onboarding Review",
+    "source": "D(1,2.4778,1.1176,6.0184,1.1221,6.0181,1.3967,2.4774,1.3922)",
+    "span": {
+     "offset": 0,
+     "length": 28
+    }
+   },
+   {
+    "role": "sectionHeading",
+    "content": "Applicant: Bluefin Travel LLC Reviewed by Dana Whitfield (dana.whitfield@example.com, 302-555-0142) on March 9, 2026.",
+    "source": "D(1,1.0672,1.5763,6.8686,1.5712,6.8691,2.0669,1.0677,2.072)",
+    "span": {
+     "offset": 31,
+     "length": 120
+    }
+   },
+   {
+    "role": "sectionHeading",
+    "content": "Documents received",
+    "source": "D(1,1.0708,2.3913,2.9904,2.3913,2.9904,2.5891,1.0708,2.5891)",
+    "span": {
+     "offset": 154,
+     "length": 22
+    }
+   },
+   {
+    "content": "Document",
+    "source": "D(1,1.4059,2.7502,2.062,2.7517,2.0617,2.8972,1.4056,2.8957)",
+    "span": {
+     "offset": 196,
+     "length": 8
+    }
+   },
+   {
+    "content": "Received",
+    "source": "D(1,4.1835,2.7455,4.7812,2.7453,4.7813,2.8946,4.1836,2.8949)",
+    "span": {
+     "offset": 214,
+     "length": 8
+    }
+   },
+   {
+    "content": "Status",
+    "source": "D(1,6.6738,2.7481,7.0861,2.752,7.0847,2.8969,6.6724,2.893)",
+    "span": {
+     "offset": 232,
+     "length": 6
+    }
+   },
+   {
+    "content": "Certificate of incorporation",
+    "source": "D(1,1.4059,2.9932,3.0446,2.9957,3.0443,3.158,1.4057,3.1555)",
+    "span": {
+     "offset": 259,
+     "length": 28
+    }
+   },
+   {
+    "content": "March 2, 2026",
+    "source": "D(1,4.1791,2.9963,5.0884,2.9946,5.0887,3.151,4.1794,3.1527)",
+    "span": {
+     "offset": 297,
+     "length": 13
+    }
+   },
+   {
+    "content": "Accepted",
+    "source": "D(1,6.4868,2.9944,7.0889,2.9934,7.0891,3.1545,6.4871,3.1555)",
+    "span": {
+     "offset": 320,
+     "length": 8
+    }
+   },
+   {
+    "content": "Proof of address",
+    "source": "D(1,1.4028,3.2435,2.4398,3.2533,2.4383,3.411,1.4013,3.4012)",
+    "span": {
+     "offset": 349,
+     "length": 16
+    }
+   },
+   {
+    "content": "March 2, 2026",
+    "source": "D(1,4.1793,3.2496,5.0884,3.2489,5.0885,3.4076,4.1794,3.4083)",
+    "span": {
+     "offset": 375,
+     "length": 13
+    }
+   },
+   {
+    "content": "Accepted",
+    "source": "D(1,6.4871,3.2498,7.0901,3.2546,7.0889,3.4147,6.4858,3.4099)",
+    "span": {
+     "offset": 398,
+     "length": 8
+    }
+   },
+   {
+    "content": "Owner identification",
+    "source": "D(1,1.4059,3.5002,2.6399,3.502,2.6396,3.6534,1.4057,3.6517)",
+    "span": {
+     "offset": 427,
+     "length": 20
+    }
+   },
+   {
+    "content": "March 6, 2026",
+    "source": "D(1,4.1794,3.4993,5.0884,3.4993,5.0884,3.655,4.1794,3.655)",
+    "span": {
+     "offset": 457,
+     "length": 13
+    }
+   },
+   {
+    "content": "Expired",
+    "source": "D(1,6.595,3.4993,7.089,3.4996,7.0889,3.6559,6.5949,3.6557)",
+    "span": {
+     "offset": 480,
+     "length": 7
+    }
+   },
+   {
+    "content": "The applicant sells package holidays. Customers pay on average 74 days before travel, so NovaPay carries refund risk for that time.",
+    "source": "D(1,1.0698,3.9213,7.255,3.9248,7.2548,4.2603,1.0696,4.2568)",
+    "span": {
+     "offset": 510,
+     "length": 131
+    }
+   },
+   {
+    "role": "pageFooter",
+    "content": "NovaPay internal",
+    "source": "D(1,0.9852,10.3931,1.8542,10.3931,1.8542,10.5327,0.9852,10.5327)",
+    "span": {
+     "offset": 643,
+     "length": 37
+    }
+   },
+   {
+    "role": "pageNumber",
+    "content": "Page 1",
+    "source": "D(1,7.1304,10.3984,7.4998,10.3984,7.4998,10.5342,7.1304,10.5342)",
+    "span": {
+     "offset": 681,
+     "length": 27
+    }
+   },
+   {
+    "role": "sectionHeading",
+    "content": "Decision",
+    "source": "D(2,1.0704,1.1066,1.8947,1.1048,1.8951,1.306,1.0708,1.3077)",
+    "span": {
+     "offset": 730,
+     "length": 11
+    }
+   },
+   {
+    "content": "Approve with a 10% rolling reserve, once a valid owner ID is received.",
+    "source": "D(2,1.0635,1.4256,5.3831,1.4204,5.3833,1.5997,1.0638,1.6049)",
+    "span": {
+     "offset": 743,
+     "length": 70
+    }
+   },
+   {
+    "role": "sectionHeading",
+    "content": "Next steps",
+    "source": "D(2,1.0705,1.7713,2.0697,1.7793,2.0679,1.9967,1.0688,1.9887)",
+    "span": {
+     "offset": 816,
+     "length": 13
+    }
+   },
+   {
+    "content": "1. Request a current passport or driving licence for owner Elena Marsh.",
+    "source": "D(2,1.0801,2.089,5.4702,2.082,5.4705,2.2612,1.0804,2.2681)",
+    "span": {
+     "offset": 831,
+     "length": 72
+    }
+   },
+   {
+    "content": "2. Confirm the reserve in the merchant agreement.",
+    "source": "D(2,1.0635,2.3379,4.1945,2.3474,4.194,2.5218,1.063,2.5123)",
+    "span": {
+     "offset": 905,
+     "length": 50
+    }
+   },
+   {
+    "content": "3. Review chargebacks after 90 days.",
+    "source": "D(2,1.0646,2.5823,3.3977,2.5901,3.3971,2.7742,1.064,2.7664)",
+    "span": {
+     "offset": 957,
+     "length": 37
+    }
+   },
+   {
+    "role": "pageFooter",
+    "content": "NovaPay internal",
+    "source": "D(2,0.9836,10.3931,1.8521,10.3931,1.8521,10.5327,0.9836,10.5327)",
+    "span": {
+     "offset": 996,
+     "length": 37
+    }
+   },
+   {
+    "role": "pageNumber",
+    "content": "Page 2",
+    "source": "D(2,7.1345,10.392,7.5081,10.392,7.5081,10.5341,7.1345,10.5341)",
+    "span": {
+     "offset": 1034,
+     "length": 27
+    }
+   }
+  ],
+  "sections": [
+   {
+    "span": {
+     "offset": 0,
+     "length": 994
+    },
+    "elements": [
+     "/paragraphs/0",
+     "/sections/1",
+     "/sections/3",
+     "/sections/4"
+    ]
+   },
+   {
+    "span": {
+     "offset": 31,
+     "length": 610
+    },
+    "elements": [
+     "/paragraphs/1",
+     "/sections/2"
+    ]
+   },
+   {
+    "span": {
+     "offset": 154,
+     "length": 487
+    },
+    "elements": [
+     "/paragraphs/2",
+     "/tables/0",
+     "/paragraphs/15"
+    ]
+   },
+   {
+    "span": {
+     "offset": 730,
+     "length": 83
+    },
+    "elements": [
+     "/paragraphs/18",
+     "/paragraphs/19"
+    ]
+   },
+   {
+    "span": {
+     "offset": 816,
+     "length": 178
+    },
+    "elements": [
+     "/paragraphs/20",
+     "/paragraphs/21",
+     "/paragraphs/22",
+     "/paragraphs/23"
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 4,
+    "columnCount": 3,
+    "cells": [
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Document",
+      "source": "D(1,1.3211,2.6882,4.1092,2.6884,4.1095,2.9428,1.3207,2.9429)",
+      "span": {
+       "offset": 196,
+       "length": 8
+      },
+      "elements": [
+       "/paragraphs/3"
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Received",
+      "source": "D(1,4.1092,2.6884,5.774,2.6879,5.7746,2.9426,4.1095,2.9428)",
+      "span": {
+       "offset": 214,
+       "length": 8
+      },
+      "elements": [
+       "/paragraphs/4"
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 2,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Status",
+      "source": "D(1,5.774,2.6879,7.1683,2.6881,7.1675,2.9434,5.7746,2.9426)",
+      "span": {
+       "offset": 232,
+       "length": 6
+      },
+      "elements": [
+       "/paragraphs/5"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Certificate of incorporation",
+      "source": "D(1,1.3207,2.9429,4.1095,2.9428,4.109,3.191,1.3199,3.1915)",
+      "span": {
+       "offset": 259,
+       "length": 28
+      },
+      "elements": [
+       "/paragraphs/6"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "March 2, 2026",
+      "source": "D(1,4.1095,2.9428,5.7746,2.9426,5.7743,3.1906,4.109,3.191)",
+      "span": {
+       "offset": 297,
+       "length": 13
+      },
+      "elements": [
+       "/paragraphs/7"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 2,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Accepted",
+      "source": "D(1,5.7746,2.9426,7.1675,2.9434,7.1677,3.1915,5.7743,3.1906)",
+      "span": {
+       "offset": 320,
+       "length": 8
+      },
+      "elements": [
+       "/paragraphs/8"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Proof of address",
+      "source": "D(1,1.3199,3.1915,4.109,3.191,4.1091,3.4417,1.3202,3.442)",
+      "span": {
+       "offset": 349,
+       "length": 16
+      },
+      "elements": [
+       "/paragraphs/9"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "March 2, 2026",
+      "source": "D(1,4.109,3.191,5.7743,3.1906,5.7744,3.4414,4.1091,3.4417)",
+      "span": {
+       "offset": 375,
+       "length": 13
+      },
+      "elements": [
+       "/paragraphs/10"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 2,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Accepted",
+      "source": "D(1,5.7743,3.1906,7.1677,3.1915,7.168,3.4421,5.7744,3.4414)",
+      "span": {
+       "offset": 398,
+       "length": 8
+      },
+      "elements": [
+       "/paragraphs/11"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Owner identification",
+      "source": "D(1,1.3202,3.442,4.1091,3.4417,4.1087,3.6939,1.3203,3.6933)",
+      "span": {
+       "offset": 427,
+       "length": 20
+      },
+      "elements": [
+       "/paragraphs/12"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "March 6, 2026",
+      "source": "D(1,4.1091,3.4417,5.7744,3.4414,5.7735,3.6938,4.1087,3.6939)",
+      "span": {
+       "offset": 457,
+       "length": 13
+      },
+      "elements": [
+       "/paragraphs/13"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 2,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Expired",
+      "source": "D(1,5.7744,3.4414,7.168,3.4421,7.1685,3.6947,5.7735,3.6938)",
+      "span": {
+       "offset": 480,
+       "length": 7
+      },
+      "elements": [
+       "/paragraphs/14"
+      ]
+     }
+    ],
+    "source": "D(1,1.3136,2.6708,7.1553,2.6748,7.1594,3.6873,1.3136,3.6926)",
+    "span": {
+     "offset": 179,
+     "length": 328
+    }
+   }
+  ],
+  "analyzerId": "prebuilt-layout",
+  "mimeType": "application/pdf"
+ }
+}
