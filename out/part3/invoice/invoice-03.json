@@ -1,0 +1,1818 @@
+{
+ "file": "invoice-03.pdf",
+ "analyzer": "invoice",
+ "seconds": 8.4,
+ "warnings": [],
+ "content": {
+  "path": "input1",
+  "markdown": "# Brightwater Legal LLP\n\nBill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington\n\n\n<table>\n<tr>\n<td>Our reference</td>\n<td>INV-81511</td>\n</tr>\n<tr>\n<td>Date</td>\n<td>January 31, 2026</td>\n</tr>\n<tr>\n<td>Due</td>\n<td>March 2, 2026</td>\n</tr>\n<tr>\n<td>Your order</td>\n<td>PO-4295</td>\n</tr>\n</table>\n\n\n<table>\n<tr>\n<th>Description</th>\n<th>Amount</th>\n</tr>\n<tr>\n<td>Project management</td>\n<td>£643.57</td>\n</tr>\n<tr>\n<td>Security assessment</td>\n<td>£4,542.84</td>\n</tr>\n<tr>\n<td>Contract review</td>\n<td>£3,353.97</td>\n</tr>\n<tr>\n<td>Subtotal</td>\n<td>£8,540.38</td>\n</tr>\n<tr>\n<td>Tax (20%)</td>\n<td>£1,708.08</td>\n</tr>\n<tr>\n<td>Balance due</td>\n<td>£10,248.46</td>\n</tr>\n</table>\n\n\nQuestions about this bill? Contact Priya Raman, priya.raman@example.com, (302) 555-0184.\n\n<!-- PageNumber: Page 1 -->\n",
+  "fields": {
+   "InvoiceNumber": {
+    "type": "string",
+    "valueString": "INV-81511",
+    "spans": [
+     {
+      "offset": 133,
+      "length": 9
+     }
+    ],
+    "confidence": 0.973,
+    "source": "D(1,2.1788,1.8679,2.8492,1.8671,2.8494,2.0090,2.1790,2.0098)"
+   },
+   "SupplierName": {
+    "type": "string",
+    "valueString": "Brightwater Legal LLP",
+    "spans": [
+     {
+      "offset": 2,
+      "length": 21
+     }
+    ],
+    "confidence": 0.932,
+    "source": "D(1,2.9146,1.1263,5.5740,1.1169,5.5750,1.3939,2.9156,1.4033)"
+   },
+   "InvoiceDate": {
+    "type": "date",
+    "valueDate": "2026-01-31",
+    "spans": [
+     {
+      "offset": 177,
+      "length": 16
+     }
+    ],
+    "confidence": 0.971,
+    "source": "D(1,2.1782,2.1145,3.2705,2.1090,3.2713,2.2714,2.1790,2.2768)"
+   },
+   "DueDate": {
+    "type": "date",
+    "valueDate": "2026-03-02",
+    "spans": [
+     {
+      "offset": 227,
+      "length": 13
+     }
+    ],
+    "confidence": 0.951,
+    "source": "D(1,2.1766,2.3608,3.0817,2.3593,3.0820,2.5150,2.1769,2.5165)"
+   },
+   "PurchaseOrder": {
+    "type": "string",
+    "valueString": "PO-4295",
+    "spans": [
+     {
+      "offset": 281,
+      "length": 7
+     }
+    ],
+    "confidence": 0.966,
+    "source": "D(1,2.1782,2.6088,2.7496,2.6056,2.7504,2.7541,2.1790,2.7573)"
+   },
+   "TotalAmount": {
+    "type": "number",
+    "valueNumber": 10248.46,
+    "spans": [
+     {
+      "offset": 664,
+      "length": 10
+     }
+    ],
+    "confidence": 0.949,
+    "source": "D(1,6.5784,4.5761,7.3012,4.5796,7.3005,4.7312,6.5777,4.7277)"
+   },
+   "Currency": {
+    "type": "string",
+    "valueString": "GBP",
+    "spans": [
+     {
+      "offset": 404,
+      "length": 7
+     },
+     {
+      "offset": 461,
+      "length": 9
+     },
+     {
+      "offset": 516,
+      "length": 9
+     },
+     {
+      "offset": 664,
+      "length": 10
+     }
+    ],
+    "confidence": 0.922,
+    "source": "D(1,6.7692,3.3374,7.2922,3.3369,7.2923,3.4807,6.7693,3.4812);D(1,6.6532,3.5785,7.2939,3.5859,7.2921,3.7430,6.6514,3.7356);D(1,6.6572,3.8350,7.2881,3.8350,7.2881,3.9854,6.6572,3.9854);D(1,6.5784,4.5761,7.3012,4.5796,7.3005,4.7312,6.5777,4.7277)"
+   },
+   "ExpenseCategory": {
+    "type": "string",
+    "valueString": "professional services",
+    "spans": [
+     {
+      "offset": 376,
+      "length": 18
+     },
+     {
+      "offset": 432,
+      "length": 19
+     },
+     {
+      "offset": 491,
+      "length": 15
+     }
+    ],
+    "confidence": 0.743,
+    "source": "D(1,1.1964,3.3348,2.5007,3.3355,2.5006,3.5031,1.1963,3.5024);D(1,1.1943,3.5840,2.5011,3.5878,2.5006,3.7543,1.1938,3.7505);D(1,1.1974,3.8325,2.1794,3.8352,2.1790,3.9841,1.1970,3.9813)"
+   },
+   "LineItems": {
+    "type": "array",
+    "valueArray": [
+     {
+      "type": "object",
+      "valueObject": {
+       "Description": {
+        "type": "string",
+        "valueString": "Project management",
+        "spans": [
+         {
+          "offset": 376,
+          "length": 18
+         }
+        ],
+        "confidence": 0.783,
+        "source": "D(1,1.1964,3.3348,2.5007,3.3355,2.5006,3.5031,1.1963,3.5024)"
+       },
+       "Amount": {
+        "type": "number",
+        "valueNumber": 643.57,
+        "spans": [
+         {
+          "offset": 404,
+          "length": 7
+         }
+        ],
+        "confidence": 0.85,
+        "source": "D(1,6.7692,3.3374,7.2922,3.3369,7.2923,3.4807,6.7693,3.4812)"
+       }
+      }
+     },
+     {
+      "type": "object",
+      "valueObject": {
+       "Description": {
+        "type": "string",
+        "valueString": "Security assessment",
+        "spans": [
+         {
+          "offset": 432,
+          "length": 19
+         }
+        ],
+        "confidence": 0.783,
+        "source": "D(1,1.1943,3.5840,2.5011,3.5878,2.5006,3.7543,1.1938,3.7505)"
+       },
+       "Amount": {
+        "type": "number",
+        "valueNumber": 4542.84,
+        "spans": [
+         {
+          "offset": 461,
+          "length": 9
+         }
+        ],
+        "confidence": 0.846,
+        "source": "D(1,6.6532,3.5785,7.2939,3.5859,7.2921,3.7430,6.6514,3.7356)"
+       }
+      }
+     },
+     {
+      "type": "object",
+      "valueObject": {
+       "Description": {
+        "type": "string",
+        "valueString": "Contract review",
+        "spans": [
+         {
+          "offset": 491,
+          "length": 15
+         }
+        ],
+        "confidence": 0.787,
+        "source": "D(1,1.1974,3.8325,2.1794,3.8352,2.1790,3.9841,1.1970,3.9813)"
+       },
+       "Amount": {
+        "type": "number",
+        "valueNumber": 3353.97,
+        "spans": [
+         {
+          "offset": 516,
+          "length": 9
+         }
+        ],
+        "confidence": 0.782,
+        "source": "D(1,6.6572,3.8350,7.2881,3.8350,7.2881,3.9854,6.6572,3.9854)"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "kind": "document",
+  "startPageNumber": 1,
+  "endPageNumber": 1,
+  "unit": "inch",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": 0,
+    "width": 8.5,
+    "height": 11,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 815
+     }
+    ],
+    "words": [
+     {
+      "content": "Brightwater",
+      "span": {
+       "offset": 2,
+       "length": 11
+      },
+      "confidence": 0.994,
+      "source": "D(1,2.9156,1.1263,4.3167,1.1239,4.3167,1.3983,2.9156,1.3984)"
+     },
+     {
+      "content": "Legal",
+      "span": {
+       "offset": 14,
+       "length": 5
+      },
+      "confidence": 0.996,
+      "source": "D(1,4.3885,1.1238,5.0127,1.1227,5.0127,1.3948,4.3885,1.3981)"
+     },
+     {
+      "content": "LLP",
+      "span": {
+       "offset": 20,
+       "length": 3
+      },
+      "confidence": 0.994,
+      "source": "D(1,5.107,1.1225,5.574,1.1216,5.574,1.3907,5.107,1.3941)"
+     },
+     {
+      "content": "Bill",
+      "span": {
+       "offset": 25,
+       "length": 4
+      },
+      "confidence": 0.993,
+      "source": "D(1,1.075,1.4815,1.2554,1.4814,1.2554,1.6509,1.075,1.6503)"
+     },
+     {
+      "content": "to",
+      "span": {
+       "offset": 30,
+       "length": 2
+      },
+      "confidence": 0.994,
+      "source": "D(1,1.2955,1.4814,1.4101,1.4813,1.4101,1.6514,1.2955,1.651)"
+     },
+     {
+      "content": ":",
+      "span": {
+       "offset": 32,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.4216,1.4813,1.4503,1.4813,1.4503,1.6515,1.4216,1.6514)"
+     },
+     {
+      "content": "NovaPay",
+      "span": {
+       "offset": 34,
+       "length": 7
+      },
+      "confidence": 0.989,
+      "source": "D(1,1.4932,1.4813,2.0576,1.481,2.0576,1.6534,1.4932,1.6516)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 41,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.0605,1.481,2.092,1.481,2.092,1.6535,2.0605,1.6534)"
+     },
+     {
+      "content": "Accounts",
+      "span": {
+       "offset": 43,
+       "length": 8
+      },
+      "confidence": 0.996,
+      "source": "D(1,2.1264,1.481,2.7022,1.4809,2.7022,1.6547,2.1264,1.6536)"
+     },
+     {
+      "content": "Payable",
+      "span": {
+       "offset": 52,
+       "length": 7
+      },
+      "confidence": 0.992,
+      "source": "D(1,2.7481,1.4809,3.2408,1.4809,3.2408,1.655,2.7481,1.6547)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 59,
+       "length": 1
+      },
+      "confidence": 0.997,
+      "source": "D(1,3.2466,1.4809,3.2752,1.4809,3.2752,1.655,3.2466,1.655)"
+     },
+     {
+      "content": "200",
+      "span": {
+       "offset": 61,
+       "length": 3
+      },
+      "confidence": 0.931,
+      "source": "D(1,3.3211,1.4809,3.5502,1.4809,3.5502,1.6551,3.321,1.655)"
+     },
+     {
+      "content": "Harbor",
+      "span": {
+       "offset": 65,
+       "length": 6
+      },
+      "confidence": 0.912,
+      "source": "D(1,3.6047,1.4809,4.0258,1.481,4.0258,1.6549,3.6047,1.6552)"
+     },
+     {
+      "content": "Street",
+      "span": {
+       "offset": 72,
+       "length": 6
+      },
+      "confidence": 0.988,
+      "source": "D(1,4.0573,1.481,4.4355,1.4812,4.4355,1.654,4.0573,1.6548)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 78,
+       "length": 1
+      },
+      "confidence": 0.997,
+      "source": "D(1,4.4326,1.4812,4.4613,1.4812,4.4613,1.654,4.4326,1.654)"
+     },
+     {
+      "content": "Wilmington",
+      "span": {
+       "offset": 80,
+       "length": 10
+      },
+      "confidence": 0.987,
+      "source": "D(1,4.4957,1.4812,5.2004,1.4815,5.2004,1.6525,4.4957,1.6539)"
+     },
+     {
+      "content": "Our",
+      "span": {
+       "offset": 110,
+       "length": 3
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1611,1.867,1.3976,1.8686,1.3976,2.0104,1.1611,2.0088)"
+     },
+     {
+      "content": "reference",
+      "span": {
+       "offset": 114,
+       "length": 9
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.4307,1.8688,2.0316,1.8683,2.0316,2.0105,1.4307,2.0106)"
+     },
+     {
+      "content": "INV",
+      "span": {
+       "offset": 133,
+       "length": 3
+      },
+      "confidence": 0.973,
+      "source": "D(1,2.179,1.8681,2.4094,1.8677,2.4094,2.0095,2.179,2.0085)"
+     },
+     {
+      "content": "-",
+      "span": {
+       "offset": 136,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.4047,1.8677,2.4489,1.8676,2.4489,2.0095,2.4047,2.0095)"
+     },
+     {
+      "content": "81511",
+      "span": {
+       "offset": 137,
+       "length": 5
+      },
+      "confidence": 0.99,
+      "source": "D(1,2.4466,1.8676,2.8492,1.8674,2.8492,2.0084,2.4466,2.0095)"
+     },
+     {
+      "content": "Date",
+      "span": {
+       "offset": 163,
+       "length": 4
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.158,2.119,1.462,2.1193,1.462,2.2562,1.158,2.256)"
+     },
+     {
+      "content": "January",
+      "span": {
+       "offset": 177,
+       "length": 7
+      },
+      "confidence": 0.974,
+      "source": "D(1,2.179,2.1156,2.6838,2.1131,2.6838,2.2743,2.179,2.2767)"
+     },
+     {
+      "content": "31",
+      "span": {
+       "offset": 185,
+       "length": 2
+      },
+      "confidence": 0.974,
+      "source": "D(1,2.7193,2.1129,2.853,2.1121,2.853,2.2734,2.7193,2.2741)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 187,
+       "length": 1
+      },
+      "confidence": 0.972,
+      "source": "D(1,2.8721,2.112,2.9021,2.1118,2.9021,2.2732,2.8721,2.2733)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 189,
+       "length": 4
+      },
+      "confidence": 0.974,
+      "source": "D(1,2.943,2.1115,3.2705,2.109,3.2705,2.2713,2.943,2.273)"
+     },
+     {
+      "content": "Due",
+      "span": {
+       "offset": 214,
+       "length": 3
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.158,2.3698,1.4246,2.3666,1.4246,2.5042,1.158,2.5066)"
+     },
+     {
+      "content": "March",
+      "span": {
+       "offset": 227,
+       "length": 5
+      },
+      "confidence": 0.991,
+      "source": "D(1,2.1769,2.3611,2.5624,2.3612,2.5624,2.5142,2.1769,2.5162)"
+     },
+     {
+      "content": "2",
+      "span": {
+       "offset": 233,
+       "length": 1
+      },
+      "confidence": 0.967,
+      "source": "D(1,2.5984,2.3611,2.6781,2.3609,2.6781,2.5141,2.5984,2.5142)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 234,
+       "length": 1
+      },
+      "confidence": 0.965,
+      "source": "D(1,2.6807,2.3609,2.7115,2.3609,2.7115,2.514,2.6807,2.5141)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 236,
+       "length": 4
+      },
+      "confidence": 0.977,
+      "source": "D(1,2.7527,2.3608,3.0817,2.3593,3.0817,2.515,2.7527,2.514)"
+     },
+     {
+      "content": "Your",
+      "span": {
+       "offset": 261,
+       "length": 4
+      },
+      "confidence": 0.995,
+      "source": "D(1,1.1538,2.6132,1.4578,2.6135,1.4578,2.7585,1.1538,2.7582)"
+     },
+     {
+      "content": "order",
+      "span": {
+       "offset": 266,
+       "length": 5
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.4837,2.6136,1.8324,2.616,1.8324,2.761,1.4837,2.7586)"
+     },
+     {
+      "content": "PO",
+      "span": {
+       "offset": 281,
+       "length": 2
+      },
+      "confidence": 0.983,
+      "source": "D(1,2.179,2.6118,2.3763,2.6077,2.3763,2.752,2.179,2.7566)"
+     },
+     {
+      "content": "-",
+      "span": {
+       "offset": 283,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.381,2.6077,2.4262,2.6074,2.4262,2.7518,2.381,2.752)"
+     },
+     {
+      "content": "4295",
+      "span": {
+       "offset": 284,
+       "length": 4
+      },
+      "confidence": 0.997,
+      "source": "D(1,2.4167,2.6075,2.7496,2.6086,2.7496,2.7541,2.4167,2.7518)"
+     },
+     {
+      "content": "Description",
+      "span": {
+       "offset": 328,
+       "length": 11
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.1974,3.0905,1.9061,3.0912,1.9061,3.2469,1.1974,3.2463)"
+     },
+     {
+      "content": "Amount",
+      "span": {
+       "offset": 349,
+       "length": 6
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.79,3.0877,7.3005,3.091,7.3005,3.2314,6.79,3.2292)"
+     },
+     {
+      "content": "Project",
+      "span": {
+       "offset": 376,
+       "length": 7
+      },
+      "confidence": 0.995,
+      "source": "D(1,1.1964,3.3348,1.6393,3.3363,1.6393,3.5014,1.1964,3.5024)"
+     },
+     {
+      "content": "management",
+      "span": {
+       "offset": 384,
+       "length": 10
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.6719,3.3364,2.5006,3.3374,2.5006,3.4999,1.6719,3.5013)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 404,
+       "length": 1
+      },
+      "confidence": 0.991,
+      "source": "D(1,6.7693,3.3379,6.851,3.3383,6.851,3.4801,6.7693,3.4809)"
+     },
+     {
+      "content": "643.57",
+      "span": {
+       "offset": 405,
+       "length": 6
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.851,3.3383,7.2922,3.3369,7.2922,3.4807,6.851,3.4801)"
+     },
+     {
+      "content": "Security",
+      "span": {
+       "offset": 432,
+       "length": 8
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1943,3.585,1.7059,3.5855,1.7059,3.7491,1.1943,3.7505)"
+     },
+     {
+      "content": "assessment",
+      "span": {
+       "offset": 441,
+       "length": 10
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7413,3.5856,2.5006,3.589,2.5006,3.75,1.7413,3.749)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 461,
+       "length": 1
+      },
+      "confidence": 0.996,
+      "source": "D(1,6.6531,3.5856,6.7355,3.5864,6.7355,3.7366,6.6531,3.7355)"
+     },
+     {
+      "content": "4,542.84",
+      "span": {
+       "offset": 462,
+       "length": 8
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.7355,3.5864,7.2922,3.5859,7.2922,3.7329,6.7355,3.7366)"
+     },
+     {
+      "content": "Contract",
+      "span": {
+       "offset": 491,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.1974,3.8358,1.7348,3.8365,1.7348,3.9828,1.1974,3.9805)"
+     },
+     {
+      "content": "review",
+      "span": {
+       "offset": 500,
+       "length": 6
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7667,3.8365,2.179,3.8352,2.179,3.9822,1.7667,3.9829)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 516,
+       "length": 1
+      },
+      "confidence": 0.996,
+      "source": "D(1,6.6572,3.835,6.7361,3.835,6.7361,3.9854,6.6572,3.9854)"
+     },
+     {
+      "content": "3,353.97",
+      "span": {
+       "offset": 517,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.7385,3.835,7.2881,3.835,7.2881,3.9854,6.7385,3.9854)"
+     },
+     {
+      "content": "Subtotal",
+      "span": {
+       "offset": 546,
+       "length": 8
+      },
+      "confidence": 0.995,
+      "source": "D(1,1.1964,4.0825,1.7234,4.0843,1.7234,4.2293,1.1964,4.2276)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 564,
+       "length": 1
+      },
+      "confidence": 0.993,
+      "source": "D(1,6.6531,4.0829,6.7355,4.0823,6.7355,4.2349,6.6531,4.2365)"
+     },
+     {
+      "content": "8,540.38",
+      "span": {
+       "offset": 565,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.738,4.0823,7.2922,4.0864,7.2922,4.2376,6.738,4.2349)"
+     },
+     {
+      "content": "Tax",
+      "span": {
+       "offset": 594,
+       "length": 3
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1964,4.3204,1.4355,4.3282,1.4355,4.4946,1.1964,4.486)"
+     },
+     {
+      "content": "(",
+      "span": {
+       "offset": 598,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.4712,4.3288,1.518,4.3296,1.518,4.4961,1.4712,4.4952)"
+     },
+     {
+      "content": "20",
+      "span": {
+       "offset": 599,
+       "length": 2
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.5125,4.3295,1.672,4.3315,1.672,4.4981,1.5125,4.496)"
+     },
+     {
+      "content": "%",
+      "span": {
+       "offset": 601,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.6692,4.3315,1.793,4.3315,1.793,4.4979,1.6692,4.4981)"
+     },
+     {
+      "content": ")",
+      "span": {
+       "offset": 602,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.7903,4.3315,1.8563,4.3314,1.8563,4.4978,1.7903,4.4979)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 613,
+       "length": 1
+      },
+      "confidence": 0.981,
+      "source": "D(1,6.6531,4.3291,6.736,4.3291,6.736,4.4795,6.6531,4.4795)"
+     },
+     {
+      "content": "1,708.08",
+      "span": {
+       "offset": 614,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.7486,4.3291,7.2964,4.3291,7.2964,4.4795,6.7486,4.4795)"
+     },
+     {
+      "content": "Balance",
+      "span": {
+       "offset": 643,
+       "length": 7
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1984,4.5839,1.6942,4.5789,1.6942,4.7239,1.1984,4.7289)"
+     },
+     {
+      "content": "due",
+      "span": {
+       "offset": 651,
+       "length": 3
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7335,4.579,1.9839,4.5817,1.9839,4.7268,1.7335,4.724)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 664,
+       "length": 1
+      },
+      "confidence": 0.915,
+      "source": "D(1,6.5784,4.5761,6.6636,4.5767,6.6636,4.7272,6.5784,4.7277)"
+     },
+     {
+      "content": "10,248.46",
+      "span": {
+       "offset": 665,
+       "length": 9
+      },
+      "confidence": 0.997,
+      "source": "D(1,6.6762,4.5767,7.3005,4.5811,7.3005,4.7287,6.6762,4.7271)"
+     },
+     {
+      "content": "Questions",
+      "span": {
+       "offset": 697,
+       "length": 9
+      },
+      "confidence": 0.996,
+      "source": "D(1,1.0708,5.0883,1.6934,5.0888,1.6934,5.262,1.0708,5.26)"
+     },
+     {
+      "content": "about",
+      "span": {
+       "offset": 707,
+       "length": 5
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7366,5.0888,2.0912,5.0891,2.0912,5.2632,1.7366,5.2621)"
+     },
+     {
+      "content": "this",
+      "span": {
+       "offset": 713,
+       "length": 4
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.1229,5.0891,2.3391,5.0893,2.3391,5.264,2.1229,5.2633)"
+     },
+     {
+      "content": "bill",
+      "span": {
+       "offset": 718,
+       "length": 4
+      },
+      "confidence": 0.997,
+      "source": "D(1,2.3794,5.0893,2.5408,5.0894,2.5408,5.2646,2.3794,5.2641)"
+     },
+     {
+      "content": "?",
+      "span": {
+       "offset": 722,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.5524,5.0894,2.6187,5.0895,2.6187,5.2649,2.5524,5.2647)"
+     },
+     {
+      "content": "Contact",
+      "span": {
+       "offset": 724,
+       "length": 7
+      },
+      "confidence": 0.997,
+      "source": "D(1,2.6619,5.0895,3.1433,5.0898,3.1433,5.2659,2.6619,5.265)"
+     },
+     {
+      "content": "Priya",
+      "span": {
+       "offset": 732,
+       "length": 5
+      },
+      "confidence": 0.993,
+      "source": "D(1,3.1865,5.0898,3.4892,5.0898,3.4892,5.2657,3.1865,5.2659)"
+     },
+     {
+      "content": "Raman",
+      "span": {
+       "offset": 738,
+       "length": 5
+      },
+      "confidence": 0.994,
+      "source": "D(1,3.5439,5.0898,3.9763,5.0898,3.9763,5.2655,3.5439,5.2657)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 743,
+       "length": 1
+      },
+      "confidence": 0.997,
+      "source": "D(1,3.9821,5.0898,4.0109,5.0897,4.0109,5.2654,3.9821,5.2655)"
+     },
+     {
+      "content": "priya.raman@example.com",
+      "span": {
+       "offset": 745,
+       "length": 23
+      },
+      "confidence": 0.911,
+      "source": "D(1,4.0599,5.0897,5.7548,5.089,5.7548,5.2613,4.0599,5.2654)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 768,
+       "length": 1
+      },
+      "confidence": 0.996,
+      "source": "D(1,5.7634,5.089,5.7922,5.089,5.7923,5.2612,5.7634,5.2613)"
+     },
+     {
+      "content": "(",
+      "span": {
+       "offset": 770,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,5.8412,5.089,5.8845,5.0889,5.8845,5.2608,5.8413,5.2609)"
+     },
+     {
+      "content": "302",
+      "span": {
+       "offset": 771,
+       "length": 3
+      },
+      "confidence": 0.984,
+      "source": "D(1,5.8931,5.0889,6.1208,5.0887,6.1209,5.2597,5.8931,5.2607)"
+     },
+     {
+      "content": ")",
+      "span": {
+       "offset": 774,
+       "length": 1
+      },
+      "confidence": 0.995,
+      "source": "D(1,6.1237,5.0887,6.1641,5.0887,6.1641,5.2596,6.1237,5.2597)"
+     },
+     {
+      "content": "555-0184",
+      "span": {
+       "offset": 776,
+       "length": 8
+      },
+      "confidence": 0.937,
+      "source": "D(1,6.2016,5.0887,6.7896,5.0882,6.7896,5.2569,6.2016,5.2594)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 784,
+       "length": 1
+      },
+      "confidence": 0.969,
+      "source": "D(1,6.7953,5.0882,6.8357,5.0882,6.8357,5.2567,6.7953,5.2568)"
+     },
+     {
+      "content": "Page",
+      "span": {
+       "offset": 804,
+       "length": 4
+      },
+      "confidence": 0.988,
+      "source": "D(1,7.1345,10.3984,7.4012,10.3984,7.4012,10.5273,7.1345,10.5273)"
+     },
+     {
+      "content": "1",
+      "span": {
+       "offset": 809,
+       "length": 1
+      },
+      "confidence": 0.981,
+      "source": "D(1,7.4361,10.3984,7.4956,10.3984,7.4956,10.5273,7.4361,10.5273)"
+     }
+    ],
+    "lines": [
+     {
+      "content": "Brightwater Legal LLP",
+      "source": "D(1,2.9152,1.1263,5.574,1.1216,5.5745,1.3966,2.9157,1.4006)",
+      "span": {
+       "offset": 2,
+       "length": 21
+      }
+     },
+     {
+      "content": "Bill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington",
+      "source": "D(1,1.075,1.4809,5.2004,1.4809,5.2004,1.6553,1.0749,1.6552)",
+      "span": {
+       "offset": 25,
+       "length": 65
+      }
+     },
+     {
+      "content": "Our reference",
+      "source": "D(1,1.1611,1.867,2.0318,1.8683,2.0316,2.0117,1.1609,2.0104)",
+      "span": {
+       "offset": 110,
+       "length": 13
+      }
+     },
+     {
+      "content": "INV-81511",
+      "source": "D(1,2.1789,1.8675,2.8492,1.8674,2.8493,2.0094,2.179,2.0095)",
+      "span": {
+       "offset": 133,
+       "length": 9
+      }
+     },
+     {
+      "content": "Date",
+      "source": "D(1,1.158,2.1183,1.4621,2.1185,1.462,2.2562,1.1579,2.256)",
+      "span": {
+       "offset": 163,
+       "length": 4
+      }
+     },
+     {
+      "content": "January 31, 2026",
+      "source": "D(1,2.1781,2.1147,3.2705,2.109,3.2705,2.2713,2.179,2.2769)",
+      "span": {
+       "offset": 177,
+       "length": 16
+      }
+     },
+     {
+      "content": "Due",
+      "source": "D(1,1.1567,2.3689,1.4246,2.3665,1.4259,2.5042,1.158,2.5066)",
+      "span": {
+       "offset": 214,
+       "length": 3
+      }
+     },
+     {
+      "content": "March 2, 2026",
+      "source": "D(1,2.1767,2.3605,3.0817,2.3593,3.0819,2.515,2.1769,2.5162)",
+      "span": {
+       "offset": 227,
+       "length": 13
+      }
+     },
+     {
+      "content": "Your order",
+      "source": "D(1,1.1538,2.613,1.833,2.6151,1.8324,2.761,1.1532,2.7582)",
+      "span": {
+       "offset": 261,
+       "length": 10
+      }
+     },
+     {
+      "content": "PO-4295",
+      "source": "D(1,2.1783,2.6083,2.7496,2.6058,2.7503,2.7541,2.179,2.7566)",
+      "span": {
+       "offset": 281,
+       "length": 7
+      }
+     },
+     {
+      "content": "Description",
+      "source": "D(1,1.1974,3.0905,1.9062,3.0912,1.9061,3.2496,1.1972,3.2492)",
+      "span": {
+       "offset": 328,
+       "length": 11
+      }
+     },
+     {
+      "content": "Amount",
+      "source": "D(1,6.79,3.0877,7.3015,3.091,7.3005,3.2328,6.79,3.2294)",
+      "span": {
+       "offset": 349,
+       "length": 6
+      }
+     },
+     {
+      "content": "Project management",
+      "source": "D(1,1.1964,3.3348,2.5006,3.3348,2.5006,3.5024,1.1964,3.5024)",
+      "span": {
+       "offset": 376,
+       "length": 18
+      }
+     },
+     {
+      "content": "£643.57",
+      "source": "D(1,6.7692,3.3371,7.2922,3.3369,7.2923,3.4807,6.7693,3.4809)",
+      "span": {
+       "offset": 404,
+       "length": 7
+      }
+     },
+     {
+      "content": "Security assessment",
+      "source": "D(1,1.1943,3.585,2.5006,3.585,2.5006,3.7505,1.1943,3.7505)",
+      "span": {
+       "offset": 432,
+       "length": 19
+      }
+     },
+     {
+      "content": "£4,542.84",
+      "source": "D(1,6.6531,3.5856,7.2923,3.5859,7.2922,3.7387,6.653,3.7384)",
+      "span": {
+       "offset": 461,
+       "length": 9
+      }
+     },
+     {
+      "content": "Contract review",
+      "source": "D(1,1.1973,3.8358,2.179,3.8352,2.1791,3.9828,1.1974,3.9835)",
+      "span": {
+       "offset": 491,
+       "length": 15
+      }
+     },
+     {
+      "content": "£3,353.97",
+      "source": "D(1,6.6572,3.835,7.2881,3.835,7.2881,3.9854,6.6572,3.9854)",
+      "span": {
+       "offset": 516,
+       "length": 9
+      }
+     },
+     {
+      "content": "Subtotal",
+      "source": "D(1,1.1964,4.0826,1.7239,4.0843,1.7234,4.2307,1.1959,4.2289)",
+      "span": {
+       "offset": 546,
+       "length": 8
+      }
+     },
+     {
+      "content": "£8,540.38",
+      "source": "D(1,6.6531,4.0809,7.2925,4.0821,7.2922,4.2376,6.6528,4.2365)",
+      "span": {
+       "offset": 564,
+       "length": 9
+      }
+     },
+     {
+      "content": "Tax (20%)",
+      "source": "D(1,1.1964,4.3204,1.859,4.3315,1.8562,4.5008,1.1953,4.4908)",
+      "span": {
+       "offset": 594,
+       "length": 9
+      }
+     },
+     {
+      "content": "£1,708.08",
+      "source": "D(1,6.6531,4.3291,7.2964,4.3291,7.2964,4.4795,6.6531,4.4795)",
+      "span": {
+       "offset": 613,
+       "length": 9
+      }
+     },
+     {
+      "content": "Balance due",
+      "source": "D(1,1.198,4.5803,1.9839,4.5783,1.9843,4.7268,1.1984,4.7289)",
+      "span": {
+       "offset": 643,
+       "length": 11
+      }
+     },
+     {
+      "content": "£10,248.46",
+      "source": "D(1,6.5784,4.5761,7.3007,4.5771,7.3005,4.7287,6.5782,4.7277)",
+      "span": {
+       "offset": 664,
+       "length": 10
+      }
+     },
+     {
+      "content": "Questions about this bill? Contact Priya Raman, priya.raman@example.com, (302) 555-0184.",
+      "source": "D(1,1.0708,5.0883,6.8357,5.0882,6.8357,5.2659,1.0708,5.2661)",
+      "span": {
+       "offset": 697,
+       "length": 88
+      }
+     },
+     {
+      "content": "Page 1",
+      "source": "D(1,7.1345,10.3984,7.4956,10.3984,7.4956,10.5273,7.1345,10.5273)",
+      "span": {
+       "offset": 804,
+       "length": 6
+      }
+     }
+    ]
+   }
+  ],
+  "paragraphs": [
+   {
+    "role": "title",
+    "content": "Brightwater Legal LLP",
+    "source": "D(1,2.9152,1.1263,5.574,1.1216,5.5745,1.3966,2.9157,1.4014)",
+    "span": {
+     "offset": 0,
+     "length": 23
+    }
+   },
+   {
+    "content": "Bill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington",
+    "source": "D(1,1.075,1.4809,5.2004,1.4809,5.2004,1.6553,1.0749,1.6552)",
+    "span": {
+     "offset": 25,
+     "length": 65
+    }
+   },
+   {
+    "content": "Our reference",
+    "source": "D(1,1.1611,1.8627,2.0325,1.8683,2.0316,2.0145,1.1602,2.0088)",
+    "span": {
+     "offset": 110,
+     "length": 13
+    }
+   },
+   {
+    "content": "INV-81511",
+    "source": "D(1,2.1789,1.8678,2.8492,1.8674,2.8493,2.0092,2.179,2.0096)",
+    "span": {
+     "offset": 133,
+     "length": 9
+    }
+   },
+   {
+    "content": "Date",
+    "source": "D(1,1.158,2.119,1.4621,2.1193,1.462,2.2562,1.1579,2.256)",
+    "span": {
+     "offset": 163,
+     "length": 4
+    }
+   },
+   {
+    "content": "January 31, 2026",
+    "source": "D(1,2.1781,2.1151,3.2705,2.109,3.2714,2.2713,2.179,2.2773)",
+    "span": {
+     "offset": 177,
+     "length": 16
+    }
+   },
+   {
+    "content": "Due",
+    "source": "D(1,1.1565,2.3694,1.4246,2.3666,1.4261,2.5042,1.158,2.507)",
+    "span": {
+     "offset": 214,
+     "length": 3
+    }
+   },
+   {
+    "content": "March 2, 2026",
+    "source": "D(1,2.1766,2.3608,3.0817,2.3593,3.0819,2.515,2.1769,2.5165)",
+    "span": {
+     "offset": 227,
+     "length": 13
+    }
+   },
+   {
+    "content": "Your order",
+    "source": "D(1,1.1538,2.6113,1.8334,2.616,1.8324,2.7629,1.1528,2.7582)",
+    "span": {
+     "offset": 261,
+     "length": 10
+    }
+   },
+   {
+    "content": "PO-4295",
+    "source": "D(1,2.1782,2.6086,2.7496,2.6058,2.7504,2.7541,2.179,2.757)",
+    "span": {
+     "offset": 281,
+     "length": 7
+    }
+   },
+   {
+    "content": "Description",
+    "source": "D(1,1.1974,3.0905,1.9062,3.0912,1.9061,3.2469,1.1972,3.2463)",
+    "span": {
+     "offset": 328,
+     "length": 11
+    }
+   },
+   {
+    "content": "Amount",
+    "source": "D(1,6.79,3.0877,7.3013,3.0904,7.3005,3.232,6.7893,3.2292)",
+    "span": {
+     "offset": 349,
+     "length": 6
+    }
+   },
+   {
+    "content": "Project management",
+    "source": "D(1,1.1964,3.3348,2.5007,3.3356,2.5006,3.5032,1.1962,3.5024)",
+    "span": {
+     "offset": 376,
+     "length": 18
+    }
+   },
+   {
+    "content": "£643.57",
+    "source": "D(1,6.7692,3.3374,7.2922,3.3369,7.2924,3.4807,6.7693,3.4812)",
+    "span": {
+     "offset": 404,
+     "length": 7
+    }
+   },
+   {
+    "content": "Security assessment",
+    "source": "D(1,1.1943,3.5841,2.5011,3.5878,2.5006,3.7543,1.1938,3.7505)",
+    "span": {
+     "offset": 432,
+     "length": 19
+    }
+   },
+   {
+    "content": "£4,542.84",
+    "source": "D(1,6.6532,3.5782,7.294,3.5859,7.2921,3.7433,6.6513,3.7356)",
+    "span": {
+     "offset": 461,
+     "length": 9
+    }
+   },
+   {
+    "content": "Contract review",
+    "source": "D(1,1.1974,3.8325,2.1794,3.8352,2.179,3.984,1.197,3.9813)",
+    "span": {
+     "offset": 491,
+     "length": 15
+    }
+   },
+   {
+    "content": "£3,353.97",
+    "source": "D(1,6.6572,3.835,7.2881,3.835,7.2881,3.9854,6.6572,3.9854)",
+    "span": {
+     "offset": 516,
+     "length": 9
+    }
+   },
+   {
+    "content": "Subtotal",
+    "source": "D(1,1.1964,4.0825,1.7239,4.0843,1.7234,4.2293,1.1959,4.2276)",
+    "span": {
+     "offset": 546,
+     "length": 8
+    }
+   },
+   {
+    "content": "£8,540.38",
+    "source": "D(1,6.6531,4.0818,7.2932,4.0857,7.2922,4.2404,6.6521,4.2365)",
+    "span": {
+     "offset": 564,
+     "length": 9
+    }
+   },
+   {
+    "content": "Tax (20%)",
+    "source": "D(1,1.1964,4.3204,1.8585,4.3291,1.8562,4.5006,1.1941,4.4919)",
+    "span": {
+     "offset": 594,
+     "length": 9
+    }
+   },
+   {
+    "content": "£1,708.08",
+    "source": "D(1,6.6531,4.3291,7.2964,4.3291,7.2964,4.4795,6.6531,4.4795)",
+    "span": {
+     "offset": 613,
+     "length": 9
+    }
+   },
+   {
+    "content": "Balance due",
+    "source": "D(1,1.1985,4.573,1.9855,4.5818,1.9838,4.7376,1.1968,4.7289)",
+    "span": {
+     "offset": 643,
+     "length": 11
+    }
+   },
+   {
+    "content": "£10,248.46",
+    "source": "D(1,6.5784,4.5761,7.3012,4.5796,7.3005,4.7312,6.5776,4.7277)",
+    "span": {
+     "offset": 664,
+     "length": 10
+    }
+   },
+   {
+    "content": "Questions about this bill? Contact Priya Raman, priya.raman@example.com, (302) 555-0184.",
+    "source": "D(1,1.0708,5.0883,6.8357,5.0882,6.8357,5.2659,1.0708,5.2661)",
+    "span": {
+     "offset": 697,
+     "length": 88
+    }
+   },
+   {
+    "role": "pageNumber",
+    "content": "Page 1",
+    "source": "D(1,7.1345,10.3984,7.4956,10.3984,7.4956,10.5273,7.1345,10.5273)",
+    "span": {
+     "offset": 787,
+     "length": 27
+    }
+   }
+  ],
+  "sections": [
+   {
+    "span": {
+     "offset": 0,
+     "length": 785
+    },
+    "elements": [
+     "/paragraphs/0",
+     "/paragraphs/1",
+     "/tables/0",
+     "/tables/1",
+     "/paragraphs/24"
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 4,
+    "columnCount": 2,
+    "cells": [
+     {
+      "kind": "rowHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Our reference",
+      "source": "D(1,1.0991,1.8154,2.1125,1.8149,2.1117,2.0646,1.0988,2.0653)",
+      "span": {
+       "offset": 110,
+       "length": 13
+      },
+      "elements": [
+       "/paragraphs/2"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "INV-81511",
+      "source": "D(1,2.1125,1.8149,3.2988,1.8157,3.298,2.0647,2.1117,2.0646)",
+      "span": {
+       "offset": 133,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/3"
+      ]
+     },
+     {
+      "kind": "rowHeader",
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Date",
+      "source": "D(1,1.0988,2.0653,2.1117,2.0646,2.1114,2.3129,1.0987,2.3139)",
+      "span": {
+       "offset": 163,
+       "length": 4
+      },
+      "elements": [
+       "/paragraphs/4"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "January 31, 2026",
+      "source": "D(1,2.1117,2.0646,3.298,2.0647,3.2981,2.3129,2.1114,2.3129)",
+      "span": {
+       "offset": 177,
+       "length": 16
+      },
+      "elements": [
+       "/paragraphs/5"
+      ]
+     },
+     {
+      "kind": "rowHeader",
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Due",
+      "source": "D(1,1.0987,2.3139,2.1114,2.3129,2.1113,2.5568,1.0986,2.5575)",
+      "span": {
+       "offset": 214,
+       "length": 3
+      },
+      "elements": [
+       "/paragraphs/6"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "March 2, 2026",
+      "source": "D(1,2.1114,2.3129,3.2981,2.3129,3.2981,2.5569,2.1113,2.5568)",
+      "span": {
+       "offset": 227,
+       "length": 13
+      },
+      "elements": [
+       "/paragraphs/7"
+      ]
+     },
+     {
+      "kind": "rowHeader",
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Your order",
+      "source": "D(1,1.0986,2.5575,2.1113,2.5568,2.1118,2.7904,1.099,2.7908)",
+      "span": {
+       "offset": 261,
+       "length": 10
+      },
+      "elements": [
+       "/paragraphs/8"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "PO-4295",
+      "source": "D(1,2.1113,2.5568,3.2981,2.5569,3.2982,2.7897,2.1118,2.7904)",
+      "span": {
+       "offset": 281,
+       "length": 7
+      },
+      "elements": [
+       "/paragraphs/9"
+      ]
+     }
+    ],
+    "source": "D(1,1.105,1.8289,3.2747,1.8262,3.285,2.7769,1.1144,2.7822)",
+    "span": {
+     "offset": 93,
+     "length": 215
+    }
+   },
+   {
+    "rowCount": 7,
+    "columnCount": 2,
+    "cells": [
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Description",
+      "source": "D(1,1.1134,3.0218,5.7032,3.0222,5.7026,3.2745,1.1132,3.2741)",
+      "span": {
+       "offset": 328,
+       "length": 11
+      },
+      "elements": [
+       "/paragraphs/10"
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Amount",
+      "source": "D(1,5.7032,3.0222,7.3732,3.0229,7.3726,3.2752,5.7026,3.2745)",
+      "span": {
+       "offset": 349,
+       "length": 6
+      },
+      "elements": [
+       "/paragraphs/11"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Project management",
+      "source": "D(1,1.1132,3.2741,5.7026,3.2745,5.7029,3.5244,1.1135,3.5248)",
+      "span": {
+       "offset": 376,
+       "length": 18
+      },
+      "elements": [
+       "/paragraphs/12"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£643.57",
+      "source": "D(1,5.7026,3.2745,7.3726,3.2752,7.373,3.525,5.7029,3.5244)",
+      "span": {
+       "offset": 404,
+       "length": 7
+      },
+      "elements": [
+       "/paragraphs/13"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Security assessment",
+      "source": "D(1,1.1135,3.5248,5.7029,3.5244,5.7031,3.7747,1.1134,3.7744)",
+      "span": {
+       "offset": 432,
+       "length": 19
+      },
+      "elements": [
+       "/paragraphs/14"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£4,542.84",
+      "source": "D(1,5.7029,3.5244,7.373,3.525,7.3732,3.7753,5.7031,3.7747)",
+      "span": {
+       "offset": 461,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/15"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Contract review",
+      "source": "D(1,1.1134,3.7744,5.7031,3.7747,5.7028,4.0255,1.1136,4.0257)",
+      "span": {
+       "offset": 491,
+       "length": 15
+      },
+      "elements": [
+       "/paragraphs/16"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£3,353.97",
+      "source": "D(1,5.7031,3.7747,7.3732,3.7753,7.3732,4.0262,5.7028,4.0255)",
+      "span": {
+       "offset": 516,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/17"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 4,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Subtotal",
+      "source": "D(1,1.1136,4.0257,5.7028,4.0255,5.7028,4.2739,1.1131,4.2741)",
+      "span": {
+       "offset": 546,
+       "length": 8
+      },
+      "elements": [
+       "/paragraphs/18"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 4,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£8,540.38",
+      "source": "D(1,5.7028,4.0255,7.3732,4.0262,7.3733,4.2745,5.7028,4.2739)",
+      "span": {
+       "offset": 564,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/19"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 5,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Tax (20%)",
+      "source": "D(1,1.1131,4.2741,5.7028,4.2739,5.7029,4.527,1.1135,4.5272)",
+      "span": {
+       "offset": 594,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/20"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 5,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£1,708.08",
+      "source": "D(1,5.7028,4.2739,7.3733,4.2745,7.3736,4.5277,5.7029,4.527)",
+      "span": {
+       "offset": 613,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/21"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 6,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Balance due",
+      "source": "D(1,1.1135,4.5272,5.7029,4.527,5.7031,4.7756,1.1137,4.7751)",
+      "span": {
+       "offset": 643,
+       "length": 11
+      },
+      "elements": [
+       "/paragraphs/22"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 6,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£10,248.46",
+      "source": "D(1,5.7029,4.527,7.3736,4.5277,7.3738,4.7759,5.7031,4.7756)",
+      "span": {
+       "offset": 664,
+       "length": 10
+      },
+      "elements": [
+       "/paragraphs/23"
+      ]
+     }
+    ],
+    "source": "D(1,1.0988,3.0105,7.3794,3.0078,7.3794,4.7722,1.0988,4.7776)",
+    "span": {
+     "offset": 311,
+     "length": 383
+    }
+   }
+  ],
+  "analyzerId": "invoice",
+  "mimeType": "application/pdf"
+ },
+ "values": {
+  "InvoiceNumber": "INV-81511",
+  "SupplierName": "Brightwater Legal LLP",
+  "InvoiceDate": "2026-01-31",
+  "DueDate": "2026-03-02",
+  "PurchaseOrder": "PO-4295",
+  "TotalAmount": 10248.46,
+  "Currency": "GBP",
+  "ExpenseCategory": "professional services",
+  "LineItems": [
+   {
+    "Description": "Project management",
+    "Amount": 643.57
+   },
+   {
+    "Description": "Security assessment",
+    "Amount": 4542.84
+   },
+   {
+    "Description": "Contract review",
+    "Amount": 3353.97
+   }
+  ]
+ },
+ "review": []
+}

@@ -1,0 +1,1858 @@
+{
+ "file": "invoice-12.pdf",
+ "analyzer": "invoice",
+ "seconds": 6.5,
+ "warnings": [],
+ "content": {
+  "path": "input1",
+  "markdown": "# Lindqvist Office Interiors\n\nBill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington\n\n\n<table>\n<tr>\n<td>Our reference</td>\n<td>HX-32810</td>\n</tr>\n<tr>\n<td>Date</td>\n<td>May 28, 2026</td>\n</tr>\n<tr>\n<td>Due</td>\n<td>June 27, 2026</td>\n</tr>\n<tr>\n<td>Your order</td>\n<td>PO-9042</td>\n</tr>\n</table>\n\n\n<table>\n<tr>\n<th>Description</th>\n<th>Amount</th>\n</tr>\n<tr>\n<td>Air conditioning service</td>\n<td>£1,017.81</td>\n</tr>\n<tr>\n<td>Meeting room chairs</td>\n<td>£3,231.87</td>\n</tr>\n<tr>\n<td>Office cleaning, monthly</td>\n<td>£1,894.40</td>\n</tr>\n<tr>\n<td>Subtotal</td>\n<td>£6,144.08</td>\n</tr>\n<tr>\n<td>Tax (20%)</td>\n<td>£1,228.82</td>\n</tr>\n<tr>\n<td>Balance due</td>\n<td>£7,372.90</td>\n</tr>\n</table>\n\n\nQuestions about this bill? Contact Priya Raman, priya.raman@example.com, (302) 555-0161.\n\n<!-- PageNumber: Page 1 -->\n",
+  "fields": {
+   "InvoiceNumber": {
+    "type": "string",
+    "valueString": "HX-32810",
+    "spans": [
+     {
+      "offset": 138,
+      "length": 8
+     }
+    ],
+    "confidence": 0.973,
+    "source": "D(1,2.1769,1.8610,2.8197,1.8681,2.8181,2.0127,2.1753,2.0056)"
+   },
+   "SupplierName": {
+    "type": "string",
+    "valueString": "Lindqvist Office Interiors",
+    "spans": [
+     {
+      "offset": 2,
+      "length": 26
+     }
+    ],
+    "confidence": 0.941,
+    "source": "D(1,2.7618,1.1224,5.7275,1.1189,5.7278,1.3873,2.7621,1.3908)"
+   },
+   "InvoiceDate": {
+    "type": "date",
+    "valueDate": "2026-05-28",
+    "spans": [
+     {
+      "offset": 181,
+      "length": 12
+     }
+    ],
+    "confidence": 0.972,
+    "source": "D(1,2.1783,2.1138,3.0319,2.1101,3.0326,2.2717,2.1790,2.2754)"
+   },
+   "DueDate": {
+    "type": "date",
+    "valueDate": "2026-06-27",
+    "spans": [
+     {
+      "offset": 227,
+      "length": 13
+     }
+    ],
+    "confidence": 0.951,
+    "source": "D(1,2.1788,2.3600,3.0734,2.3591,3.0736,2.5162,2.1790,2.5171)"
+   },
+   "PurchaseOrder": {
+    "type": "string",
+    "valueString": "PO-9042",
+    "spans": [
+     {
+      "offset": 281,
+      "length": 7
+     }
+    ],
+    "confidence": 0.966,
+    "source": "D(1,2.1790,2.6060,2.7496,2.6060,2.7496,2.7557,2.1790,2.7557)"
+   },
+   "TotalAmount": {
+    "type": "number",
+    "valueNumber": 7372.9,
+    "spans": [
+     {
+      "offset": 681,
+      "length": 9
+     }
+    ],
+    "confidence": 0.958,
+    "source": "D(1,6.6531,4.5765,7.2924,4.5772,7.2922,4.7310,6.6529,4.7304)"
+   },
+   "Currency": {
+    "type": "string",
+    "valueString": "GBP",
+    "spans": [
+     {
+      "offset": 410,
+      "length": 9
+     },
+     {
+      "offset": 469,
+      "length": 9
+     },
+     {
+      "offset": 533,
+      "length": 9
+     },
+     {
+      "offset": 581,
+      "length": 9
+     },
+     {
+      "offset": 630,
+      "length": 9
+     },
+     {
+      "offset": 681,
+      "length": 9
+     }
+    ],
+    "confidence": 0.922,
+    "source": "D(1,6.6572,3.3354,7.2839,3.3354,7.2839,3.4858,6.6572,3.4858);D(1,6.6572,3.5769,7.2892,3.5814,7.2880,3.7429,6.6561,3.7383);D(1,6.6529,3.8350,7.2881,3.8342,7.2883,3.9865,6.6531,3.9873);D(1,6.6531,4.0818,7.2971,4.0849,7.2964,4.2396,6.6524,4.2365);D(1,6.6528,4.3291,7.2964,4.3280,7.2967,4.4813,6.6531,4.4824);D(1,6.6531,4.5765,7.2924,4.5772,7.2922,4.7310,6.6529,4.7304)"
+   },
+   "ExpenseCategory": {
+    "type": "string",
+    "valueString": "facilities",
+    "spans": [
+     {
+      "offset": 376,
+      "length": 24
+     },
+     {
+      "offset": 499,
+      "length": 24
+     }
+    ],
+    "confidence": 0.778,
+    "source": "D(1,1.1932,3.3325,2.6421,3.3357,2.6417,3.5037,1.1928,3.5004);D(1,1.1964,3.8276,2.6986,3.8342,2.6978,4.0098,1.1956,4.0032)"
+   },
+   "LineItems": {
+    "type": "array",
+    "valueArray": [
+     {
+      "type": "object",
+      "valueObject": {
+       "Description": {
+        "type": "string",
+        "valueString": "Air conditioning service",
+        "spans": [
+         {
+          "offset": 376,
+          "length": 24
+         }
+        ],
+        "confidence": 0.823,
+        "source": "D(1,1.1932,3.3325,2.6421,3.3357,2.6417,3.5037,1.1928,3.5004)"
+       },
+       "Amount": {
+        "type": "number",
+        "valueNumber": 1017.81,
+        "spans": [
+         {
+          "offset": 410,
+          "length": 9
+         }
+        ],
+        "confidence": 0.846,
+        "source": "D(1,6.6572,3.3354,7.2839,3.3354,7.2839,3.4858,6.6572,3.4858)"
+       }
+      }
+     },
+     {
+      "type": "object",
+      "valueObject": {
+       "Description": {
+        "type": "string",
+        "valueString": "Meeting room chairs",
+        "spans": [
+         {
+          "offset": 440,
+          "length": 19
+         }
+        ],
+        "confidence": 0.823,
+        "source": "D(1,1.1961,3.5839,2.4736,3.5816,2.4739,3.7484,1.1964,3.7507)"
+       },
+       "Amount": {
+        "type": "number",
+        "valueNumber": 3231.87,
+        "spans": [
+         {
+          "offset": 469,
+          "length": 9
+         }
+        ],
+        "confidence": 0.846,
+        "source": "D(1,6.6572,3.5769,7.2892,3.5814,7.2880,3.7429,6.6561,3.7383)"
+       }
+      }
+     },
+     {
+      "type": "object",
+      "valueObject": {
+       "Description": {
+        "type": "string",
+        "valueString": "Office cleaning, monthly",
+        "spans": [
+         {
+          "offset": 499,
+          "length": 24
+         }
+        ],
+        "confidence": 0.783,
+        "source": "D(1,1.1964,3.8276,2.6986,3.8342,2.6978,4.0098,1.1956,4.0032)"
+       },
+       "Amount": {
+        "type": "number",
+        "valueNumber": 1894.4,
+        "spans": [
+         {
+          "offset": 533,
+          "length": 9
+         }
+        ],
+        "confidence": 0.789,
+        "source": "D(1,6.6529,3.8350,7.2881,3.8342,7.2883,3.9865,6.6531,3.9873)"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "kind": "document",
+  "startPageNumber": 1,
+  "endPageNumber": 1,
+  "unit": "inch",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": 0,
+    "width": 8.5,
+    "height": 11,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 831
+     }
+    ],
+    "words": [
+     {
+      "content": "Lindqvist",
+      "span": {
+       "offset": 2,
+       "length": 9
+      },
+      "confidence": 0.993,
+      "source": "D(1,2.7621,1.1224,3.8785,1.1215,3.8785,1.3892,2.7621,1.3908)"
+     },
+     {
+      "content": "Office",
+      "span": {
+       "offset": 12,
+       "length": 6
+      },
+      "confidence": 0.996,
+      "source": "D(1,3.9403,1.1215,4.6508,1.1223,4.6508,1.3865,3.9403,1.389)"
+     },
+     {
+      "content": "Interiors",
+      "span": {
+       "offset": 19,
+       "length": 9
+      },
+      "confidence": 0.988,
+      "source": "D(1,4.7302,1.1224,5.7275,1.1254,5.7275,1.3807,4.7302,1.3863)"
+     },
+     {
+      "content": "Bill",
+      "span": {
+       "offset": 30,
+       "length": 4
+      },
+      "confidence": 0.994,
+      "source": "D(1,1.075,1.4805,1.2575,1.4803,1.2575,1.6524,1.075,1.652)"
+     },
+     {
+      "content": "to",
+      "span": {
+       "offset": 35,
+       "length": 2
+      },
+      "confidence": 0.995,
+      "source": "D(1,1.2951,1.4803,1.4081,1.4802,1.4081,1.6528,1.2951,1.6525)"
+     },
+     {
+      "content": ":",
+      "span": {
+       "offset": 37,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.4197,1.4802,1.4487,1.4801,1.4487,1.6529,1.4197,1.6528)"
+     },
+     {
+      "content": "NovaPay",
+      "span": {
+       "offset": 39,
+       "length": 7
+      },
+      "confidence": 0.991,
+      "source": "D(1,1.4921,1.4801,2.0542,1.4795,2.0542,1.6544,1.4921,1.653)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 46,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.0571,1.4795,2.0889,1.4795,2.0889,1.6545,2.0571,1.6544)"
+     },
+     {
+      "content": "Accounts",
+      "span": {
+       "offset": 48,
+       "length": 8
+      },
+      "confidence": 0.996,
+      "source": "D(1,2.1237,1.4794,2.7031,1.4791,2.7031,1.6555,2.1237,1.6545)"
+     },
+     {
+      "content": "Payable",
+      "span": {
+       "offset": 57,
+       "length": 7
+      },
+      "confidence": 0.994,
+      "source": "D(1,2.7466,1.4791,3.2391,1.4791,3.2391,1.6558,2.7466,1.6555)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 64,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,3.2449,1.4791,3.2739,1.4791,3.2739,1.6559,3.2449,1.6558)"
+     },
+     {
+      "content": "200",
+      "span": {
+       "offset": 66,
+       "length": 3
+      },
+      "confidence": 0.928,
+      "source": "D(1,3.3173,1.4791,3.5491,1.4791,3.5491,1.656,3.3173,1.6559)"
+     },
+     {
+      "content": "Harbor",
+      "span": {
+       "offset": 70,
+       "length": 6
+      },
+      "confidence": 0.932,
+      "source": "D(1,3.6012,1.4791,4.0213,1.4794,4.0213,1.656,3.6012,1.6561)"
+     },
+     {
+      "content": "Street",
+      "span": {
+       "offset": 77,
+       "length": 6
+      },
+      "confidence": 0.993,
+      "source": "D(1,4.0561,1.4794,4.4327,1.4798,4.4327,1.6555,4.0561,1.6559)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 83,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,4.4269,1.4798,4.4559,1.4798,4.4559,1.6555,4.4269,1.6555)"
+     },
+     {
+      "content": "Wilmington",
+      "span": {
+       "offset": 85,
+       "length": 10
+      },
+      "confidence": 0.991,
+      "source": "D(1,4.4964,1.4799,5.2004,1.4806,5.2004,1.6546,4.4964,1.6554)"
+     },
+     {
+      "content": "Our",
+      "span": {
+       "offset": 115,
+       "length": 3
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.158,1.8659,1.3972,1.8673,1.3972,2.0114,1.158,2.0098)"
+     },
+     {
+      "content": "reference",
+      "span": {
+       "offset": 119,
+       "length": 9
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.4327,1.8675,2.0295,1.8668,2.0295,2.0102,1.4327,2.0117)"
+     },
+     {
+      "content": "HX",
+      "span": {
+       "offset": 138,
+       "length": 2
+      },
+      "confidence": 0.982,
+      "source": "D(1,2.1769,1.8627,2.3749,1.8652,2.3749,2.0076,2.1769,2.0024)"
+     },
+     {
+      "content": "-",
+      "span": {
+       "offset": 140,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.3749,1.8652,2.4244,1.8656,2.4244,2.0083,2.3749,2.0076)"
+     },
+     {
+      "content": "32810",
+      "span": {
+       "offset": 141,
+       "length": 5
+      },
+      "confidence": 0.994,
+      "source": "D(1,2.4197,1.8656,2.8181,1.8681,2.8181,2.0083,2.4197,2.0083)"
+     },
+     {
+      "content": "Date",
+      "span": {
+       "offset": 167,
+       "length": 4
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.158,2.1176,1.463,2.1165,1.463,2.2561,1.158,2.2572)"
+     },
+     {
+      "content": "May",
+      "span": {
+       "offset": 181,
+       "length": 3
+      },
+      "confidence": 0.987,
+      "source": "D(1,2.179,2.1143,2.4455,2.1137,2.4455,2.2737,2.179,2.2754)"
+     },
+     {
+      "content": "28",
+      "span": {
+       "offset": 185,
+       "length": 2
+      },
+      "confidence": 0.979,
+      "source": "D(1,2.4721,2.1136,2.6294,2.1128,2.6294,2.2727,2.4721,2.2735)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 187,
+       "length": 1
+      },
+      "confidence": 0.974,
+      "source": "D(1,2.6347,2.1128,2.664,2.1127,2.664,2.2725,2.6347,2.2726)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 189,
+       "length": 4
+      },
+      "confidence": 0.983,
+      "source": "D(1,2.7067,2.1125,3.0319,2.1101,3.0319,2.2707,2.7067,2.2722)"
+     },
+     {
+      "content": "Due",
+      "span": {
+       "offset": 214,
+       "length": 3
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.158,2.3698,1.4267,2.367,1.4267,2.5051,1.158,2.5069)"
+     },
+     {
+      "content": "June",
+      "span": {
+       "offset": 227,
+       "length": 4
+      },
+      "confidence": 0.982,
+      "source": "D(1,2.179,2.3602,2.4798,2.3602,2.4798,2.5154,2.179,2.5171)"
+     },
+     {
+      "content": "27",
+      "span": {
+       "offset": 232,
+       "length": 2
+      },
+      "confidence": 0.939,
+      "source": "D(1,2.517,2.3601,2.6688,2.3599,2.6687,2.5152,2.517,2.5153)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 234,
+       "length": 1
+      },
+      "confidence": 0.938,
+      "source": "D(1,2.6767,2.3599,2.7087,2.3599,2.7087,2.5151,2.6767,2.5152)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 236,
+       "length": 4
+      },
+      "confidence": 0.944,
+      "source": "D(1,2.7513,2.3598,3.0734,2.3591,3.0734,2.5161,2.7513,2.5151)"
+     },
+     {
+      "content": "Your",
+      "span": {
+       "offset": 261,
+       "length": 4
+      },
+      "confidence": 0.996,
+      "source": "D(1,1.1517,2.6123,1.4595,2.6127,1.4595,2.7587,1.1517,2.7574)"
+     },
+     {
+      "content": "order",
+      "span": {
+       "offset": 266,
+       "length": 5
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.4871,2.6127,1.8324,2.6145,1.8324,2.7609,1.4871,2.7589)"
+     },
+     {
+      "content": "PO",
+      "span": {
+       "offset": 281,
+       "length": 2
+      },
+      "confidence": 0.983,
+      "source": "D(1,2.179,2.6081,2.3763,2.6061,2.3763,2.7527,2.179,2.7544)"
+     },
+     {
+      "content": "-",
+      "span": {
+       "offset": 283,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.3811,2.6061,2.4262,2.606,2.4263,2.7528,2.3811,2.7527)"
+     },
+     {
+      "content": "9042",
+      "span": {
+       "offset": 284,
+       "length": 4
+      },
+      "confidence": 0.997,
+      "source": "D(1,2.4239,2.606,2.7496,2.6068,2.7496,2.7557,2.4239,2.7528)"
+     },
+     {
+      "content": "Description",
+      "span": {
+       "offset": 328,
+       "length": 11
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1964,3.0878,1.9061,3.0885,1.9061,3.2476,1.1964,3.2497)"
+     },
+     {
+      "content": "Amount",
+      "span": {
+       "offset": 349,
+       "length": 6
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.7942,3.0969,7.3005,3.0911,7.3005,3.2359,6.7942,3.2407)"
+     },
+     {
+      "content": "Air",
+      "span": {
+       "offset": 376,
+       "length": 3
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.1932,3.3333,1.3743,3.334,1.3743,3.5008,1.1932,3.4999)"
+     },
+     {
+      "content": "conditioning",
+      "span": {
+       "offset": 380,
+       "length": 12
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.4072,3.3341,2.1452,3.336,2.1452,3.5023,1.4072,3.5009)"
+     },
+     {
+      "content": "service",
+      "span": {
+       "offset": 393,
+       "length": 7
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.1863,3.336,2.6417,3.3357,2.6417,3.5001,2.1863,3.5022)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 410,
+       "length": 1
+      },
+      "confidence": 0.993,
+      "source": "D(1,6.6572,3.3354,6.7356,3.3354,6.7356,3.4858,6.6572,3.4858)"
+     },
+     {
+      "content": "1,017.81",
+      "span": {
+       "offset": 411,
+       "length": 8
+      },
+      "confidence": 0.997,
+      "source": "D(1,6.7478,3.3354,7.2839,3.3354,7.2839,3.4858,6.7478,3.4858)"
+     },
+     {
+      "content": "Meeting",
+      "span": {
+       "offset": 440,
+       "length": 7
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.1964,3.5844,1.6918,3.583,1.6918,3.7495,1.1964,3.7507)"
+     },
+     {
+      "content": "room",
+      "span": {
+       "offset": 448,
+       "length": 4
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7359,3.583,2.0414,3.5828,2.0414,3.7485,1.7359,3.7494)"
+     },
+     {
+      "content": "chairs",
+      "span": {
+       "offset": 453,
+       "length": 6
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.0855,3.5828,2.4736,3.5836,2.4736,3.7469,2.0855,3.7484)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 469,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.6572,3.5827,6.7335,3.5832,6.7335,3.7388,6.6572,3.7382)"
+     },
+     {
+      "content": "3,231.87",
+      "span": {
+       "offset": 470,
+       "length": 8
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.7387,3.5832,7.2881,3.5814,7.2881,3.7359,6.7387,3.7389)"
+     },
+     {
+      "content": "Office",
+      "span": {
+       "offset": 499,
+       "length": 6
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.1964,3.8293,1.5632,3.8328,1.5632,4.0046,1.1964,4.0012)"
+     },
+     {
+      "content": "cleaning",
+      "span": {
+       "offset": 506,
+       "length": 8
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.603,3.8331,2.1177,3.8354,2.1177,4.0072,1.603,4.005)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 514,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.1233,3.8354,2.1546,3.8355,2.1546,4.0074,2.1233,4.0073)"
+     },
+     {
+      "content": "monthly",
+      "span": {
+       "offset": 516,
+       "length": 7
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.1944,3.8356,2.6978,3.8342,2.6978,4.006,2.1944,4.0075)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 533,
+       "length": 1
+      },
+      "confidence": 0.962,
+      "source": "D(1,6.6531,3.835,6.7374,3.835,6.7374,3.9868,6.6531,3.9873)"
+     },
+     {
+      "content": "1,894.40",
+      "span": {
+       "offset": 534,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.7473,3.835,7.2881,3.835,7.2881,3.9853,6.7473,3.9867)"
+     },
+     {
+      "content": "Subtotal",
+      "span": {
+       "offset": 563,
+       "length": 8
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1953,4.0799,1.7266,4.0816,1.7266,4.232,1.1964,4.2303)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 581,
+       "length": 1
+      },
+      "confidence": 0.989,
+      "source": "D(1,6.6531,4.0828,6.7335,4.0823,6.7335,4.235,6.6531,4.2365)"
+     },
+     {
+      "content": "6,144.08",
+      "span": {
+       "offset": 582,
+       "length": 8
+      },
+      "confidence": 0.994,
+      "source": "D(1,6.7385,4.0822,7.2964,4.0854,7.2964,4.237,6.7385,4.2349)"
+     },
+     {
+      "content": "Tax",
+      "span": {
+       "offset": 611,
+       "length": 3
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1953,4.3189,1.4349,4.3254,1.4355,4.4948,1.1964,4.487)"
+     },
+     {
+      "content": "(",
+      "span": {
+       "offset": 615,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.4679,4.3259,1.5175,4.3267,1.518,4.4966,1.4685,4.4956)"
+     },
+     {
+      "content": "20",
+      "span": {
+       "offset": 616,
+       "length": 2
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.512,4.3267,1.6717,4.3288,1.672,4.4995,1.5125,4.4965)"
+     },
+     {
+      "content": "%",
+      "span": {
+       "offset": 618,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.669,4.3288,1.7929,4.3293,1.793,4.5007,1.6692,4.4995)"
+     },
+     {
+      "content": ")",
+      "span": {
+       "offset": 619,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.7902,4.3293,1.8563,4.3296,1.8563,4.5013,1.7903,4.5007)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 630,
+       "length": 1
+      },
+      "confidence": 0.992,
+      "source": "D(1,6.6531,4.3291,6.7385,4.3291,6.7385,4.4818,6.6531,4.4824)"
+     },
+     {
+      "content": "1,228.82",
+      "span": {
+       "offset": 631,
+       "length": 8
+      },
+      "confidence": 0.996,
+      "source": "D(1,6.7511,4.3291,7.2964,4.3291,7.2964,4.4799,6.7511,4.4817)"
+     },
+     {
+      "content": "Balance",
+      "span": {
+       "offset": 660,
+       "length": 7
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1984,4.5794,1.6918,4.579,1.6918,4.7255,1.1984,4.7246)"
+     },
+     {
+      "content": "due",
+      "span": {
+       "offset": 668,
+       "length": 3
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7335,4.5789,1.9839,4.5786,1.9839,4.7293,1.7335,4.7258)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 681,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.6531,4.5768,6.7355,4.5767,6.7355,4.7293,6.6531,4.7304)"
+     },
+     {
+      "content": "7,372.90",
+      "span": {
+       "offset": 682,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.7405,4.5766,7.2922,4.5781,7.2922,4.7288,6.7405,4.7292)"
+     },
+     {
+      "content": "Questions",
+      "span": {
+       "offset": 713,
+       "length": 9
+      },
+      "confidence": 0.995,
+      "source": "D(1,1.0708,5.0887,1.6955,5.0885,1.6955,5.2623,1.0708,5.2603)"
+     },
+     {
+      "content": "about",
+      "span": {
+       "offset": 723,
+       "length": 5
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7362,5.0885,2.0878,5.0884,2.0878,5.2636,1.7362,5.2624)"
+     },
+     {
+      "content": "this",
+      "span": {
+       "offset": 729,
+       "length": 4
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.1227,5.0884,2.3406,5.0884,2.3406,5.2644,2.1227,5.2637)"
+     },
+     {
+      "content": "bill",
+      "span": {
+       "offset": 734,
+       "length": 4
+      },
+      "confidence": 0.996,
+      "source": "D(1,2.3813,5.0884,2.5469,5.0883,2.5469,5.2651,2.3813,5.2645)"
+     },
+     {
+      "content": "?",
+      "span": {
+       "offset": 738,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.5527,5.0883,2.6224,5.0883,2.6224,5.2653,2.5527,5.2651)"
+     },
+     {
+      "content": "Contact",
+      "span": {
+       "offset": 740,
+       "length": 7
+      },
+      "confidence": 0.997,
+      "source": "D(1,2.6631,5.0883,3.1455,5.0882,3.1455,5.2665,2.6631,5.2655)"
+     },
+     {
+      "content": "Priya",
+      "span": {
+       "offset": 748,
+       "length": 5
+      },
+      "confidence": 0.993,
+      "source": "D(1,3.1891,5.0882,3.4912,5.0881,3.4912,5.2663,3.189,5.2665)"
+     },
+     {
+      "content": "Raman",
+      "span": {
+       "offset": 754,
+       "length": 5
+      },
+      "confidence": 0.994,
+      "source": "D(1,3.5435,5.088,3.9765,5.0879,3.9765,5.2662,3.5435,5.2663)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 759,
+       "length": 1
+      },
+      "confidence": 0.997,
+      "source": "D(1,3.9823,5.0879,4.0114,5.0879,4.0114,5.2661,3.9823,5.2662)"
+     },
+     {
+      "content": "priya.raman@example.com",
+      "span": {
+       "offset": 761,
+       "length": 23
+      },
+      "confidence": 0.916,
+      "source": "D(1,4.0608,5.0879,5.7548,5.0873,5.7548,5.2624,4.0608,5.2661)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 784,
+       "length": 1
+      },
+      "confidence": 0.995,
+      "source": "D(1,5.7635,5.0872,5.7926,5.0872,5.7926,5.2622,5.7635,5.2623)"
+     },
+     {
+      "content": "(",
+      "span": {
+       "offset": 786,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,5.8449,5.0872,5.8855,5.0872,5.8855,5.2618,5.8449,5.262)"
+     },
+     {
+      "content": "302",
+      "span": {
+       "offset": 787,
+       "length": 3
+      },
+      "confidence": 0.985,
+      "source": "D(1,5.8913,5.0872,6.118,5.0871,6.118,5.2609,5.8913,5.2618)"
+     },
+     {
+      "content": ")",
+      "span": {
+       "offset": 790,
+       "length": 1
+      },
+      "confidence": 0.995,
+      "source": "D(1,6.1209,5.0871,6.1616,5.0871,6.1616,5.2607,6.1209,5.2609)"
+     },
+     {
+      "content": "555-0161",
+      "span": {
+       "offset": 792,
+       "length": 8
+      },
+      "confidence": 0.939,
+      "source": "D(1,6.1993,5.0871,6.7718,5.0868,6.7718,5.2582,6.1993,5.2606)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 800,
+       "length": 1
+      },
+      "confidence": 0.971,
+      "source": "D(1,6.795,5.0868,6.8357,5.0868,6.8357,5.258,6.795,5.2581)"
+     },
+     {
+      "content": "Page",
+      "span": {
+       "offset": 820,
+       "length": 4
+      },
+      "confidence": 0.988,
+      "source": "D(1,7.1345,10.3984,7.4012,10.3984,7.4012,10.5273,7.1345,10.5273)"
+     },
+     {
+      "content": "1",
+      "span": {
+       "offset": 825,
+       "length": 1
+      },
+      "confidence": 0.981,
+      "source": "D(1,7.4361,10.3984,7.4956,10.3984,7.4956,10.5273,7.4361,10.5273)"
+     }
+    ],
+    "lines": [
+     {
+      "content": "Lindqvist Office Interiors",
+      "source": "D(1,2.7618,1.1224,5.7275,1.1193,5.7275,1.3878,2.7621,1.3908)",
+      "span": {
+       "offset": 2,
+       "length": 26
+      }
+     },
+     {
+      "content": "Bill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington",
+      "source": "D(1,1.075,1.479,5.2004,1.4792,5.2004,1.6562,1.0749,1.6561)",
+      "span": {
+       "offset": 30,
+       "length": 65
+      }
+     },
+     {
+      "content": "Our reference",
+      "source": "D(1,1.158,1.8659,2.0297,1.8668,2.0295,2.0124,1.1578,2.0115)",
+      "span": {
+       "offset": 115,
+       "length": 13
+      }
+     },
+     {
+      "content": "HX-32810",
+      "source": "D(1,2.1769,1.8627,2.8193,1.8681,2.8181,2.0118,2.1757,2.0064)",
+      "span": {
+       "offset": 138,
+       "length": 8
+      }
+     },
+     {
+      "content": "Date",
+      "source": "D(1,1.1574,2.1175,1.463,2.1163,1.4635,2.2561,1.158,2.2572)",
+      "span": {
+       "offset": 167,
+       "length": 4
+      }
+     },
+     {
+      "content": "May 28, 2026",
+      "source": "D(1,2.1782,2.1143,3.0319,2.1101,3.0326,2.2712,2.179,2.2754)",
+      "span": {
+       "offset": 181,
+       "length": 12
+      }
+     },
+     {
+      "content": "Due",
+      "source": "D(1,1.157,2.368,1.4267,2.3662,1.4276,2.5051,1.158,2.5069)",
+      "span": {
+       "offset": 214,
+       "length": 3
+      }
+     },
+     {
+      "content": "June 27, 2026",
+      "source": "D(1,2.1788,2.3601,3.0734,2.3591,3.0735,2.5161,2.179,2.5171)",
+      "span": {
+       "offset": 227,
+       "length": 13
+      }
+     },
+     {
+      "content": "Your order",
+      "source": "D(1,1.1517,2.6108,1.8332,2.6143,1.8324,2.7609,1.151,2.7574)",
+      "span": {
+       "offset": 261,
+       "length": 10
+      }
+     },
+     {
+      "content": "PO-9042",
+      "source": "D(1,2.179,2.6049,2.75,2.6062,2.7496,2.7557,2.1786,2.7544)",
+      "span": {
+       "offset": 281,
+       "length": 7
+      }
+     },
+     {
+      "content": "Description",
+      "source": "D(1,1.1964,3.0878,1.9062,3.0885,1.9061,3.2517,1.1962,3.251)",
+      "span": {
+       "offset": 328,
+       "length": 11
+      }
+     },
+     {
+      "content": "Amount",
+      "source": "D(1,6.7927,3.0905,7.3005,3.0856,7.3019,3.2358,6.7942,3.2407)",
+      "span": {
+       "offset": 349,
+       "length": 6
+      }
+     },
+     {
+      "content": "Air conditioning service",
+      "source": "D(1,1.1932,3.3333,2.642,3.3357,2.6417,3.5039,1.193,3.5014)",
+      "span": {
+       "offset": 376,
+       "length": 24
+      }
+     },
+     {
+      "content": "£1,017.81",
+      "source": "D(1,6.6572,3.3354,7.2839,3.3354,7.2839,3.4858,6.6572,3.4858)",
+      "span": {
+       "offset": 410,
+       "length": 9
+      }
+     },
+     {
+      "content": "Meeting room chairs",
+      "source": "D(1,1.196,3.5839,2.4736,3.5818,2.4736,3.7479,1.1964,3.7507)",
+      "span": {
+       "offset": 440,
+       "length": 19
+      }
+     },
+     {
+      "content": "£3,231.87",
+      "source": "D(1,6.6572,3.5827,7.2881,3.5814,7.2881,3.7391,6.6572,3.7405)",
+      "span": {
+       "offset": 469,
+       "length": 9
+      }
+     },
+     {
+      "content": "Office cleaning, monthly",
+      "source": "D(1,1.1964,3.8293,2.6983,3.8342,2.6977,4.0081,1.1958,4.0043)",
+      "span": {
+       "offset": 499,
+       "length": 24
+      }
+     },
+     {
+      "content": "£1,894.40",
+      "source": "D(1,6.6531,3.835,7.2881,3.835,7.2881,3.9873,6.6531,3.9873)",
+      "span": {
+       "offset": 533,
+       "length": 9
+      }
+     },
+     {
+      "content": "Subtotal",
+      "source": "D(1,1.1953,4.0799,1.7266,4.0816,1.7266,4.2333,1.1953,4.2316)",
+      "span": {
+       "offset": 563,
+       "length": 8
+      }
+     },
+     {
+      "content": "£6,144.08",
+      "source": "D(1,6.6531,4.0813,7.2965,4.0818,7.2964,4.237,6.653,4.2365)",
+      "span": {
+       "offset": 581,
+       "length": 9
+      }
+     },
+     {
+      "content": "Tax (20%)",
+      "source": "D(1,1.1953,4.3189,1.859,4.3296,1.8562,4.5028,1.1953,4.492)",
+      "span": {
+       "offset": 611,
+       "length": 9
+      }
+     },
+     {
+      "content": "£1,228.82",
+      "source": "D(1,6.6531,4.3291,7.2964,4.3291,7.2964,4.4824,6.6531,4.4824)",
+      "span": {
+       "offset": 630,
+       "length": 9
+      }
+     },
+     {
+      "content": "Balance due",
+      "source": "D(1,1.1984,4.5786,1.9839,4.5786,1.9839,4.7293,1.1984,4.7293)",
+      "span": {
+       "offset": 660,
+       "length": 11
+      }
+     },
+     {
+      "content": "£7,372.90",
+      "source": "D(1,6.6528,4.5768,7.2922,4.5756,7.2925,4.7291,6.6531,4.7304)",
+      "span": {
+       "offset": 681,
+       "length": 9
+      }
+     },
+     {
+      "content": "Questions about this bill? Contact Priya Raman, priya.raman@example.com, (302) 555-0161.",
+      "source": "D(1,1.0707,5.0887,6.8357,5.0868,6.8357,5.2653,1.0708,5.2672)",
+      "span": {
+       "offset": 713,
+       "length": 88
+      }
+     },
+     {
+      "content": "Page 1",
+      "source": "D(1,7.1345,10.3984,7.4956,10.3984,7.4956,10.5273,7.1345,10.5273)",
+      "span": {
+       "offset": 820,
+       "length": 6
+      }
+     }
+    ]
+   }
+  ],
+  "paragraphs": [
+   {
+    "role": "title",
+    "content": "Lindqvist Office Interiors",
+    "source": "D(1,2.7618,1.1224,5.7275,1.1193,5.7278,1.3878,2.7621,1.3908)",
+    "span": {
+     "offset": 0,
+     "length": 28
+    }
+   },
+   {
+    "content": "Bill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington",
+    "source": "D(1,1.075,1.479,5.2004,1.4792,5.2004,1.6562,1.0749,1.6561)",
+    "span": {
+     "offset": 30,
+     "length": 65
+    }
+   },
+   {
+    "content": "Our reference",
+    "source": "D(1,1.158,1.8612,2.0305,1.8668,2.0295,2.0155,1.157,2.0099)",
+    "span": {
+     "offset": 115,
+     "length": 13
+    }
+   },
+   {
+    "content": "HX-32810",
+    "source": "D(1,2.1769,1.8603,2.8198,1.8681,2.8181,2.0131,2.1751,2.0053)",
+    "span": {
+     "offset": 138,
+     "length": 8
+    }
+   },
+   {
+    "content": "Date",
+    "source": "D(1,1.1574,2.1176,1.463,2.1165,1.4635,2.2561,1.158,2.2572)",
+    "span": {
+     "offset": 167,
+     "length": 4
+    }
+   },
+   {
+    "content": "May 28, 2026",
+    "source": "D(1,2.1781,2.1143,3.0319,2.1098,3.0327,2.2709,2.179,2.2754)",
+    "span": {
+     "offset": 181,
+     "length": 12
+    }
+   },
+   {
+    "content": "Due",
+    "source": "D(1,1.1568,2.3693,1.4267,2.367,1.4279,2.5051,1.158,2.5074)",
+    "span": {
+     "offset": 214,
+     "length": 3
+    }
+   },
+   {
+    "content": "June 27, 2026",
+    "source": "D(1,2.1788,2.3601,3.0734,2.3591,3.0735,2.5161,2.179,2.5171)",
+    "span": {
+     "offset": 227,
+     "length": 13
+    }
+   },
+   {
+    "content": "Your order",
+    "source": "D(1,1.1517,2.6108,1.8332,2.6145,1.8324,2.7611,1.1509,2.7574)",
+    "span": {
+     "offset": 261,
+     "length": 10
+    }
+   },
+   {
+    "content": "PO-9042",
+    "source": "D(1,2.179,2.606,2.7496,2.606,2.7496,2.7557,2.1789,2.7557)",
+    "span": {
+     "offset": 281,
+     "length": 7
+    }
+   },
+   {
+    "content": "Description",
+    "source": "D(1,1.1962,3.0878,1.9061,3.0871,1.9062,3.249,1.1964,3.2497)",
+    "span": {
+     "offset": 328,
+     "length": 11
+    }
+   },
+   {
+    "content": "Amount",
+    "source": "D(1,6.7927,3.0965,7.3005,3.0911,7.3021,3.2358,6.7942,3.2412)",
+    "span": {
+     "offset": 349,
+     "length": 6
+    }
+   },
+   {
+    "content": "Air conditioning service",
+    "source": "D(1,1.1932,3.3324,2.6421,3.3357,2.6417,3.5037,1.1929,3.5005)",
+    "span": {
+     "offset": 376,
+     "length": 24
+    }
+   },
+   {
+    "content": "£1,017.81",
+    "source": "D(1,6.6572,3.3354,7.2839,3.3354,7.2839,3.4858,6.6572,3.4858)",
+    "span": {
+     "offset": 410,
+     "length": 9
+    }
+   },
+   {
+    "content": "Meeting room chairs",
+    "source": "D(1,1.1961,3.5839,2.4736,3.5816,2.4739,3.7484,1.1964,3.7507)",
+    "span": {
+     "offset": 440,
+     "length": 19
+    }
+   },
+   {
+    "content": "£3,231.87",
+    "source": "D(1,6.6573,3.5767,7.2892,3.5814,7.288,3.7429,6.6561,3.7383)",
+    "span": {
+     "offset": 469,
+     "length": 9
+    }
+   },
+   {
+    "content": "Office cleaning, monthly",
+    "source": "D(1,1.1964,3.8277,2.6985,3.8342,2.6977,4.0098,1.1956,4.0033)",
+    "span": {
+     "offset": 499,
+     "length": 24
+    }
+   },
+   {
+    "content": "£1,894.40",
+    "source": "D(1,6.6529,3.835,7.2881,3.8341,7.2883,3.9864,6.6531,3.9873)",
+    "span": {
+     "offset": 533,
+     "length": 9
+    }
+   },
+   {
+    "content": "Subtotal",
+    "source": "D(1,1.1953,4.0799,1.7271,4.0816,1.7266,4.232,1.1948,4.2303)",
+    "span": {
+     "offset": 563,
+     "length": 8
+    }
+   },
+   {
+    "content": "£6,144.08",
+    "source": "D(1,6.6531,4.0818,7.2971,4.0849,7.2964,4.2395,6.6523,4.2365)",
+    "span": {
+     "offset": 581,
+     "length": 9
+    }
+   },
+   {
+    "content": "Tax (20%)",
+    "source": "D(1,1.1953,4.3189,1.8591,4.3296,1.8562,4.5026,1.1925,4.4918)",
+    "span": {
+     "offset": 611,
+     "length": 9
+    }
+   },
+   {
+    "content": "£1,228.82",
+    "source": "D(1,6.6528,4.3291,7.2964,4.3281,7.2966,4.4813,6.6531,4.4824)",
+    "span": {
+     "offset": 630,
+     "length": 9
+    }
+   },
+   {
+    "content": "Balance due",
+    "source": "D(1,1.1985,4.5736,1.9848,4.5786,1.9839,4.7296,1.1975,4.7246)",
+    "span": {
+     "offset": 660,
+     "length": 11
+    }
+   },
+   {
+    "content": "£7,372.90",
+    "source": "D(1,6.6531,4.5766,7.2924,4.5772,7.2922,4.731,6.6529,4.7304)",
+    "span": {
+     "offset": 681,
+     "length": 9
+    }
+   },
+   {
+    "content": "Questions about this bill? Contact Priya Raman, priya.raman@example.com, (302) 555-0161.",
+    "source": "D(1,1.0707,5.0887,6.8357,5.0868,6.8357,5.2653,1.0708,5.2672)",
+    "span": {
+     "offset": 713,
+     "length": 88
+    }
+   },
+   {
+    "role": "pageNumber",
+    "content": "Page 1",
+    "source": "D(1,7.1345,10.3984,7.4956,10.3984,7.4956,10.5273,7.1345,10.5273)",
+    "span": {
+     "offset": 803,
+     "length": 27
+    }
+   }
+  ],
+  "sections": [
+   {
+    "span": {
+     "offset": 0,
+     "length": 801
+    },
+    "elements": [
+     "/paragraphs/0",
+     "/paragraphs/1",
+     "/tables/0",
+     "/tables/1",
+     "/paragraphs/24"
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 4,
+    "columnCount": 2,
+    "cells": [
+     {
+      "kind": "rowHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Our reference",
+      "source": "D(1,1.0953,1.8319,2.1114,1.8314,2.1103,2.0606,1.0947,2.0614)",
+      "span": {
+       "offset": 115,
+       "length": 13
+      },
+      "elements": [
+       "/paragraphs/2"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "HX-32810",
+      "source": "D(1,2.1114,1.8314,3.0936,1.8317,3.0932,2.0604,2.1103,2.0606)",
+      "span": {
+       "offset": 138,
+       "length": 8
+      },
+      "elements": [
+       "/paragraphs/3"
+      ]
+     },
+     {
+      "kind": "rowHeader",
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Date",
+      "source": "D(1,1.0947,2.0614,2.1103,2.0606,2.1103,2.3143,1.095,2.315)",
+      "span": {
+       "offset": 167,
+       "length": 4
+      },
+      "elements": [
+       "/paragraphs/4"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "May 28, 2026",
+      "source": "D(1,2.1103,2.0606,3.0932,2.0604,3.0935,2.314,2.1103,2.3143)",
+      "span": {
+       "offset": 181,
+       "length": 12
+      },
+      "elements": [
+       "/paragraphs/5"
+      ]
+     },
+     {
+      "kind": "rowHeader",
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Due",
+      "source": "D(1,1.095,2.315,2.1103,2.3143,2.1105,2.5588,1.095,2.5589)",
+      "span": {
+       "offset": 214,
+       "length": 3
+      },
+      "elements": [
+       "/paragraphs/6"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "June 27, 2026",
+      "source": "D(1,2.1103,2.3143,3.0935,2.314,3.094,2.5591,2.1105,2.5588)",
+      "span": {
+       "offset": 227,
+       "length": 13
+      },
+      "elements": [
+       "/paragraphs/7"
+      ]
+     },
+     {
+      "kind": "rowHeader",
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Your order",
+      "source": "D(1,1.095,2.5589,2.1105,2.5588,2.1107,2.7822,1.0951,2.7826)",
+      "span": {
+       "offset": 261,
+       "length": 10
+      },
+      "elements": [
+       "/paragraphs/8"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "PO-9042",
+      "source": "D(1,2.1105,2.5588,3.094,2.5591,3.0944,2.7814,2.1107,2.7822)",
+      "span": {
+       "offset": 281,
+       "length": 7
+      },
+      "elements": [
+       "/paragraphs/9"
+      ]
+     }
+    ],
+    "source": "D(1,1.105,1.8289,3.0734,1.8235,3.0879,2.7688,1.1154,2.7822)",
+    "span": {
+     "offset": 98,
+     "length": 210
+    }
+   },
+   {
+    "rowCount": 7,
+    "columnCount": 2,
+    "cells": [
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Description",
+      "source": "D(1,1.1148,3.0219,5.7031,3.0221,5.7024,3.2741,1.1143,3.2738)",
+      "span": {
+       "offset": 328,
+       "length": 11
+      },
+      "elements": [
+       "/paragraphs/10"
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Amount",
+      "source": "D(1,5.7031,3.0221,7.3732,3.0229,7.3726,3.2747,5.7024,3.2741)",
+      "span": {
+       "offset": 349,
+       "length": 6
+      },
+      "elements": [
+       "/paragraphs/11"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Air conditioning service",
+      "source": "D(1,1.1143,3.2738,5.7024,3.2741,5.7029,3.5242,1.1146,3.5246)",
+      "span": {
+       "offset": 376,
+       "length": 24
+      },
+      "elements": [
+       "/paragraphs/12"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£1,017.81",
+      "source": "D(1,5.7024,3.2741,7.3726,3.2747,7.3731,3.5247,5.7029,3.5242)",
+      "span": {
+       "offset": 410,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/13"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Meeting room chairs",
+      "source": "D(1,1.1146,3.5246,5.7029,3.5242,5.7029,3.7747,1.1144,3.7744)",
+      "span": {
+       "offset": 440,
+       "length": 19
+      },
+      "elements": [
+       "/paragraphs/14"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£3,231.87",
+      "source": "D(1,5.7029,3.5242,7.3731,3.5247,7.3732,3.7752,5.7029,3.7747)",
+      "span": {
+       "offset": 469,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/15"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Office cleaning, monthly",
+      "source": "D(1,1.1144,3.7744,5.7029,3.7747,5.7026,4.0257,1.1147,4.0259)",
+      "span": {
+       "offset": 499,
+       "length": 24
+      },
+      "elements": [
+       "/paragraphs/16"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£1,894.40",
+      "source": "D(1,5.7029,3.7747,7.3732,3.7752,7.3733,4.0264,5.7026,4.0257)",
+      "span": {
+       "offset": 533,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/17"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 4,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Subtotal",
+      "source": "D(1,1.1147,4.0259,5.7026,4.0257,5.7026,4.2741,1.1143,4.2743)",
+      "span": {
+       "offset": 563,
+       "length": 8
+      },
+      "elements": [
+       "/paragraphs/18"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 4,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£6,144.08",
+      "source": "D(1,5.7026,4.0257,7.3733,4.0264,7.3732,4.2746,5.7026,4.2741)",
+      "span": {
+       "offset": 581,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/19"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 5,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Tax (20%)",
+      "source": "D(1,1.1143,4.2743,5.7026,4.2741,5.7028,4.527,1.1148,4.5273)",
+      "span": {
+       "offset": 611,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/20"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 5,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£1,228.82",
+      "source": "D(1,5.7026,4.2741,7.3732,4.2746,7.3736,4.5276,5.7028,4.527)",
+      "span": {
+       "offset": 630,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/21"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 6,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Balance due",
+      "source": "D(1,1.1148,4.5273,5.7028,4.527,5.703,4.7756,1.1152,4.7753)",
+      "span": {
+       "offset": 660,
+       "length": 11
+      },
+      "elements": [
+       "/paragraphs/22"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 6,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£7,372.90",
+      "source": "D(1,5.7028,4.527,7.3736,4.5276,7.3738,4.7759,5.703,4.7756)",
+      "span": {
+       "offset": 681,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/23"
+      ]
+     }
+    ],
+    "source": "D(1,1.1009,3.0078,7.3752,3.0078,7.3794,4.7722,1.0999,4.7776)",
+    "span": {
+     "offset": 311,
+     "length": 399
+    }
+   }
+  ],
+  "analyzerId": "invoice",
+  "mimeType": "application/pdf"
+ },
+ "values": {
+  "InvoiceNumber": "HX-32810",
+  "SupplierName": "Lindqvist Office Interiors",
+  "InvoiceDate": "2026-05-28",
+  "DueDate": "2026-06-27",
+  "PurchaseOrder": "PO-9042",
+  "TotalAmount": 7372.9,
+  "Currency": "GBP",
+  "ExpenseCategory": "facilities",
+  "LineItems": [
+   {
+    "Description": "Air conditioning service",
+    "Amount": 1017.81
+   },
+   {
+    "Description": "Meeting room chairs",
+    "Amount": 3231.87
+   },
+   {
+    "Description": "Office cleaning, monthly",
+    "Amount": 1894.4
+   }
+  ]
+ },
+ "review": []
+}

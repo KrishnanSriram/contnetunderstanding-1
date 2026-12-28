@@ -1,0 +1,1871 @@
+{
+ "file": "invoice-14.pdf",
+ "analyzer": "invoice",
+ "seconds": 6.6,
+ "warnings": [],
+ "content": {
+  "path": "input1",
+  "markdown": "# Kestrel Networks\n\nBill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington\n\n\n<table>\n<tr>\n<td>Bill number</td>\n<td>HX-21114</td>\n</tr>\n<tr>\n<td>Issued</td>\n<td>June 23, 2026</td>\n</tr>\n<tr>\n<td>Pay by</td>\n<td>July 23, 2026</td>\n</tr>\n<tr>\n<td>Your order</td>\n<td>PO-6324</td>\n</tr>\n</table>\n\n\n<table>\n<tr>\n<th>Description</th>\n<th>Amount</th>\n</tr>\n<tr>\n<td>Barcode scanner</td>\n<td>€3,834.68</td>\n</tr>\n<tr>\n<td>Laptop, 14 inch</td>\n<td>€4,612.01</td>\n</tr>\n<tr>\n<td>Network switch, 48 port</td>\n<td>€3,564.30</td>\n</tr>\n<tr>\n<td>Subtotal</td>\n<td>€12,010.99</td>\n</tr>\n<tr>\n<td>Tax (20%)</td>\n<td>€2,402.20</td>\n</tr>\n<tr>\n<td>Amount payable</td>\n<td>€14,413.19</td>\n</tr>\n</table>\n\n\nQuestions about this bill? Contact Priya Raman, priya.raman@example.com, (302) 555-0121.\n\n<!-- PageNumber: Page 1 -->\n",
+  "fields": {
+   "InvoiceNumber": {
+    "type": "string",
+    "valueString": "HX-21114",
+    "spans": [
+     {
+      "offset": 126,
+      "length": 8
+     }
+    ],
+    "confidence": 0.973,
+    "source": "D(1,6.4410,1.8663,7.0847,1.8643,7.0852,2.0072,6.4414,2.0093)"
+   },
+   "SupplierName": {
+    "type": "string",
+    "valueString": "Kestrel Networks",
+    "spans": [
+     {
+      "offset": 2,
+      "length": 16
+     }
+    ],
+    "confidence": 0.947,
+    "source": "D(1,3.2207,1.1282,5.2711,1.1291,5.2710,1.3664,3.2206,1.3654)"
+   },
+   "InvoiceDate": {
+    "type": "date",
+    "valueDate": "2026-06-23",
+    "spans": [
+     {
+      "offset": 171,
+      "length": 13
+     }
+    ],
+    "confidence": 0.973,
+    "source": "D(1,6.4411,2.1138,7.3379,2.1123,7.3382,2.2624,6.4414,2.2640)"
+   },
+   "DueDate": {
+    "type": "date",
+    "valueDate": "2026-07-23",
+    "spans": [
+     {
+      "offset": 221,
+      "length": 13
+     }
+    ],
+    "confidence": 0.955,
+    "source": "D(1,6.4361,2.3658,7.2839,2.3592,7.2851,2.5167,6.4373,2.5233)"
+   },
+   "PurchaseOrder": {
+    "type": "string",
+    "valueString": "PO-6324",
+    "spans": [
+     {
+      "offset": 275,
+      "length": 7
+     }
+    ],
+    "confidence": 0.954,
+    "source": "D(1,6.4367,2.6145,7.0100,2.6120,7.0106,2.7533,6.4373,2.7558)"
+   },
+   "TotalAmount": {
+    "type": "number",
+    "valueNumber": 14413.19,
+    "spans": [
+     {
+      "offset": 665,
+      "length": 10
+     }
+    ],
+    "confidence": 0.951,
+    "source": "D(1,6.5774,4.5826,7.3005,4.5777,7.3015,4.7295,6.5784,4.7344)"
+   },
+   "Currency": {
+    "type": "string",
+    "valueString": "EUR",
+    "spans": [
+     {
+      "offset": 395,
+      "length": 9
+     },
+     {
+      "offset": 450,
+      "length": 9
+     },
+     {
+      "offset": 513,
+      "length": 9
+     },
+     {
+      "offset": 561,
+      "length": 10
+     },
+     {
+      "offset": 611,
+      "length": 9
+     },
+     {
+      "offset": 665,
+      "length": 10
+     }
+    ],
+    "confidence": 0.922,
+    "source": "D(1,6.6531,3.3374,7.2884,3.3387,7.2881,3.4838,6.6528,3.4825);D(1,6.6532,3.5783,7.2855,3.5851,7.2838,3.7408,6.6515,3.7340);D(1,6.6531,3.8342,7.2924,3.8350,7.2922,3.9862,6.6529,3.9854);D(1,6.5742,4.0818,7.2926,4.0839,7.2922,4.2348,6.5738,4.2327);D(1,6.6531,4.3285,7.2967,4.3300,7.2964,4.4812,6.6528,4.4797);D(1,6.5774,4.5826,7.3005,4.5777,7.3015,4.7295,6.5784,4.7344)"
+   },
+   "ExpenseCategory": {
+    "type": "string",
+    "valueString": "hardware",
+    "spans": [
+     {
+      "offset": 370,
+      "length": 15
+     },
+     {
+      "offset": 425,
+      "length": 15
+     },
+     {
+      "offset": 480,
+      "length": 23
+     }
+    ],
+    "confidence": 0.874,
+    "source": "D(1,1.1974,3.3367,2.2695,3.3459,2.2682,3.4912,1.1961,3.4820);D(1,1.1942,3.5894,2.1644,3.5827,2.1655,3.7450,1.1953,3.7516);D(1,1.1953,3.8294,2.6653,3.8357,2.6646,4.0041,1.1946,3.9978)"
+   },
+   "LineItems": {
+    "type": "array",
+    "valueArray": [
+     {
+      "type": "object",
+      "valueObject": {
+       "Description": {
+        "type": "string",
+        "valueString": "Barcode scanner",
+        "spans": [
+         {
+          "offset": 370,
+          "length": 15
+         }
+        ],
+        "confidence": 0.823,
+        "source": "D(1,1.1974,3.3367,2.2695,3.3459,2.2682,3.4912,1.1961,3.4820)"
+       },
+       "Amount": {
+        "type": "number",
+        "valueNumber": 3834.68,
+        "spans": [
+         {
+          "offset": 395,
+          "length": 9
+         }
+        ],
+        "confidence": 0.848,
+        "source": "D(1,6.6531,3.3374,7.2884,3.3387,7.2881,3.4838,6.6528,3.4825)"
+       }
+      }
+     },
+     {
+      "type": "object",
+      "valueObject": {
+       "Description": {
+        "type": "string",
+        "valueString": "Laptop, 14 inch",
+        "spans": [
+         {
+          "offset": 425,
+          "length": 15
+         }
+        ],
+        "confidence": 0.796,
+        "source": "D(1,1.1942,3.5894,2.1644,3.5827,2.1655,3.7450,1.1953,3.7516)"
+       },
+       "Amount": {
+        "type": "number",
+        "valueNumber": 4612.01,
+        "spans": [
+         {
+          "offset": 450,
+          "length": 9
+         }
+        ],
+        "confidence": 0.848,
+        "source": "D(1,6.6532,3.5783,7.2855,3.5851,7.2838,3.7408,6.6515,3.7340)"
+       }
+      }
+     },
+     {
+      "type": "object",
+      "valueObject": {
+       "Description": {
+        "type": "string",
+        "valueString": "Network switch, 48 port",
+        "spans": [
+         {
+          "offset": 480,
+          "length": 23
+         }
+        ],
+        "confidence": 0.71,
+        "source": "D(1,1.1953,3.8294,2.6653,3.8357,2.6646,4.0041,1.1946,3.9978)"
+       },
+       "Amount": {
+        "type": "number",
+        "valueNumber": 3564.3,
+        "spans": [
+         {
+          "offset": 513,
+          "length": 9
+         }
+        ],
+        "confidence": 0.784,
+        "source": "D(1,6.6531,3.8342,7.2924,3.8350,7.2922,3.9862,6.6529,3.9854)"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "kind": "document",
+  "startPageNumber": 1,
+  "endPageNumber": 1,
+  "unit": "inch",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": 0,
+    "width": 8.5,
+    "height": 11,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 816
+     }
+    ],
+    "words": [
+     {
+      "content": "Kestrel",
+      "span": {
+       "offset": 2,
+       "length": 7
+      },
+      "confidence": 0.994,
+      "source": "D(1,3.2207,1.1293,4.0595,1.1286,4.0595,1.3658,3.2207,1.3643)"
+     },
+     {
+      "content": "Networks",
+      "span": {
+       "offset": 10,
+       "length": 8
+      },
+      "confidence": 0.997,
+      "source": "D(1,4.1371,1.1286,5.271,1.1296,5.271,1.3645,4.1371,1.3658)"
+     },
+     {
+      "content": "Bill",
+      "span": {
+       "offset": 20,
+       "length": 4
+      },
+      "confidence": 0.994,
+      "source": "D(1,1.0739,1.4797,1.2594,1.4797,1.2594,1.6519,1.0739,1.6514)"
+     },
+     {
+      "content": "to",
+      "span": {
+       "offset": 25,
+       "length": 2
+      },
+      "confidence": 0.996,
+      "source": "D(1,1.2941,1.4797,1.4072,1.4797,1.4072,1.6522,1.2941,1.6519)"
+     },
+     {
+      "content": ":",
+      "span": {
+       "offset": 27,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.4188,1.4797,1.4477,1.4798,1.4477,1.6523,1.4188,1.6523)"
+     },
+     {
+      "content": "NovaPay",
+      "span": {
+       "offset": 29,
+       "length": 7
+      },
+      "confidence": 0.991,
+      "source": "D(1,1.4941,1.4798,2.0534,1.4799,2.0534,1.6539,1.4941,1.6525)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 36,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.0563,1.4799,2.0882,1.4799,2.0882,1.654,2.0563,1.6539)"
+     },
+     {
+      "content": "Accounts",
+      "span": {
+       "offset": 38,
+       "length": 8
+      },
+      "confidence": 0.997,
+      "source": "D(1,2.1229,1.4799,2.7025,1.48,2.7025,1.6551,2.1229,1.6541)"
+     },
+     {
+      "content": "Payable",
+      "span": {
+       "offset": 47,
+       "length": 7
+      },
+      "confidence": 0.994,
+      "source": "D(1,2.746,1.48,3.2386,1.48,3.2386,1.6555,2.746,1.6551)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 54,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,3.2444,1.48,3.2734,1.48,3.2734,1.6555,3.2444,1.6555)"
+     },
+     {
+      "content": "200",
+      "span": {
+       "offset": 56,
+       "length": 3
+      },
+      "confidence": 0.935,
+      "source": "D(1,3.3168,1.48,3.5487,1.48,3.5487,1.6557,3.3168,1.6555)"
+     },
+     {
+      "content": "Harbor",
+      "span": {
+       "offset": 60,
+       "length": 6
+      },
+      "confidence": 0.936,
+      "source": "D(1,3.6037,1.48,4.021,1.48,4.021,1.6556,3.6037,1.6557)"
+     },
+     {
+      "content": "Street",
+      "span": {
+       "offset": 67,
+       "length": 6
+      },
+      "confidence": 0.994,
+      "source": "D(1,4.0558,1.48,4.4296,1.4799,4.4296,1.655,4.0558,1.6555)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 73,
+       "length": 1
+      },
+      "confidence": 0.997,
+      "source": "D(1,4.4267,1.4799,4.4557,1.4799,4.4557,1.655,4.4267,1.655)"
+     },
+     {
+      "content": "Wilmington",
+      "span": {
+       "offset": 75,
+       "length": 10
+      },
+      "confidence": 0.992,
+      "source": "D(1,4.4963,1.4799,5.2004,1.4798,5.2004,1.654,4.4963,1.6549)"
+     },
+     {
+      "content": "Bill",
+      "span": {
+       "offset": 105,
+       "length": 4
+      },
+      "confidence": 0.998,
+      "source": "D(1,5.5823,1.8682,5.7725,1.8683,5.7725,2.0089,5.5823,2.0087)"
+     },
+     {
+      "content": "number",
+      "span": {
+       "offset": 110,
+       "length": 6
+      },
+      "confidence": 0.998,
+      "source": "D(1,5.8077,1.8683,6.2961,1.8696,6.2961,2.0087,5.8077,2.0089)"
+     },
+     {
+      "content": "HX",
+      "span": {
+       "offset": 126,
+       "length": 2
+      },
+      "confidence": 0.958,
+      "source": "D(1,6.4414,1.8698,6.6425,1.87,6.6425,2.0085,6.4414,2.0066)"
+     },
+     {
+      "content": "-",
+      "span": {
+       "offset": 128,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.6401,1.87,6.6874,1.8697,6.6874,2.0085,6.6401,2.0085)"
+     },
+     {
+      "content": "21114",
+      "span": {
+       "offset": 129,
+       "length": 5
+      },
+      "confidence": 0.99,
+      "source": "D(1,6.6803,1.8698,7.0847,1.8643,7.0847,2.0021,6.6803,2.0085)"
+     },
+     {
+      "content": "Issued",
+      "span": {
+       "offset": 155,
+       "length": 6
+      },
+      "confidence": 0.933,
+      "source": "D(1,5.5864,2.1201,6.0056,2.1184,6.0056,2.2555,5.5864,2.2573)"
+     },
+     {
+      "content": "June",
+      "span": {
+       "offset": 171,
+       "length": 4
+      },
+      "confidence": 0.985,
+      "source": "D(1,6.4414,2.1149,6.7435,2.1152,6.7435,2.2631,6.4414,2.2626)"
+     },
+     {
+      "content": "23",
+      "span": {
+       "offset": 176,
+       "length": 2
+      },
+      "confidence": 0.975,
+      "source": "D(1,6.7825,2.1151,6.9335,2.1146,6.9335,2.263,6.7825,2.2631)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 178,
+       "length": 1
+      },
+      "confidence": 0.963,
+      "source": "D(1,6.9408,2.1146,6.97,2.1145,6.97,2.263,6.9408,2.263)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 180,
+       "length": 4
+      },
+      "confidence": 0.982,
+      "source": "D(1,7.0139,2.1144,7.3379,2.1123,7.3379,2.2621,7.0139,2.263)"
+     },
+     {
+      "content": "Pay",
+      "span": {
+       "offset": 205,
+       "length": 3
+      },
+      "confidence": 0.987,
+      "source": "D(1,5.5823,2.3683,5.8325,2.3697,5.8325,2.529,5.5823,2.529)"
+     },
+     {
+      "content": "by",
+      "span": {
+       "offset": 209,
+       "length": 2
+      },
+      "confidence": 0.991,
+      "source": "D(1,5.86,2.3698,6.0222,2.3701,6.0222,2.5282,5.86,2.5289)"
+     },
+     {
+      "content": "July",
+      "span": {
+       "offset": 221,
+       "length": 4
+      },
+      "confidence": 0.967,
+      "source": "D(1,6.4373,2.3658,6.6913,2.3652,6.6912,2.5201,6.4373,2.5233)"
+     },
+     {
+      "content": "23",
+      "span": {
+       "offset": 226,
+       "length": 2
+      },
+      "confidence": 0.949,
+      "source": "D(1,6.723,2.3652,6.8765,2.3642,6.8765,2.5183,6.723,2.5197)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 228,
+       "length": 1
+      },
+      "confidence": 0.951,
+      "source": "D(1,6.8818,2.3642,6.9135,2.364,6.9135,2.518,6.8818,2.5183)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 230,
+       "length": 4
+      },
+      "confidence": 0.971,
+      "source": "D(1,6.9585,2.3638,7.2839,2.3607,7.2839,2.5156,6.9585,2.5176)"
+     },
+     {
+      "content": "Your",
+      "span": {
+       "offset": 255,
+       "length": 4
+      },
+      "confidence": 0.996,
+      "source": "D(1,5.574,2.613,5.8812,2.6144,5.8812,2.7553,5.574,2.7558)"
+     },
+     {
+      "content": "order",
+      "span": {
+       "offset": 260,
+       "length": 5
+      },
+      "confidence": 0.999,
+      "source": "D(1,5.9072,2.6146,6.2546,2.618,6.2546,2.7582,5.9072,2.7554)"
+     },
+     {
+      "content": "PO",
+      "span": {
+       "offset": 275,
+       "length": 2
+      },
+      "confidence": 0.989,
+      "source": "D(1,6.4373,2.6168,6.6401,2.6136,6.6401,2.7533,6.4373,2.7556)"
+     },
+     {
+      "content": "-",
+      "span": {
+       "offset": 277,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.6425,2.6136,6.6878,2.6134,6.6878,2.7531,6.6425,2.7533)"
+     },
+     {
+      "content": "6324",
+      "span": {
+       "offset": 278,
+       "length": 4
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.6854,2.6134,7.01,2.6135,7.01,2.7533,6.6854,2.7531)"
+     },
+     {
+      "content": "Description",
+      "span": {
+       "offset": 322,
+       "length": 11
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1964,3.0883,1.9061,3.0913,1.9061,3.2489,1.1964,3.2501)"
+     },
+     {
+      "content": "Amount",
+      "span": {
+       "offset": 343,
+       "length": 6
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.7942,3.0979,7.3005,3.0897,7.3005,3.2343,6.7942,3.2408)"
+     },
+     {
+      "content": "Barcode",
+      "span": {
+       "offset": 370,
+       "length": 7
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.1974,3.3369,1.7089,3.3411,1.7089,3.4861,1.1974,3.482)"
+     },
+     {
+      "content": "scanner",
+      "span": {
+       "offset": 378,
+       "length": 7
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7471,3.3414,2.2682,3.3459,2.2682,3.491,1.7471,3.4865)"
+     },
+     {
+      "content": "€",
+      "span": {
+       "offset": 395,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.6531,3.3375,6.7349,3.3376,6.7349,3.4827,6.6531,3.4825)"
+     },
+     {
+      "content": "3,834.68",
+      "span": {
+       "offset": 396,
+       "length": 8
+      },
+      "confidence": 0.994,
+      "source": "D(1,6.7374,3.3377,7.2881,3.3388,7.2881,3.4838,6.7374,3.4827)"
+     },
+     {
+      "content": "Laptop",
+      "span": {
+       "offset": 425,
+       "length": 6
+      },
+      "confidence": 0.996,
+      "source": "D(1,1.1953,3.5895,1.6246,3.5875,1.6246,3.7486,1.1953,3.7506)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 431,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.6272,3.5875,1.6562,3.5873,1.6562,3.7484,1.6272,3.7486)"
+     },
+     {
+      "content": "14",
+      "span": {
+       "offset": 433,
+       "length": 2
+      },
+      "confidence": 0.994,
+      "source": "D(1,1.7088,3.5869,1.8537,3.5859,1.8537,3.747,1.7088,3.7481)"
+     },
+     {
+      "content": "inch",
+      "span": {
+       "offset": 436,
+       "length": 4
+      },
+      "confidence": 0.985,
+      "source": "D(1,1.8932,3.5855,2.1644,3.5827,2.1644,3.7439,1.8932,3.7466)"
+     },
+     {
+      "content": "€",
+      "span": {
+       "offset": 450,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.6531,3.5872,6.7369,3.5877,6.7369,3.7349,6.6531,3.7336)"
+     },
+     {
+      "content": "4,612.01",
+      "span": {
+       "offset": 451,
+       "length": 8
+      },
+      "confidence": 0.992,
+      "source": "D(1,6.7369,3.5877,7.2839,3.5851,7.2839,3.7319,6.7369,3.7349)"
+     },
+     {
+      "content": "Network",
+      "span": {
+       "offset": 480,
+       "length": 7
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1953,3.8323,1.7157,3.8341,1.7157,3.9992,1.1953,3.9938)"
+     },
+     {
+      "content": "switch",
+      "span": {
+       "offset": 488,
+       "length": 6
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7463,3.8342,2.1303,3.8351,2.1303,4.0018,1.7463,3.9994)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 494,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.1386,3.8351,2.1692,3.8352,2.1692,4.002,2.1386,4.0018)"
+     },
+     {
+      "content": "48",
+      "span": {
+       "offset": 496,
+       "length": 2
+      },
+      "confidence": 0.992,
+      "source": "D(1,2.211,3.8352,2.364,3.8354,2.364,4.0023,2.211,4.0021)"
+     },
+     {
+      "content": "port",
+      "span": {
+       "offset": 499,
+       "length": 4
+      },
+      "confidence": 0.988,
+      "source": "D(1,2.4058,3.8354,2.6646,3.8357,2.6646,4.0028,2.4058,4.0024)"
+     },
+     {
+      "content": "€",
+      "span": {
+       "offset": 513,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.6531,3.8347,6.7355,3.8349,6.7355,3.9854,6.6531,3.9854)"
+     },
+     {
+      "content": "3,564.30",
+      "span": {
+       "offset": 514,
+       "length": 8
+      },
+      "confidence": 0.992,
+      "source": "D(1,6.7405,3.8349,7.2922,3.835,7.2922,3.9854,6.7405,3.9854)"
+     },
+     {
+      "content": "Subtotal",
+      "span": {
+       "offset": 543,
+       "length": 8
+      },
+      "confidence": 0.996,
+      "source": "D(1,1.1974,4.0845,1.7266,4.0818,1.7266,4.2327,1.1974,4.2302)"
+     },
+     {
+      "content": "€",
+      "span": {
+       "offset": 561,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.5742,4.0823,6.6615,4.0821,6.6615,4.2325,6.5742,4.2327)"
+     },
+     {
+      "content": "12,010.99",
+      "span": {
+       "offset": 562,
+       "length": 9
+      },
+      "confidence": 0.984,
+      "source": "D(1,6.6739,4.0821,7.2922,4.0839,7.2922,4.2343,6.6739,4.2325)"
+     },
+     {
+      "content": "Tax",
+      "span": {
+       "offset": 592,
+       "length": 3
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.1974,4.319,1.4361,4.3291,1.4361,4.4956,1.1974,4.4855)"
+     },
+     {
+      "content": "(",
+      "span": {
+       "offset": 596,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.4691,4.3297,1.5185,4.3306,1.5185,4.4971,1.4691,4.4962)"
+     },
+     {
+      "content": "20",
+      "span": {
+       "offset": 597,
+       "length": 2
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.513,4.3305,1.6723,4.3324,1.6723,4.4989,1.513,4.497)"
+     },
+     {
+      "content": "%",
+      "span": {
+       "offset": 599,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.6695,4.3324,1.7931,4.3313,1.7931,4.4978,1.6695,4.4989)"
+     },
+     {
+      "content": ")",
+      "span": {
+       "offset": 600,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.7904,4.3313,1.8563,4.3307,1.8563,4.4972,1.7904,4.4978)"
+     },
+     {
+      "content": "€",
+      "span": {
+       "offset": 611,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.6531,4.3285,6.741,4.3291,6.741,4.4795,6.6531,4.4797)"
+     },
+     {
+      "content": "2,402.20",
+      "span": {
+       "offset": 612,
+       "length": 8
+      },
+      "confidence": 0.988,
+      "source": "D(1,6.741,4.3291,7.2964,4.3303,7.2964,4.4795,6.741,4.4795)"
+     },
+     {
+      "content": "Amount",
+      "span": {
+       "offset": 641,
+       "length": 6
+      },
+      "confidence": 0.996,
+      "source": "D(1,1.1932,4.5812,1.6836,4.5763,1.6836,4.7429,1.1932,4.7442)"
+     },
+     {
+      "content": "payable",
+      "span": {
+       "offset": 648,
+       "length": 7
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.7198,4.5766,2.2184,4.5897,2.2184,4.7546,1.7198,4.7433)"
+     },
+     {
+      "content": "€",
+      "span": {
+       "offset": 665,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.5784,4.5836,6.6611,4.5821,6.6611,4.7326,6.5784,4.7344)"
+     },
+     {
+      "content": "14,413.19",
+      "span": {
+       "offset": 666,
+       "length": 9
+      },
+      "confidence": 0.954,
+      "source": "D(1,6.6736,4.5819,7.3005,4.5784,7.3005,4.7273,6.6736,4.7323)"
+     },
+     {
+      "content": "Questions",
+      "span": {
+       "offset": 698,
+       "length": 9
+      },
+      "confidence": 0.995,
+      "source": "D(1,1.0708,5.0867,1.6947,5.087,1.6947,5.2628,1.0708,5.2608)"
+     },
+     {
+      "content": "about",
+      "span": {
+       "offset": 708,
+       "length": 5
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7358,5.087,2.0873,5.0872,2.0873,5.264,1.7358,5.2629)"
+     },
+     {
+      "content": "this",
+      "span": {
+       "offset": 714,
+       "length": 4
+      },
+      "confidence": 0.998,
+      "source": "D(1,2.1195,5.0872,2.3421,5.0873,2.3421,5.2648,2.1195,5.2641)"
+     },
+     {
+      "content": "bill",
+      "span": {
+       "offset": 719,
+       "length": 4
+      },
+      "confidence": 0.996,
+      "source": "D(1,2.3802,5.0873,2.5472,5.0874,2.5472,5.2655,2.3802,5.2649)"
+     },
+     {
+      "content": "?",
+      "span": {
+       "offset": 723,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.5501,5.0874,2.6175,5.0875,2.6175,5.2657,2.5501,5.2655)"
+     },
+     {
+      "content": "Contact",
+      "span": {
+       "offset": 725,
+       "length": 7
+      },
+      "confidence": 0.996,
+      "source": "D(1,2.6614,5.0875,3.1448,5.0876,3.1448,5.2668,2.6614,5.2658)"
+     },
+     {
+      "content": "Priya",
+      "span": {
+       "offset": 733,
+       "length": 5
+      },
+      "confidence": 0.993,
+      "source": "D(1,3.1858,5.0876,3.4933,5.0876,3.4933,5.2666,3.1858,5.2668)"
+     },
+     {
+      "content": "Raman",
+      "span": {
+       "offset": 739,
+       "length": 5
+      },
+      "confidence": 0.993,
+      "source": "D(1,3.5431,5.0875,3.9767,5.0875,3.9767,5.2664,3.5431,5.2666)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 744,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,3.9825,5.0875,4.0118,5.0875,4.0118,5.2663,3.9825,5.2664)"
+     },
+     {
+      "content": "priya.raman@example.com",
+      "span": {
+       "offset": 746,
+       "length": 23
+      },
+      "confidence": 0.904,
+      "source": "D(1,4.0616,5.0875,5.7548,5.0867,5.7548,5.2623,4.0616,5.2663)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 769,
+       "length": 1
+      },
+      "confidence": 0.996,
+      "source": "D(1,5.7636,5.0867,5.7929,5.0867,5.7929,5.2621,5.7636,5.2623)"
+     },
+     {
+      "content": "(",
+      "span": {
+       "offset": 771,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,5.8397,5.0867,5.8807,5.0866,5.8807,5.2618,5.8397,5.2619)"
+     },
+     {
+      "content": "302",
+      "span": {
+       "offset": 772,
+       "length": 3
+      },
+      "confidence": 0.987,
+      "source": "D(1,5.8866,5.0866,6.118,5.0865,6.118,5.2608,5.8866,5.2617)"
+     },
+     {
+      "content": ")",
+      "span": {
+       "offset": 775,
+       "length": 1
+      },
+      "confidence": 0.996,
+      "source": "D(1,6.1209,5.0865,6.162,5.0864,6.162,5.2606,6.1209,5.2607)"
+     },
+     {
+      "content": "555-0121",
+      "span": {
+       "offset": 777,
+       "length": 8
+      },
+      "confidence": 0.943,
+      "source": "D(1,6.2,5.0864,6.7712,5.086,6.7712,5.258,6.2,5.2604)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 785,
+       "length": 1
+      },
+      "confidence": 0.976,
+      "source": "D(1,6.7918,5.086,6.8357,5.0859,6.8357,5.2577,6.7918,5.2579)"
+     },
+     {
+      "content": "Page",
+      "span": {
+       "offset": 805,
+       "length": 4
+      },
+      "confidence": 0.988,
+      "source": "D(1,7.1345,10.3984,7.4012,10.3984,7.4012,10.5273,7.1345,10.5273)"
+     },
+     {
+      "content": "1",
+      "span": {
+       "offset": 810,
+       "length": 1
+      },
+      "confidence": 0.981,
+      "source": "D(1,7.4361,10.3984,7.4956,10.3984,7.4956,10.5273,7.4361,10.5273)"
+     }
+    ],
+    "lines": [
+     {
+      "content": "Kestrel Networks",
+      "source": "D(1,3.2207,1.1285,5.271,1.1287,5.271,1.3659,3.2207,1.3657)",
+      "span": {
+       "offset": 2,
+       "length": 16
+      }
+     },
+     {
+      "content": "Bill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington",
+      "source": "D(1,1.0739,1.4797,5.2004,1.4798,5.2004,1.6559,1.0739,1.6557)",
+      "span": {
+       "offset": 20,
+       "length": 65
+      }
+     },
+     {
+      "content": "Bill number",
+      "source": "D(1,5.5823,1.8682,6.2962,1.8684,6.2961,2.0091,5.5822,2.0089)",
+      "span": {
+       "offset": 105,
+       "length": 11
+      }
+     },
+     {
+      "content": "HX-21114",
+      "source": "D(1,6.4414,1.8698,7.0847,1.8643,7.0859,2.0053,6.4414,2.0096)",
+      "span": {
+       "offset": 126,
+       "length": 8
+      }
+     },
+     {
+      "content": "Issued",
+      "source": "D(1,5.5859,2.1201,6.0056,2.1184,6.0062,2.2566,5.5864,2.2583)",
+      "span": {
+       "offset": 155,
+       "length": 6
+      }
+     },
+     {
+      "content": "June 23, 2026",
+      "source": "D(1,6.4414,2.1148,7.3379,2.1123,7.3379,2.2621,6.4414,2.2642)",
+      "span": {
+       "offset": 171,
+       "length": 13
+      }
+     },
+     {
+      "content": "Pay by",
+      "source": "D(1,5.5823,2.3683,6.0224,2.3688,6.0222,2.5295,5.5821,2.529)",
+      "span": {
+       "offset": 205,
+       "length": 6
+      }
+     },
+     {
+      "content": "July 23, 2026",
+      "source": "D(1,6.4363,2.3658,7.2839,2.3607,7.2849,2.5182,6.4373,2.5233)",
+      "span": {
+       "offset": 221,
+       "length": 13
+      }
+     },
+     {
+      "content": "Your order",
+      "source": "D(1,5.574,2.613,6.2551,2.6154,6.2546,2.7582,5.5735,2.7558)",
+      "span": {
+       "offset": 255,
+       "length": 10
+      }
+     },
+     {
+      "content": "PO-6324",
+      "source": "D(1,6.4367,2.6141,7.01,2.6118,7.0106,2.7533,6.4373,2.7556)",
+      "span": {
+       "offset": 275,
+       "length": 7
+      }
+     },
+     {
+      "content": "Description",
+      "source": "D(1,1.1964,3.0883,1.9063,3.0894,1.9061,3.2512,1.1961,3.2501)",
+      "span": {
+       "offset": 322,
+       "length": 11
+      }
+     },
+     {
+      "content": "Amount",
+      "source": "D(1,6.7923,3.0931,7.3005,3.0866,7.3024,3.2343,6.7942,3.2408)",
+      "span": {
+       "offset": 343,
+       "length": 6
+      }
+     },
+     {
+      "content": "Barcode scanner",
+      "source": "D(1,1.1974,3.3368,2.2689,3.3458,2.2682,3.491,1.1962,3.482)",
+      "span": {
+       "offset": 370,
+       "length": 15
+      }
+     },
+     {
+      "content": "€3,834.68",
+      "source": "D(1,6.6531,3.3374,7.2881,3.3388,7.2881,3.4838,6.6528,3.4825)",
+      "span": {
+       "offset": 395,
+       "length": 9
+      }
+     },
+     {
+      "content": "Laptop, 14 inch",
+      "source": "D(1,1.1953,3.5895,2.1644,3.5827,2.1656,3.7449,1.1953,3.7516)",
+      "span": {
+       "offset": 425,
+       "length": 15
+      }
+     },
+     {
+      "content": "€4,612.01",
+      "source": "D(1,6.6526,3.5872,7.2839,3.5851,7.2844,3.7356,6.6531,3.7377)",
+      "span": {
+       "offset": 450,
+       "length": 9
+      }
+     },
+     {
+      "content": "Network switch, 48 port",
+      "source": "D(1,1.1953,3.8323,2.6649,3.8357,2.6645,4.0032,1.1953,3.9998)",
+      "span": {
+       "offset": 480,
+       "length": 23
+      }
+     },
+     {
+      "content": "€3,564.30",
+      "source": "D(1,6.6531,3.8347,7.2922,3.8347,7.2922,3.9854,6.6531,3.9854)",
+      "span": {
+       "offset": 513,
+       "length": 9
+      }
+     },
+     {
+      "content": "Subtotal",
+      "source": "D(1,1.1974,4.0818,1.7266,4.0818,1.7266,4.2327,1.1974,4.2327)",
+      "span": {
+       "offset": 543,
+       "length": 8
+      }
+     },
+     {
+      "content": "€12,010.99",
+      "source": "D(1,6.5742,4.0813,7.2926,4.0829,7.2922,4.2343,6.5742,4.2327)",
+      "span": {
+       "offset": 561,
+       "length": 10
+      }
+     },
+     {
+      "content": "Tax (20%)",
+      "source": "D(1,1.1974,4.319,1.8592,4.3308,1.8562,4.5008,1.1953,4.4913)",
+      "span": {
+       "offset": 592,
+       "length": 9
+      }
+     },
+     {
+      "content": "€2,402.20",
+      "source": "D(1,6.6531,4.3285,7.2964,4.3285,7.2964,4.4797,6.6531,4.4797)",
+      "span": {
+       "offset": 611,
+       "length": 9
+      }
+     },
+     {
+      "content": "Amount payable",
+      "source": "D(1,1.1933,4.5727,2.2191,4.5814,2.2184,4.7546,1.1916,4.7442)",
+      "span": {
+       "offset": 641,
+       "length": 14
+      }
+     },
+     {
+      "content": "€14,413.19",
+      "source": "D(1,6.5769,4.5817,7.3005,4.5746,7.302,4.7272,6.5784,4.7344)",
+      "span": {
+       "offset": 665,
+       "length": 10
+      }
+     },
+     {
+      "content": "Questions about this bill? Contact Priya Raman, priya.raman@example.com, (302) 555-0121.",
+      "source": "D(1,1.0708,5.0867,6.8357,5.0859,6.8357,5.2663,1.0708,5.2671)",
+      "span": {
+       "offset": 698,
+       "length": 88
+      }
+     },
+     {
+      "content": "Page 1",
+      "source": "D(1,7.1345,10.3984,7.4956,10.3984,7.4956,10.5273,7.1345,10.5273)",
+      "span": {
+       "offset": 805,
+       "length": 6
+      }
+     }
+    ]
+   }
+  ],
+  "paragraphs": [
+   {
+    "role": "title",
+    "content": "Kestrel Networks",
+    "source": "D(1,3.2207,1.1285,5.271,1.1287,5.271,1.3659,3.2207,1.3657)",
+    "span": {
+     "offset": 0,
+     "length": 18
+    }
+   },
+   {
+    "content": "Bill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington",
+    "source": "D(1,1.0739,1.4797,5.2004,1.4798,5.2004,1.6559,1.0739,1.6557)",
+    "span": {
+     "offset": 20,
+     "length": 65
+    }
+   },
+   {
+    "content": "Bill number",
+    "source": "D(1,5.5823,1.868,6.2963,1.8688,6.2961,2.0095,5.5821,2.0087)",
+    "span": {
+     "offset": 105,
+     "length": 11
+    }
+   },
+   {
+    "content": "HX-21114",
+    "source": "D(1,6.4409,1.8665,7.0847,1.8643,7.0852,2.0071,6.4414,2.0093)",
+    "span": {
+     "offset": 126,
+     "length": 8
+    }
+   },
+   {
+    "content": "Issued",
+    "source": "D(1,5.5858,2.1201,6.0056,2.1183,6.0062,2.2556,5.5864,2.2573)",
+    "span": {
+     "offset": 155,
+     "length": 6
+    }
+   },
+   {
+    "content": "June 23, 2026",
+    "source": "D(1,6.4412,2.1138,7.3379,2.1123,7.3381,2.2624,6.4414,2.2639)",
+    "span": {
+     "offset": 171,
+     "length": 13
+    }
+   },
+   {
+    "content": "Pay by",
+    "source": "D(1,5.5823,2.3683,6.0227,2.3695,6.0222,2.5302,5.5818,2.529)",
+    "span": {
+     "offset": 205,
+     "length": 6
+    }
+   },
+   {
+    "content": "July 23, 2026",
+    "source": "D(1,6.4361,2.3658,7.2839,2.3594,7.2851,2.5169,6.4373,2.5233)",
+    "span": {
+     "offset": 221,
+     "length": 13
+    }
+   },
+   {
+    "content": "Your order",
+    "source": "D(1,5.574,2.6116,6.2559,2.6177,6.2546,2.7618,5.5727,2.7558)",
+    "span": {
+     "offset": 255,
+     "length": 10
+    }
+   },
+   {
+    "content": "PO-6324",
+    "source": "D(1,6.4366,2.6146,7.01,2.6118,7.0107,2.7533,6.4373,2.7561)",
+    "span": {
+     "offset": 275,
+     "length": 7
+    }
+   },
+   {
+    "content": "Description",
+    "source": "D(1,1.1964,3.0883,1.9063,3.0892,1.9061,3.251,1.1961,3.2501)",
+    "span": {
+     "offset": 322,
+     "length": 11
+    }
+   },
+   {
+    "content": "Amount",
+    "source": "D(1,6.7921,3.0971,7.3005,3.0897,7.3026,3.2343,6.7942,3.2417)",
+    "span": {
+     "offset": 343,
+     "length": 6
+    }
+   },
+   {
+    "content": "Barcode scanner",
+    "source": "D(1,1.1974,3.3367,2.2694,3.3459,2.2682,3.4912,1.1961,3.482)",
+    "span": {
+     "offset": 370,
+     "length": 15
+    }
+   },
+   {
+    "content": "€3,834.68",
+    "source": "D(1,6.6531,3.3375,7.2884,3.3388,7.2881,3.4839,6.6528,3.4825)",
+    "span": {
+     "offset": 395,
+     "length": 9
+    }
+   },
+   {
+    "content": "Laptop, 14 inch",
+    "source": "D(1,1.1942,3.5895,2.1644,3.5827,2.1656,3.7449,1.1953,3.7516)",
+    "span": {
+     "offset": 425,
+     "length": 15
+    }
+   },
+   {
+    "content": "€4,612.01",
+    "source": "D(1,6.6532,3.5784,7.2855,3.5851,7.2838,3.7408,6.6515,3.734)",
+    "span": {
+     "offset": 450,
+     "length": 9
+    }
+   },
+   {
+    "content": "Network switch, 48 port",
+    "source": "D(1,1.1953,3.8295,2.6653,3.8357,2.6645,4.0041,1.1946,3.9979)",
+    "span": {
+     "offset": 480,
+     "length": 23
+    }
+   },
+   {
+    "content": "€3,564.30",
+    "source": "D(1,6.6531,3.8342,7.2924,3.835,7.2922,3.9861,6.6529,3.9854)",
+    "span": {
+     "offset": 513,
+     "length": 9
+    }
+   },
+   {
+    "content": "Subtotal",
+    "source": "D(1,1.1974,4.0818,1.7266,4.0818,1.7266,4.2327,1.1974,4.2328)",
+    "span": {
+     "offset": 543,
+     "length": 8
+    }
+   },
+   {
+    "content": "€12,010.99",
+    "source": "D(1,6.5742,4.0818,7.2927,4.0839,7.2922,4.2348,6.5738,4.2327)",
+    "span": {
+     "offset": 561,
+     "length": 10
+    }
+   },
+   {
+    "content": "Tax (20%)",
+    "source": "D(1,1.1974,4.319,1.8583,4.3268,1.8562,4.5011,1.1953,4.4932)",
+    "span": {
+     "offset": 592,
+     "length": 9
+    }
+   },
+   {
+    "content": "€2,402.20",
+    "source": "D(1,6.6531,4.3285,7.2967,4.3299,7.2964,4.4811,6.6528,4.4797)",
+    "span": {
+     "offset": 611,
+     "length": 9
+    }
+   },
+   {
+    "content": "Amount payable",
+    "source": "D(1,1.1937,4.5637,2.2224,4.5889,2.218,4.7693,1.1892,4.7441)",
+    "span": {
+     "offset": 641,
+     "length": 14
+    }
+   },
+   {
+    "content": "€14,413.19",
+    "source": "D(1,6.5773,4.5825,7.3005,4.5776,7.3016,4.7294,6.5784,4.7344)",
+    "span": {
+     "offset": 665,
+     "length": 10
+    }
+   },
+   {
+    "content": "Questions about this bill? Contact Priya Raman, priya.raman@example.com, (302) 555-0121.",
+    "source": "D(1,1.0708,5.0867,6.8357,5.0859,6.8357,5.2663,1.0708,5.2671)",
+    "span": {
+     "offset": 698,
+     "length": 88
+    }
+   },
+   {
+    "role": "pageNumber",
+    "content": "Page 1",
+    "source": "D(1,7.1345,10.3984,7.4956,10.3984,7.4956,10.5273,7.1345,10.5273)",
+    "span": {
+     "offset": 788,
+     "length": 27
+    }
+   }
+  ],
+  "sections": [
+   {
+    "span": {
+     "offset": 0,
+     "length": 786
+    },
+    "elements": [
+     "/paragraphs/0",
+     "/paragraphs/1",
+     "/tables/0",
+     "/tables/1",
+     "/paragraphs/24"
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 4,
+    "columnCount": 2,
+    "cells": [
+     {
+      "kind": "rowHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Bill number",
+      "source": "D(1,5.532,1.8373,6.3803,1.8376,6.3795,2.0545,5.5318,2.0552)",
+      "span": {
+       "offset": 105,
+       "length": 11
+      },
+      "elements": [
+       "/paragraphs/2"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "HX-21114",
+      "source": "D(1,6.3803,1.8376,7.3653,1.8385,7.3651,2.0544,6.3795,2.0545)",
+      "span": {
+       "offset": 126,
+       "length": 8
+      },
+      "elements": [
+       "/paragraphs/3"
+      ]
+     },
+     {
+      "kind": "rowHeader",
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Issued",
+      "source": "D(1,5.5318,2.0552,6.3795,2.0545,6.3792,2.3093,5.5318,2.31)",
+      "span": {
+       "offset": 155,
+       "length": 6
+      },
+      "elements": [
+       "/paragraphs/4"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "June 23, 2026",
+      "source": "D(1,6.3795,2.0545,7.3651,2.0544,7.365,2.3095,6.3792,2.3093)",
+      "span": {
+       "offset": 171,
+       "length": 13
+      },
+      "elements": [
+       "/paragraphs/5"
+      ]
+     },
+     {
+      "kind": "rowHeader",
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Pay by",
+      "source": "D(1,5.5318,2.31,6.3792,2.3093,6.3791,2.5541,5.5318,2.5547)",
+      "span": {
+       "offset": 205,
+       "length": 6
+      },
+      "elements": [
+       "/paragraphs/6"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "July 23, 2026",
+      "source": "D(1,6.3792,2.3093,7.365,2.3095,7.3648,2.5541,6.3791,2.5541)",
+      "span": {
+       "offset": 221,
+       "length": 13
+      },
+      "elements": [
+       "/paragraphs/7"
+      ]
+     },
+     {
+      "kind": "rowHeader",
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Your order",
+      "source": "D(1,5.5318,2.5547,6.3791,2.5541,6.3788,2.7904,5.5321,2.7907)",
+      "span": {
+       "offset": 255,
+       "length": 10
+      },
+      "elements": [
+       "/paragraphs/8"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "PO-6324",
+      "source": "D(1,6.3791,2.5541,7.3648,2.5541,7.3652,2.7903,6.3788,2.7904)",
+      "span": {
+       "offset": 275,
+       "length": 7
+      },
+      "elements": [
+       "/paragraphs/9"
+      ]
+     }
+    ],
+    "source": "D(1,5.5242,1.8302,7.3379,1.8235,7.3379,2.7661,5.5283,2.7742)",
+    "span": {
+     "offset": 88,
+     "length": 214
+    }
+   },
+   {
+    "rowCount": 7,
+    "columnCount": 2,
+    "cells": [
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Description",
+      "source": "D(1,1.1145,3.0224,5.7036,3.0226,5.7029,3.2739,1.1142,3.2735)",
+      "span": {
+       "offset": 322,
+       "length": 11
+      },
+      "elements": [
+       "/paragraphs/10"
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Amount",
+      "source": "D(1,5.7036,3.0226,7.3732,3.0234,7.3728,3.2745,5.7029,3.2739)",
+      "span": {
+       "offset": 343,
+       "length": 6
+      },
+      "elements": [
+       "/paragraphs/11"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Barcode scanner",
+      "source": "D(1,1.1142,3.2735,5.7029,3.2739,5.7032,3.5243,1.1143,3.5247)",
+      "span": {
+       "offset": 370,
+       "length": 15
+      },
+      "elements": [
+       "/paragraphs/12"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "€3,834.68",
+      "source": "D(1,5.7029,3.2739,7.3728,3.2745,7.3731,3.5249,5.7032,3.5243)",
+      "span": {
+       "offset": 395,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/13"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Laptop, 14 inch",
+      "source": "D(1,1.1143,3.5247,5.7032,3.5243,5.7033,3.775,1.1143,3.7749)",
+      "span": {
+       "offset": 425,
+       "length": 15
+      },
+      "elements": [
+       "/paragraphs/14"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "€4,612.01",
+      "source": "D(1,5.7032,3.5243,7.3731,3.5249,7.3733,3.7756,5.7033,3.775)",
+      "span": {
+       "offset": 450,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/15"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Network switch, 48 port",
+      "source": "D(1,1.1143,3.7749,5.7033,3.775,5.7031,4.0258,1.1144,4.0259)",
+      "span": {
+       "offset": 480,
+       "length": 23
+      },
+      "elements": [
+       "/paragraphs/16"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "€3,564.30",
+      "source": "D(1,5.7033,3.775,7.3733,3.7756,7.373,4.0265,5.7031,4.0258)",
+      "span": {
+       "offset": 513,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/17"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 4,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Subtotal",
+      "source": "D(1,1.1144,4.0259,5.7031,4.0258,5.7031,4.2739,1.1142,4.2742)",
+      "span": {
+       "offset": 543,
+       "length": 8
+      },
+      "elements": [
+       "/paragraphs/18"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 4,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "€12,010.99",
+      "source": "D(1,5.7031,4.0258,7.373,4.0265,7.3733,4.2745,5.7031,4.2739)",
+      "span": {
+       "offset": 561,
+       "length": 10
+      },
+      "elements": [
+       "/paragraphs/19"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 5,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Tax (20%)",
+      "source": "D(1,1.1142,4.2742,5.7031,4.2739,5.7033,4.5269,1.1146,4.5272)",
+      "span": {
+       "offset": 592,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/20"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 5,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "€2,402.20",
+      "source": "D(1,5.7031,4.2739,7.3733,4.2745,7.3737,4.5275,5.7033,4.5269)",
+      "span": {
+       "offset": 611,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/21"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 6,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Amount payable",
+      "source": "D(1,1.1146,4.5272,5.7033,4.5269,5.7035,4.7764,1.1146,4.7759)",
+      "span": {
+       "offset": 641,
+       "length": 14
+      },
+      "elements": [
+       "/paragraphs/22"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 6,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "€14,413.19",
+      "source": "D(1,5.7033,4.5269,7.3737,4.5275,7.3738,4.7767,5.7035,4.7764)",
+      "span": {
+       "offset": 665,
+       "length": 10
+      },
+      "elements": [
+       "/paragraphs/23"
+      ]
+     }
+    ],
+    "source": "D(1,1.104,3.0051,7.3794,3.0078,7.3794,4.7749,1.0999,4.7803)",
+    "span": {
+     "offset": 305,
+     "length": 390
+    }
+   }
+  ],
+  "analyzerId": "invoice",
+  "mimeType": "application/pdf"
+ },
+ "values": {
+  "InvoiceNumber": "HX-21114",
+  "SupplierName": "Kestrel Networks",
+  "InvoiceDate": "2026-06-23",
+  "DueDate": "2026-07-23",
+  "PurchaseOrder": "PO-6324",
+  "TotalAmount": 14413.19,
+  "Currency": "EUR",
+  "ExpenseCategory": "hardware",
+  "LineItems": [
+   {
+    "Description": "Barcode scanner",
+    "Amount": 3834.68
+   },
+   {
+    "Description": "Laptop, 14 inch",
+    "Amount": 4612.01
+   },
+   {
+    "Description": "Network switch, 48 port",
+    "Amount": 3564.3
+   }
+  ]
+ },
+ "review": []
+}

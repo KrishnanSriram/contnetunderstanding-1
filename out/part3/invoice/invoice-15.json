@@ -1,0 +1,1579 @@
+{
+ "file": "invoice-15.pdf",
+ "analyzer": "invoice",
+ "seconds": 6.5,
+ "warnings": [],
+ "content": {
+  "path": "input1",
+  "markdown": "# Maple & Stone Facilities\n\nBill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington\n\n\n<table>\n<tr>\n<td>Our reference</td>\n<td>INV-16057</td>\n</tr>\n<tr>\n<td>Date</td>\n<td>July 6, 2026</td>\n</tr>\n<tr>\n<td>Due</td>\n<td>August 5, 2026</td>\n</tr>\n</table>\n\n\n<table>\n<tr>\n<th>Description</th>\n<th>Amount</th>\n</tr>\n<tr>\n<td>Project management</td>\n<td>£1,171.32</td>\n</tr>\n<tr>\n<td>Security assessment</td>\n<td>£1,051.93</td>\n</tr>\n<tr>\n<td>Subtotal</td>\n<td>£2,223.25</td>\n</tr>\n<tr>\n<td>Tax (20%)</td>\n<td>£444.65</td>\n</tr>\n<tr>\n<td>Balance due</td>\n<td>£2,667.90</td>\n</tr>\n</table>\n\n\nQuestions about this bill? Contact Marcus Oyelaran, marcus.oyelaran@example.com, (302) 555-0170.\n\n<!-- PageNumber: Page 1 -->\n",
+  "fields": {
+   "InvoiceNumber": {
+    "type": "string",
+    "valueString": "INV-16057",
+    "spans": [
+     {
+      "offset": 136,
+      "length": 9
+     }
+    ],
+    "confidence": 0.973,
+    "source": "D(1,2.1769,1.8659,2.8555,1.8659,2.8555,2.0096,2.1769,2.0096)"
+   },
+   "SupplierName": {
+    "type": "string",
+    "valueString": "Maple & Stone Facilities",
+    "spans": [
+     {
+      "offset": 2,
+      "length": 24
+     }
+    ],
+    "confidence": 0.936,
+    "source": "D(1,2.8114,1.1229,5.6777,1.1174,5.6782,1.3856,2.8119,1.3911)"
+   },
+   "InvoiceDate": {
+    "type": "date",
+    "valueDate": "2026-07-06",
+    "spans": [
+     {
+      "offset": 180,
+      "length": 12
+     }
+    ],
+    "confidence": 0.973,
+    "source": "D(1,2.1787,2.1127,2.9406,2.1114,2.9409,2.2745,2.1790,2.2758)"
+   },
+   "DueDate": {
+    "type": "date",
+    "valueDate": "2026-08-05",
+    "spans": [
+     {
+      "offset": 226,
+      "length": 14
+     }
+    ],
+    "confidence": 0.952,
+    "source": "D(1,2.1736,2.3630,3.1294,2.3561,3.1306,2.5200,2.1748,2.5269)"
+   },
+   "PurchaseOrder": {
+    "type": "string",
+    "confidence": 0.837
+   },
+   "TotalAmount": {
+    "type": "number",
+    "valueNumber": 2667.9,
+    "spans": [
+     {
+      "offset": 561,
+      "length": 9
+     }
+    ],
+    "confidence": 0.972,
+    "source": "D(1,6.6531,4.0820,7.2922,4.0820,7.2922,4.2324,6.6531,4.2324)"
+   },
+   "Currency": {
+    "type": "string",
+    "valueString": "GBP",
+    "spans": [
+     {
+      "offset": 356,
+      "length": 9
+     },
+     {
+      "offset": 415,
+      "length": 9
+     },
+     {
+      "offset": 463,
+      "length": 9
+     },
+     {
+      "offset": 512,
+      "length": 7
+     },
+     {
+      "offset": 561,
+      "length": 9
+     }
+    ],
+    "confidence": 0.92,
+    "source": "D(1,6.6531,3.0848,7.2968,3.0864,7.2964,3.2374,6.6527,3.2358);D(1,6.6531,3.3347,7.2925,3.3358,7.2922,3.4865,6.6528,3.4854);D(1,6.6532,3.5764,7.2983,3.5847,7.2963,3.7440,6.6512,3.7357);D(1,6.7694,3.8319,7.3021,3.8380,7.3004,3.9840,6.7677,3.9779);D(1,6.6531,4.0820,7.2922,4.0820,7.2922,4.2324,6.6531,4.2324)"
+   },
+   "ExpenseCategory": {
+    "type": "string",
+    "valueString": "professional services",
+    "spans": [
+     {
+      "offset": 328,
+      "length": 18
+     },
+     {
+      "offset": 386,
+      "length": 19
+     }
+    ],
+    "confidence": 0.415,
+    "source": "D(1,1.1964,3.0790,2.5015,3.0858,2.5006,3.2595,1.1955,3.2527);D(1,1.1953,3.3292,2.5015,3.3362,2.5005,3.5061,1.1944,3.4991)"
+   },
+   "LineItems": {
+    "type": "array",
+    "valueArray": [
+     {
+      "type": "object",
+      "valueObject": {
+       "Description": {
+        "type": "string",
+        "valueString": "Project management",
+        "spans": [
+         {
+          "offset": 328,
+          "length": 18
+         }
+        ],
+        "confidence": 0.863,
+        "source": "D(1,1.1964,3.0790,2.5015,3.0858,2.5006,3.2595,1.1955,3.2527)"
+       },
+       "Amount": {
+        "type": "number",
+        "valueNumber": 1171.32,
+        "spans": [
+         {
+          "offset": 356,
+          "length": 9
+         }
+        ],
+        "confidence": 0.848,
+        "source": "D(1,6.6531,3.0848,7.2968,3.0864,7.2964,3.2374,6.6527,3.2358)"
+       }
+      }
+     },
+     {
+      "type": "object",
+      "valueObject": {
+       "Description": {
+        "type": "string",
+        "valueString": "Security assessment",
+        "spans": [
+         {
+          "offset": 386,
+          "length": 19
+         }
+        ],
+        "confidence": 0.783,
+        "source": "D(1,1.1953,3.3292,2.5015,3.3362,2.5005,3.5061,1.1944,3.4991)"
+       },
+       "Amount": {
+        "type": "number",
+        "valueNumber": 1051.93,
+        "spans": [
+         {
+          "offset": 415,
+          "length": 9
+         }
+        ],
+        "confidence": 0.846,
+        "source": "D(1,6.6531,3.3347,7.2925,3.3358,7.2922,3.4865,6.6528,3.4854)"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "kind": "document",
+  "startPageNumber": 1,
+  "endPageNumber": 1,
+  "unit": "inch",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": 0,
+    "width": 8.5,
+    "height": 11,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 719
+     }
+    ],
+    "words": [
+     {
+      "content": "Maple",
+      "span": {
+       "offset": 2,
+       "length": 5
+      },
+      "confidence": 0.994,
+      "source": "D(1,2.8119,1.1229,3.5152,1.1218,3.5153,1.3895,2.8119,1.3911)"
+     },
+     {
+      "content": "&",
+      "span": {
+       "offset": 8,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,3.5808,1.1217,3.7512,1.1215,3.7512,1.3889,3.5808,1.3893)"
+     },
+     {
+      "content": "Stone",
+      "span": {
+       "offset": 10,
+       "length": 5
+      },
+      "confidence": 0.993,
+      "source": "D(1,3.8211,1.1214,4.5288,1.121,4.5288,1.3852,3.8211,1.3886)"
+     },
+     {
+      "content": "Facilities",
+      "span": {
+       "offset": 16,
+       "length": 10
+      },
+      "confidence": 0.995,
+      "source": "D(1,4.6205,1.1209,5.6777,1.1212,5.6777,1.3773,4.6205,1.3847)"
+     },
+     {
+      "content": "Bill",
+      "span": {
+       "offset": 28,
+       "length": 4
+      },
+      "confidence": 0.994,
+      "source": "D(1,1.0739,1.4813,1.2544,1.4811,1.2544,1.6508,1.0739,1.6504)"
+     },
+     {
+      "content": "to",
+      "span": {
+       "offset": 33,
+       "length": 2
+      },
+      "confidence": 0.994,
+      "source": "D(1,1.2946,1.481,1.4092,1.4808,1.4092,1.6511,1.2946,1.6509)"
+     },
+     {
+      "content": ":",
+      "span": {
+       "offset": 35,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.4207,1.4808,1.4493,1.4808,1.4493,1.6512,1.4207,1.6512)"
+     },
+     {
+      "content": "NovaPay",
+      "span": {
+       "offset": 37,
+       "length": 7
+      },
+      "confidence": 0.989,
+      "source": "D(1,1.4952,1.4807,2.0568,1.4798,2.0568,1.6526,1.4952,1.6513)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 44,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.0626,1.4798,2.0912,1.4798,2.0912,1.6527,2.0626,1.6526)"
+     },
+     {
+      "content": "Accounts",
+      "span": {
+       "offset": 46,
+       "length": 8
+      },
+      "confidence": 0.995,
+      "source": "D(1,2.1285,1.4797,2.7016,1.4793,2.7016,1.6537,2.1285,1.6528)"
+     },
+     {
+      "content": "Payable",
+      "span": {
+       "offset": 55,
+       "length": 7
+      },
+      "confidence": 0.992,
+      "source": "D(1,2.7474,1.4793,3.2403,1.4795,3.2403,1.6542,2.7474,1.6537)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 62,
+       "length": 1
+      },
+      "confidence": 0.997,
+      "source": "D(1,3.2461,1.4795,3.2747,1.4795,3.2747,1.6542,3.2461,1.6542)"
+     },
+     {
+      "content": "200",
+      "span": {
+       "offset": 64,
+       "length": 3
+      },
+      "confidence": 0.935,
+      "source": "D(1,3.3206,1.4795,3.5498,1.4796,3.5498,1.6544,3.3206,1.6542)"
+     },
+     {
+      "content": "Harbor",
+      "span": {
+       "offset": 68,
+       "length": 6
+      },
+      "confidence": 0.915,
+      "source": "D(1,3.6043,1.4796,4.0255,1.48,4.0255,1.6546,3.6043,1.6545)"
+     },
+     {
+      "content": "Street",
+      "span": {
+       "offset": 75,
+       "length": 6
+      },
+      "confidence": 0.99,
+      "source": "D(1,4.057,1.4801,4.4353,1.4809,4.4353,1.6543,4.057,1.6545)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 81,
+       "length": 1
+      },
+      "confidence": 0.997,
+      "source": "D(1,4.4296,1.4809,4.4611,1.4809,4.4611,1.6543,4.4296,1.6543)"
+     },
+     {
+      "content": "Wilmington",
+      "span": {
+       "offset": 83,
+       "length": 10
+      },
+      "confidence": 0.987,
+      "source": "D(1,4.4955,1.481,5.2004,1.4825,5.2004,1.654,4.4955,1.6543)"
+     },
+     {
+      "content": "Our",
+      "span": {
+       "offset": 113,
+       "length": 3
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.16,1.8684,1.3987,1.8684,1.3987,2.0107,1.16,2.0103)"
+     },
+     {
+      "content": "reference",
+      "span": {
+       "offset": 117,
+       "length": 9
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.4318,1.8683,2.0295,1.8693,2.0295,2.0097,1.4318,2.0108)"
+     },
+     {
+      "content": "INV",
+      "span": {
+       "offset": 136,
+       "length": 3
+      },
+      "confidence": 0.991,
+      "source": "D(1,2.1769,1.8679,2.4101,1.8677,2.4101,2.0095,2.1769,2.0082)"
+     },
+     {
+      "content": "-",
+      "span": {
+       "offset": 139,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.4078,1.8677,2.4549,1.8676,2.4549,2.0096,2.4078,2.0095)"
+     },
+     {
+      "content": "16057",
+      "span": {
+       "offset": 140,
+       "length": 5
+      },
+      "confidence": 0.996,
+      "source": "D(1,2.462,1.8676,2.8555,1.8659,2.8555,2.0082,2.462,2.0096)"
+     },
+     {
+      "content": "Date",
+      "span": {
+       "offset": 166,
+       "length": 4
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.158,2.1161,1.462,2.1161,1.462,2.2558,1.158,2.2558)"
+     },
+     {
+      "content": "July",
+      "span": {
+       "offset": 180,
+       "length": 4
+      },
+      "confidence": 0.976,
+      "source": "D(1,2.179,2.1144,2.4302,2.1123,2.4302,2.2732,2.179,2.2758)"
+     },
+     {
+      "content": "6",
+      "span": {
+       "offset": 185,
+       "length": 1
+      },
+      "confidence": 0.943,
+      "source": "D(1,2.4619,2.1123,2.5386,2.1121,2.5386,2.2727,2.4619,2.273)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 186,
+       "length": 1
+      },
+      "confidence": 0.954,
+      "source": "D(1,2.5439,2.1121,2.573,2.1121,2.573,2.2726,2.5439,2.2727)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 188,
+       "length": 4
+      },
+      "confidence": 0.971,
+      "source": "D(1,2.6179,2.112,2.9406,2.1132,2.9406,2.2728,2.6179,2.2724)"
+     },
+     {
+      "content": "Due",
+      "span": {
+       "offset": 213,
+       "length": 3
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.158,2.3672,1.4236,2.3647,1.4236,2.5044,1.158,2.5068)"
+     },
+     {
+      "content": "August",
+      "span": {
+       "offset": 226,
+       "length": 6
+      },
+      "confidence": 0.96,
+      "source": "D(1,2.1748,2.363,2.6223,2.3611,2.6223,2.5236,2.1748,2.5266)"
+     },
+     {
+      "content": "5",
+      "span": {
+       "offset": 233,
+       "length": 1
+      },
+      "confidence": 0.961,
+      "source": "D(1,2.6548,2.3609,2.7308,2.3604,2.7307,2.5228,2.6548,2.5234)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 234,
+       "length": 1
+      },
+      "confidence": 0.974,
+      "source": "D(1,2.7335,2.3604,2.7633,2.3602,2.7633,2.5225,2.7335,2.5228)"
+     },
+     {
+      "content": "2026",
+      "span": {
+       "offset": 236,
+       "length": 4
+      },
+      "confidence": 0.981,
+      "source": "D(1,2.804,2.3599,3.1294,2.3567,3.1294,2.5192,2.804,2.5222)"
+     },
+     {
+      "content": "Description",
+      "span": {
+       "offset": 280,
+       "length": 11
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1974,2.8309,1.904,2.8338,1.904,2.9917,1.1974,2.9917)"
+     },
+     {
+      "content": "Amount",
+      "span": {
+       "offset": 301,
+       "length": 6
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.7942,2.8386,7.3005,2.8386,7.3005,2.981,6.7942,2.981)"
+     },
+     {
+      "content": "Project",
+      "span": {
+       "offset": 328,
+       "length": 7
+      },
+      "confidence": 0.996,
+      "source": "D(1,1.1964,3.0858,1.6377,3.0885,1.6377,3.2546,1.1964,3.2527)"
+     },
+     {
+      "content": "management",
+      "span": {
+       "offset": 336,
+       "length": 10
+      },
+      "confidence": 0.996,
+      "source": "D(1,1.6714,3.0885,2.5006,3.0858,2.5006,3.2512,1.6714,3.2546)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 356,
+       "length": 1
+      },
+      "confidence": 0.982,
+      "source": "D(1,6.6531,3.0848,6.736,3.085,6.736,3.2359,6.6531,3.2358)"
+     },
+     {
+      "content": "1,171.32",
+      "span": {
+       "offset": 357,
+       "length": 8
+      },
+      "confidence": 0.995,
+      "source": "D(1,6.7511,3.085,7.2964,3.0866,7.2964,3.237,6.7511,3.2359)"
+     },
+     {
+      "content": "Security",
+      "span": {
+       "offset": 386,
+       "length": 8
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1953,3.3329,1.7065,3.3357,1.7066,3.5018,1.1953,3.4991)"
+     },
+     {
+      "content": "assessment",
+      "span": {
+       "offset": 395,
+       "length": 10
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7419,3.3358,2.5006,3.3362,2.5006,3.4964,1.7419,3.5017)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 415,
+       "length": 1
+      },
+      "confidence": 0.982,
+      "source": "D(1,6.6531,3.3347,6.738,3.335,6.738,3.4854,6.6531,3.4854)"
+     },
+     {
+      "content": "1,051.93",
+      "span": {
+       "offset": 416,
+       "length": 8
+      },
+      "confidence": 0.997,
+      "source": "D(1,6.748,3.335,7.2922,3.337,7.2922,3.4844,6.748,3.4854)"
+     },
+     {
+      "content": "Subtotal",
+      "span": {
+       "offset": 445,
+       "length": 8
+      },
+      "confidence": 0.996,
+      "source": "D(1,1.1974,3.5853,1.7266,3.5853,1.7266,3.7357,1.1974,3.735)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 463,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.6531,3.5853,6.7385,3.5864,6.7385,3.7368,6.6531,3.7357)"
+     },
+     {
+      "content": "2,223.25",
+      "span": {
+       "offset": 464,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.741,3.5864,7.2964,3.5847,7.2964,3.7351,6.741,3.7368)"
+     },
+     {
+      "content": "Tax",
+      "span": {
+       "offset": 493,
+       "length": 3
+      },
+      "confidence": 0.997,
+      "source": "D(1,1.1964,3.8347,1.4379,3.8335,1.4379,4.005,1.1964,4.0038)"
+     },
+     {
+      "content": "(",
+      "span": {
+       "offset": 497,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.4703,3.8335,1.5175,3.8334,1.5175,4.0052,1.4703,4.0051)"
+     },
+     {
+      "content": "20",
+      "span": {
+       "offset": 498,
+       "length": 2
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.5145,3.8334,1.6707,3.8334,1.6707,4.0055,1.5145,4.0052)"
+     },
+     {
+      "content": "%",
+      "span": {
+       "offset": 500,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.6707,3.8334,1.7944,3.8338,1.7944,4.0055,1.6707,4.0055)"
+     },
+     {
+      "content": ")",
+      "span": {
+       "offset": 501,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.7914,3.8338,1.8563,3.834,1.8563,4.0055,1.7914,4.0055)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 512,
+       "length": 1
+      },
+      "confidence": 0.991,
+      "source": "D(1,6.7693,3.8379,6.8523,3.839,6.8523,3.9787,6.7693,3.9779)"
+     },
+     {
+      "content": "444.65",
+      "span": {
+       "offset": 513,
+       "length": 6
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.8499,3.839,7.3005,3.838,7.3005,3.9789,6.8499,3.9787)"
+     },
+     {
+      "content": "Balance",
+      "span": {
+       "offset": 540,
+       "length": 7
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.1974,4.0863,1.6939,4.0819,1.6939,4.2316,1.1974,4.2334)"
+     },
+     {
+      "content": "due",
+      "span": {
+       "offset": 548,
+       "length": 3
+      },
+      "confidence": 0.999,
+      "source": "D(1,1.7332,4.0822,1.9839,4.0871,1.9839,4.2353,1.7332,4.2318)"
+     },
+     {
+      "content": "£",
+      "span": {
+       "offset": 561,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.6531,4.082,6.7355,4.082,6.7355,4.2324,6.6531,4.2324)"
+     },
+     {
+      "content": "2,667.90",
+      "span": {
+       "offset": 562,
+       "length": 8
+      },
+      "confidence": 0.998,
+      "source": "D(1,6.7405,4.082,7.2922,4.082,7.2922,4.2324,6.7405,4.2324)"
+     },
+     {
+      "content": "Questions",
+      "span": {
+       "offset": 593,
+       "length": 9
+      },
+      "confidence": 0.995,
+      "source": "D(1,1.0698,4.5923,1.6948,4.5929,1.6948,4.7643,1.0698,4.7616)"
+     },
+     {
+      "content": "about",
+      "span": {
+       "offset": 603,
+       "length": 5
+      },
+      "confidence": 0.998,
+      "source": "D(1,1.7351,4.5929,2.0894,4.5933,2.0894,4.766,1.7351,4.7645)"
+     },
+     {
+      "content": "this",
+      "span": {
+       "offset": 609,
+       "length": 4
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.1211,4.5933,2.34,4.5935,2.34,4.7671,2.1211,4.7661)"
+     },
+     {
+      "content": "bill",
+      "span": {
+       "offset": 614,
+       "length": 4
+      },
+      "confidence": 0.996,
+      "source": "D(1,2.3803,4.5936,2.5474,4.5937,2.5474,4.768,2.3803,4.7672)"
+     },
+     {
+      "content": "?",
+      "span": {
+       "offset": 618,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,2.556,4.5937,2.6223,4.5938,2.6223,4.7683,2.556,4.768)"
+     },
+     {
+      "content": "Contact",
+      "span": {
+       "offset": 620,
+       "length": 7
+      },
+      "confidence": 0.997,
+      "source": "D(1,2.6597,4.5938,3.1465,4.5943,3.1465,4.7706,2.6597,4.7685)"
+     },
+     {
+      "content": "Marcus",
+      "span": {
+       "offset": 628,
+       "length": 6
+      },
+      "confidence": 0.995,
+      "source": "D(1,3.1868,4.5943,3.6391,4.5944,3.6391,4.7706,3.1868,4.7707)"
+     },
+     {
+      "content": "Oyelaran",
+      "span": {
+       "offset": 635,
+       "length": 8
+      },
+      "confidence": 0.994,
+      "source": "D(1,3.6765,4.5944,4.2324,4.5945,4.2324,4.7706,3.6765,4.7706)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 643,
+       "length": 1
+      },
+      "confidence": 0.998,
+      "source": "D(1,4.2411,4.5945,4.2727,4.5945,4.2727,4.7706,4.2411,4.7706)"
+     },
+     {
+      "content": "marcus.oyelaran@example.com",
+      "span": {
+       "offset": 645,
+       "length": 27
+      },
+      "confidence": 0.896,
+      "source": "D(1,4.3159,4.5945,6.3005,4.5938,6.3005,4.7658,4.3159,4.7706)"
+     },
+     {
+      "content": ",",
+      "span": {
+       "offset": 672,
+       "length": 1
+      },
+      "confidence": 0.996,
+      "source": "D(1,6.3092,4.5938,6.338,4.5938,6.338,4.7657,6.3092,4.7658)"
+     },
+     {
+      "content": "(",
+      "span": {
+       "offset": 674,
+       "length": 1
+      },
+      "confidence": 0.999,
+      "source": "D(1,6.3927,4.5937,6.4359,4.5937,6.4359,4.7652,6.3927,4.7654)"
+     },
+     {
+      "content": "302",
+      "span": {
+       "offset": 675,
+       "length": 3
+      },
+      "confidence": 0.984,
+      "source": "D(1,6.4417,4.5937,6.6692,4.5935,6.6692,4.7642,6.4417,4.7652)"
+     },
+     {
+      "content": ")",
+      "span": {
+       "offset": 678,
+       "length": 1
+      },
+      "confidence": 0.994,
+      "source": "D(1,6.6635,4.5935,6.7095,4.5935,6.7095,4.764,6.6635,4.7642)"
+     },
+     {
+      "content": "555-0170",
+      "span": {
+       "offset": 680,
+       "length": 8
+      },
+      "confidence": 0.942,
+      "source": "D(1,6.7499,4.5934,7.3403,4.593,7.3403,4.7611,6.7499,4.7638)"
+     },
+     {
+      "content": ".",
+      "span": {
+       "offset": 688,
+       "length": 1
+      },
+      "confidence": 0.962,
+      "source": "D(1,7.3432,4.593,7.3835,4.593,7.3835,4.7609,7.3432,4.7611)"
+     },
+     {
+      "content": "Page",
+      "span": {
+       "offset": 708,
+       "length": 4
+      },
+      "confidence": 0.988,
+      "source": "D(1,7.1345,10.3984,7.4012,10.3984,7.4012,10.5273,7.1345,10.5273)"
+     },
+     {
+      "content": "1",
+      "span": {
+       "offset": 713,
+       "length": 1
+      },
+      "confidence": 0.981,
+      "source": "D(1,7.4361,10.3984,7.4956,10.3984,7.4956,10.5273,7.4361,10.5273)"
+     }
+    ],
+    "lines": [
+     {
+      "content": "Maple & Stone Facilities",
+      "source": "D(1,2.8115,1.1229,5.6777,1.1185,5.6777,1.3867,2.8119,1.3911)",
+      "span": {
+       "offset": 2,
+       "length": 24
+      }
+     },
+     {
+      "content": "Bill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington",
+      "source": "D(1,1.0739,1.4789,5.2005,1.48,5.2004,1.655,1.0739,1.6539)",
+      "span": {
+       "offset": 28,
+       "length": 65
+      }
+     },
+     {
+      "content": "Our reference",
+      "source": "D(1,1.16,1.8683,2.0295,1.8683,2.0295,2.0108,1.16,2.0108)",
+      "span": {
+       "offset": 113,
+       "length": 13
+      }
+     },
+     {
+      "content": "INV-16057",
+      "source": "D(1,2.1765,1.8679,2.8555,1.8659,2.8555,2.0089,2.1769,2.0109)",
+      "span": {
+       "offset": 136,
+       "length": 9
+      }
+     },
+     {
+      "content": "Date",
+      "source": "D(1,1.158,2.1161,1.462,2.1161,1.462,2.256,1.158,2.256)",
+      "span": {
+       "offset": 166,
+       "length": 4
+      }
+     },
+     {
+      "content": "July 6, 2026",
+      "source": "D(1,2.1783,2.1133,2.9405,2.1103,2.9412,2.2728,2.179,2.2758)",
+      "span": {
+       "offset": 180,
+       "length": 12
+      }
+     },
+     {
+      "content": "Due",
+      "source": "D(1,1.1567,2.3665,1.4236,2.3641,1.4248,2.5044,1.158,2.5068)",
+      "span": {
+       "offset": 213,
+       "length": 3
+      }
+     },
+     {
+      "content": "August 5, 2026",
+      "source": "D(1,2.1748,2.363,3.1294,2.3567,3.1305,2.5204,2.1748,2.5268)",
+      "span": {
+       "offset": 226,
+       "length": 14
+      }
+     },
+     {
+      "content": "Description",
+      "source": "D(1,1.1974,2.8309,1.904,2.8309,1.904,2.9917,1.1974,2.9917)",
+      "span": {
+       "offset": 280,
+       "length": 11
+      }
+     },
+     {
+      "content": "Amount",
+      "source": "D(1,6.7942,2.8386,7.3005,2.8386,7.3005,2.981,6.7942,2.981)",
+      "span": {
+       "offset": 301,
+       "length": 6
+      }
+     },
+     {
+      "content": "Project management",
+      "source": "D(1,1.1963,3.0858,2.5006,3.0858,2.5006,3.2546,1.1964,3.2546)",
+      "span": {
+       "offset": 328,
+       "length": 18
+      }
+     },
+     {
+      "content": "£1,171.32",
+      "source": "D(1,6.6531,3.0847,7.2967,3.086,7.2964,3.237,6.6528,3.2358)",
+      "span": {
+       "offset": 356,
+       "length": 9
+      }
+     },
+     {
+      "content": "Security assessment",
+      "source": "D(1,1.1953,3.3329,2.501,3.3362,2.5006,3.5042,1.1953,3.5008)",
+      "span": {
+       "offset": 386,
+       "length": 19
+      }
+     },
+     {
+      "content": "£1,051.93",
+      "source": "D(1,6.6531,3.3347,7.2922,3.3347,7.2922,3.4854,6.6531,3.4854)",
+      "span": {
+       "offset": 415,
+       "length": 9
+      }
+     },
+     {
+      "content": "Subtotal",
+      "source": "D(1,1.1974,3.5853,1.7266,3.5853,1.7266,3.7371,1.1974,3.7371)",
+      "span": {
+       "offset": 445,
+       "length": 8
+      }
+     },
+     {
+      "content": "£2,223.25",
+      "source": "D(1,6.6529,3.5853,7.2964,3.5847,7.2965,3.738,6.6531,3.7386)",
+      "span": {
+       "offset": 463,
+       "length": 9
+      }
+     },
+     {
+      "content": "Tax (20%)",
+      "source": "D(1,1.1964,3.8333,1.8563,3.8333,1.8563,4.0055,1.1963,4.0055)",
+      "span": {
+       "offset": 493,
+       "length": 9
+      }
+     },
+     {
+      "content": "£444.65",
+      "source": "D(1,6.7693,3.8379,7.3006,3.838,7.3005,3.9801,6.7693,3.98)",
+      "span": {
+       "offset": 512,
+       "length": 7
+      }
+     },
+     {
+      "content": "Balance due",
+      "source": "D(1,1.1974,4.0807,1.9843,4.0826,1.9839,4.2353,1.197,4.2334)",
+      "span": {
+       "offset": 540,
+       "length": 11
+      }
+     },
+     {
+      "content": "£2,667.90",
+      "source": "D(1,6.6531,4.082,7.2922,4.082,7.2922,4.2324,6.6531,4.2324)",
+      "span": {
+       "offset": 561,
+       "length": 9
+      }
+     },
+     {
+      "content": "Questions about this bill? Contact Marcus Oyelaran, marcus.oyelaran@example.com, (302) 555-0170.",
+      "source": "D(1,1.0698,4.5923,7.3836,4.593,7.3835,4.7711,1.0697,4.7705)",
+      "span": {
+       "offset": 593,
+       "length": 96
+      }
+     },
+     {
+      "content": "Page 1",
+      "source": "D(1,7.1345,10.3984,7.4956,10.3984,7.4956,10.5273,7.1345,10.5273)",
+      "span": {
+       "offset": 708,
+       "length": 6
+      }
+     }
+    ]
+   }
+  ],
+  "paragraphs": [
+   {
+    "role": "title",
+    "content": "Maple & Stone Facilities",
+    "source": "D(1,2.8115,1.1229,5.6777,1.1185,5.6781,1.3867,2.8119,1.3911)",
+    "span": {
+     "offset": 0,
+     "length": 26
+    }
+   },
+   {
+    "content": "Bill to: NovaPay, Accounts Payable, 200 Harbor Street, Wilmington",
+    "source": "D(1,1.0739,1.4789,5.2005,1.48,5.2004,1.655,1.0739,1.6539)",
+    "span": {
+     "offset": 28,
+     "length": 65
+    }
+   },
+   {
+    "content": "Our reference",
+    "source": "D(1,1.16,1.8682,2.0296,1.8687,2.0295,2.0111,1.1599,2.0106)",
+    "span": {
+     "offset": 113,
+     "length": 13
+    }
+   },
+   {
+    "content": "INV-16057",
+    "source": "D(1,2.1767,1.8669,2.8555,1.8659,2.8557,2.009,2.1769,2.01)",
+    "span": {
+     "offset": 136,
+     "length": 9
+    }
+   },
+   {
+    "content": "Date",
+    "source": "D(1,1.158,2.1161,1.462,2.1161,1.462,2.2558,1.158,2.2558)",
+    "span": {
+     "offset": 166,
+     "length": 4
+    }
+   },
+   {
+    "content": "July 6, 2026",
+    "source": "D(1,2.1785,2.113,2.9405,2.1109,2.941,2.2737,2.179,2.2758)",
+    "span": {
+     "offset": 180,
+     "length": 12
+    }
+   },
+   {
+    "content": "Due",
+    "source": "D(1,1.1567,2.3671,1.4236,2.3647,1.4249,2.5044,1.158,2.5069)",
+    "span": {
+     "offset": 213,
+     "length": 3
+    }
+   },
+   {
+    "content": "August 5, 2026",
+    "source": "D(1,2.1736,2.363,3.1294,2.3561,3.1306,2.52,2.1748,2.5269)",
+    "span": {
+     "offset": 226,
+     "length": 14
+    }
+   },
+   {
+    "content": "Description",
+    "source": "D(1,1.1974,2.8309,1.9043,2.8323,1.904,2.9931,1.1971,2.9917)",
+    "span": {
+     "offset": 280,
+     "length": 11
+    }
+   },
+   {
+    "content": "Amount",
+    "source": "D(1,6.7942,2.8386,7.3005,2.8386,7.3005,2.981,6.7942,2.981)",
+    "span": {
+     "offset": 301,
+     "length": 6
+    }
+   },
+   {
+    "content": "Project management",
+    "source": "D(1,1.1964,3.079,2.5015,3.0858,2.5006,3.2595,1.1955,3.2527)",
+    "span": {
+     "offset": 328,
+     "length": 18
+    }
+   },
+   {
+    "content": "£1,171.32",
+    "source": "D(1,6.6531,3.0848,7.2968,3.0863,7.2964,3.2374,6.6527,3.2358)",
+    "span": {
+     "offset": 356,
+     "length": 9
+    }
+   },
+   {
+    "content": "Security assessment",
+    "source": "D(1,1.1953,3.3292,2.5015,3.3362,2.5006,3.5061,1.1944,3.4991)",
+    "span": {
+     "offset": 386,
+     "length": 19
+    }
+   },
+   {
+    "content": "£1,051.93",
+    "source": "D(1,6.6531,3.3347,7.2925,3.3358,7.2922,3.4865,6.6528,3.4854)",
+    "span": {
+     "offset": 415,
+     "length": 9
+    }
+   },
+   {
+    "content": "Subtotal",
+    "source": "D(1,1.1974,3.585,1.7266,3.5853,1.7266,3.7357,1.1973,3.7354)",
+    "span": {
+     "offset": 445,
+     "length": 8
+    }
+   },
+   {
+    "content": "£2,223.25",
+    "source": "D(1,6.6532,3.5766,7.2983,3.5847,7.2963,3.7438,6.6512,3.7357)",
+    "span": {
+     "offset": 463,
+     "length": 9
+    }
+   },
+   {
+    "content": "Tax (20%)",
+    "source": "D(1,1.1964,3.833,1.8564,3.8336,1.8563,4.0057,1.1962,4.005)",
+    "span": {
+     "offset": 493,
+     "length": 9
+    }
+   },
+   {
+    "content": "£444.65",
+    "source": "D(1,6.7694,3.8316,7.3022,3.838,7.3005,3.9843,6.7676,3.9778)",
+    "span": {
+     "offset": 512,
+     "length": 7
+    }
+   },
+   {
+    "content": "Balance due",
+    "source": "D(1,1.1976,4.0731,1.9864,4.0864,1.9837,4.2467,1.1949,4.2334)",
+    "span": {
+     "offset": 540,
+     "length": 11
+    }
+   },
+   {
+    "content": "£2,667.90",
+    "source": "D(1,6.6531,4.082,7.2922,4.082,7.2922,4.2324,6.6531,4.2324)",
+    "span": {
+     "offset": 561,
+     "length": 9
+    }
+   },
+   {
+    "content": "Questions about this bill? Contact Marcus Oyelaran, marcus.oyelaran@example.com, (302) 555-0170.",
+    "source": "D(1,1.0698,4.5923,7.3836,4.593,7.3835,4.7711,1.0697,4.7705)",
+    "span": {
+     "offset": 593,
+     "length": 96
+    }
+   },
+   {
+    "role": "pageNumber",
+    "content": "Page 1",
+    "source": "D(1,7.1345,10.3984,7.4956,10.3984,7.4956,10.5273,7.1345,10.5273)",
+    "span": {
+     "offset": 691,
+     "length": 27
+    }
+   }
+  ],
+  "sections": [
+   {
+    "span": {
+     "offset": 0,
+     "length": 689
+    },
+    "elements": [
+     "/paragraphs/0",
+     "/paragraphs/1",
+     "/tables/0",
+     "/tables/1",
+     "/paragraphs/20"
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 3,
+    "columnCount": 2,
+    "cells": [
+     {
+      "kind": "rowHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Our reference",
+      "source": "D(1,1.119,1.8242,2.1291,1.8246,2.1284,2.0616,1.119,2.0612)",
+      "span": {
+       "offset": 113,
+       "length": 13
+      },
+      "elements": [
+       "/paragraphs/2"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "INV-16057",
+      "source": "D(1,2.1291,1.8246,3.1503,1.8248,3.1508,2.061,2.1284,2.0616)",
+      "span": {
+       "offset": 136,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/3"
+      ]
+     },
+     {
+      "kind": "rowHeader",
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Date",
+      "source": "D(1,1.119,2.0612,2.1284,2.0616,2.1279,2.3122,1.1191,2.3123)",
+      "span": {
+       "offset": 166,
+       "length": 4
+      },
+      "elements": [
+       "/paragraphs/4"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "July 6, 2026",
+      "source": "D(1,2.1284,2.0616,3.1508,2.061,3.1521,2.3114,2.1279,2.3122)",
+      "span": {
+       "offset": 180,
+       "length": 12
+      },
+      "elements": [
+       "/paragraphs/5"
+      ]
+     },
+     {
+      "kind": "rowHeader",
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Due",
+      "source": "D(1,1.1191,2.3123,2.1279,2.3122,2.1286,2.5532,1.1188,2.5525)",
+      "span": {
+       "offset": 213,
+       "length": 3
+      },
+      "elements": [
+       "/paragraphs/6"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "August 5, 2026",
+      "source": "D(1,2.1279,2.3122,3.1521,2.3114,3.1529,2.5517,2.1286,2.5532)",
+      "span": {
+       "offset": 226,
+       "length": 14
+      },
+      "elements": [
+       "/paragraphs/7"
+      ]
+     }
+    ],
+    "source": "D(1,1.105,1.8248,3.1211,1.8221,3.1377,2.5325,1.132,2.5338)",
+    "span": {
+     "offset": 96,
+     "length": 164
+    }
+   },
+   {
+    "rowCount": 6,
+    "columnCount": 2,
+    "cells": [
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Description",
+      "source": "D(1,1.1103,2.7693,5.704,2.7699,5.7031,3.025,1.1098,3.0237)",
+      "span": {
+       "offset": 280,
+       "length": 11
+      },
+      "elements": [
+       "/paragraphs/8"
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Amount",
+      "source": "D(1,5.704,2.7699,7.3733,2.7707,7.3733,3.0258,5.7031,3.025)",
+      "span": {
+       "offset": 301,
+       "length": 6
+      },
+      "elements": [
+       "/paragraphs/9"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Project management",
+      "source": "D(1,1.1098,3.0237,5.7031,3.025,5.7035,3.2729,1.1098,3.2731)",
+      "span": {
+       "offset": 328,
+       "length": 18
+      },
+      "elements": [
+       "/paragraphs/10"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£1,171.32",
+      "source": "D(1,5.7031,3.025,7.3733,3.0258,7.3733,3.2736,5.7035,3.2729)",
+      "span": {
+       "offset": 356,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/11"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Security assessment",
+      "source": "D(1,1.1098,3.2731,5.7035,3.2729,5.7035,3.5243,1.1098,3.5243)",
+      "span": {
+       "offset": 386,
+       "length": 19
+      },
+      "elements": [
+       "/paragraphs/12"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£1,051.93",
+      "source": "D(1,5.7035,3.2729,7.3733,3.2736,7.3736,3.525,5.7035,3.5243)",
+      "span": {
+       "offset": 415,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/13"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Subtotal",
+      "source": "D(1,1.1098,3.5243,5.7035,3.5243,5.7038,3.775,1.1099,3.7747)",
+      "span": {
+       "offset": 445,
+       "length": 8
+      },
+      "elements": [
+       "/paragraphs/14"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£2,223.25",
+      "source": "D(1,5.7035,3.5243,7.3736,3.525,7.3738,3.7756,5.7038,3.775)",
+      "span": {
+       "offset": 463,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/15"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 4,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Tax (20%)",
+      "source": "D(1,1.1099,3.7747,5.7038,3.775,5.7037,4.0237,1.1098,4.024)",
+      "span": {
+       "offset": 493,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/16"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 4,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£444.65",
+      "source": "D(1,5.7038,3.775,7.3738,3.7756,7.3743,4.0244,5.7037,4.0237)",
+      "span": {
+       "offset": 512,
+       "length": 7
+      },
+      "elements": [
+       "/paragraphs/17"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 5,
+      "columnIndex": 0,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "Balance due",
+      "source": "D(1,1.1098,4.024,5.7037,4.0237,5.7044,4.2777,1.1108,4.2773)",
+      "span": {
+       "offset": 540,
+       "length": 11
+      },
+      "elements": [
+       "/paragraphs/18"
+      ]
+     },
+     {
+      "kind": "content",
+      "rowIndex": 5,
+      "columnIndex": 1,
+      "rowSpan": 1,
+      "columnSpan": 1,
+      "content": "£2,667.90",
+      "source": "D(1,5.7037,4.0237,7.3743,4.0244,7.3747,4.2781,5.7044,4.2777)",
+      "span": {
+       "offset": 561,
+       "length": 9
+      },
+      "elements": [
+       "/paragraphs/19"
+      ]
+     }
+    ],
+    "source": "D(1,1.0957,2.7581,7.3794,2.7607,7.3794,4.2727,1.0926,4.2781)",
+    "span": {
+     "offset": 263,
+     "length": 327
+    }
+   }
+  ],
+  "analyzerId": "invoice",
+  "mimeType": "application/pdf"
+ },
+ "values": {
+  "InvoiceNumber": "INV-16057",
+  "SupplierName": "Maple & Stone Facilities",
+  "InvoiceDate": "2026-07-06",
+  "DueDate": "2026-08-05",
+  "PurchaseOrder": null,
+  "TotalAmount": 2667.9,
+  "Currency": "GBP",
+  "ExpenseCategory": "professional services",
+  "LineItems": [
+   {
+    "Description": "Project management",
+    "Amount": 1171.32
+   },
+   {
+    "Description": "Security assessment",
+    "Amount": 1051.93
+   }
+  ]
+ },
+ "review": [
+  "ExpenseCategory"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "description": "Merchant services agreements",
+  "baseAnalyzerId": "prebuilt-document",
+  "models": { "completion": "gpt-5.2", "embedding": "text-embedding-3-large" },
+  "config": { "returnDetails": true, "estimateFieldSourceAndConfidence": true },
+  "fieldSchema": {
+    "name": "MerchantAgreement",
+    "fields": {
+      "AgreementNumber": { "type": "string", "method": "extract", "description": "Reference number of the agreement" },
+      "MerchantName": { "type": "string", "method": "extract", "description": "Legal name of the merchant, not NovaPay" },
+      "EffectiveDate": { "type": "date", "method": "extract", "description": "Date the agreement takes effect, not the date it was signed" },
+      "TermMonths": { "type": "integer", "method": "extract", "description": "Length of the initial term in months" },
+      "ProcessingFeePercent": { "type": "string", "method": "extract", "description": "Processing fee charged on each transaction, exactly as written, such as 2.9%" },
+      "RollingReservePercent": { "type": "string", "method": "extract", "description": "Rolling reserve, exactly as written, such as 5%. Leave empty if the agreement has no reserve." },
+      "TerminationNoticeDays": { "type": "integer", "method": "extract", "description": "Days of written notice needed to end the agreement" },
+      "GoverningLaw": { "type": "string", "method": "extract", "description": "State or country whose law governs the agreement, name only" },
+      "AutoRenewal": { "type": "string", "method": "classify", "description": "Whether the agreement renews by itself at the end of the term", "enum": ["yes", "no"] },
+      "RiskSummary": { "type": "string", "method": "generate", "description": "One sentence on the terms a risk analyst should look at first" }
+    }
+  }
+}

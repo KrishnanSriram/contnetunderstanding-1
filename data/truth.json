@@ -1,0 +1,654 @@
+{
+ "invoice-01.pdf": {
+  "InvoiceNumber": "B-76244",
+  "SupplierName": "Harbor Cloud Systems",
+  "InvoiceDate": "2026-01-05",
+  "DueDate": "2026-02-04",
+  "PurchaseOrder": "PO-8002",
+  "TotalAmount": 4993.28,
+  "Currency": "USD",
+  "ExpenseCategory": "software",
+  "LineItems": [
+   {
+    "Description": "Premium support plan",
+    "Amount": 1072.84
+   },
+   {
+    "Description": "Extra user seats",
+    "Amount": 3088.23
+   }
+  ]
+ },
+ "invoice-02.pdf": {
+  "InvoiceNumber": "B-27146",
+  "SupplierName": "Lindqvist Office Interiors",
+  "InvoiceDate": "2026-01-18",
+  "DueDate": "2026-02-17",
+  "PurchaseOrder": "PO-9219",
+  "TotalAmount": 5193.22,
+  "Currency": "EUR",
+  "ExpenseCategory": "hardware",
+  "LineItems": [
+   {
+    "Description": "Barcode scanner",
+    "Amount": 4001.35
+   },
+   {
+    "Description": "Network switch, 48 port",
+    "Amount": 326.33
+   }
+  ]
+ },
+ "invoice-03.pdf": {
+  "InvoiceNumber": "INV-81511",
+  "SupplierName": "Brightwater Legal LLP",
+  "InvoiceDate": "2026-01-31",
+  "DueDate": "2026-03-02",
+  "PurchaseOrder": "PO-4295",
+  "TotalAmount": 10248.46,
+  "Currency": "GBP",
+  "ExpenseCategory": "professional services",
+  "LineItems": [
+   {
+    "Description": "Project management",
+    "Amount": 643.57
+   },
+   {
+    "Description": "Security assessment",
+    "Amount": 4542.84
+   },
+   {
+    "Description": "Contract review",
+    "Amount": 3353.97
+   }
+  ]
+ },
+ "invoice-04.pdf": {
+  "InvoiceNumber": "INV-56898",
+  "SupplierName": "Kestrel Networks",
+  "InvoiceDate": "2026-02-13",
+  "DueDate": "2026-03-15",
+  "PurchaseOrder": "PO-5720",
+  "TotalAmount": 2570.8,
+  "Currency": "USD",
+  "ExpenseCategory": "facilities",
+  "LineItems": [
+   {
+    "Description": "Meeting room chairs",
+    "Amount": 315.76
+   },
+   {
+    "Description": "Office cleaning, monthly",
+    "Amount": 1826.57
+   }
+  ]
+ },
+ "invoice-05.pdf": {
+  "InvoiceNumber": "INV-31299",
+  "SupplierName": "Maple & Stone Facilities",
+  "InvoiceDate": "2026-02-26",
+  "DueDate": "2026-03-28",
+  "PurchaseOrder": null,
+  "TotalAmount": 9966.14,
+  "Currency": "EUR",
+  "ExpenseCategory": "software",
+  "LineItems": [
+   {
+    "Description": "Extra user seats",
+    "Amount": 4677.56
+   },
+   {
+    "Description": "Premium support plan",
+    "Amount": 3627.56
+   }
+  ]
+ },
+ "invoice-06.pdf": {
+  "InvoiceNumber": "HX-42527",
+  "SupplierName": "Orchid Data Labs",
+  "InvoiceDate": "2026-03-11",
+  "DueDate": "2026-04-10",
+  "PurchaseOrder": "PO-6185",
+  "TotalAmount": 6994.07,
+  "Currency": "GBP",
+  "ExpenseCategory": "hardware",
+  "LineItems": [
+   {
+    "Description": "Laptop, 14 inch",
+    "Amount": 3781.57
+   },
+   {
+    "Description": "Network switch, 48 port",
+    "Amount": 2046.82
+   }
+  ]
+ },
+ "invoice-07.pdf": {
+  "InvoiceNumber": "B-55830",
+  "SupplierName": "Tallgrass Consulting",
+  "InvoiceDate": "2026-03-24",
+  "DueDate": "2026-04-23",
+  "PurchaseOrder": "PO-6500",
+  "TotalAmount": 6359.05,
+  "Currency": "USD",
+  "ExpenseCategory": "professional services",
+  "LineItems": [
+   {
+    "Description": "Security assessment",
+    "Amount": 4138.22
+   },
+   {
+    "Description": "Contract review",
+    "Amount": 1160.99
+   }
+  ]
+ },
+ "invoice-08.pdf": {
+  "InvoiceNumber": "INV-46585",
+  "SupplierName": "Ironbridge Hardware",
+  "InvoiceDate": "2026-04-06",
+  "DueDate": "2026-05-06",
+  "PurchaseOrder": "PO-6876",
+  "TotalAmount": 4090.42,
+  "Currency": "EUR",
+  "ExpenseCategory": "facilities",
+  "LineItems": [
+   {
+    "Description": "Air conditioning service",
+    "Amount": 1984.82
+   },
+   {
+    "Description": "Office cleaning, monthly",
+    "Amount": 1423.86
+   }
+  ]
+ },
+ "invoice-09.pdf": {
+  "InvoiceNumber": "INV-88193",
+  "SupplierName": "Silverline Software",
+  "InvoiceDate": "2026-04-19",
+  "DueDate": "2026-05-19",
+  "PurchaseOrder": "PO-7559",
+  "TotalAmount": 8331.29,
+  "Currency": "GBP",
+  "ExpenseCategory": "software",
+  "LineItems": [
+   {
+    "Description": "Annual platform licence",
+    "Amount": 955.7
+   },
+   {
+    "Description": "Premium support plan",
+    "Amount": 4624.66
+   },
+   {
+    "Description": "Extra user seats",
+    "Amount": 1362.38
+   }
+  ]
+ },
+ "invoice-10.pdf": {
+  "InvoiceNumber": "B-10221",
+  "SupplierName": "Copperfield Security",
+  "InvoiceDate": "2026-05-02",
+  "DueDate": "2026-06-01",
+  "PurchaseOrder": null,
+  "TotalAmount": 6800.38,
+  "Currency": "USD",
+  "ExpenseCategory": "hardware",
+  "LineItems": [
+   {
+    "Description": "Barcode scanner",
+    "Amount": 4329.68
+   },
+   {
+    "Description": "Laptop, 14 inch",
+    "Amount": 1009.57
+   },
+   {
+    "Description": "Network switch, 48 port",
+    "Amount": 327.73
+   }
+  ]
+ },
+ "invoice-11.pdf": {
+  "InvoiceNumber": "HX-50538",
+  "SupplierName": "Harbor Cloud Systems",
+  "InvoiceDate": "2026-05-15",
+  "DueDate": "2026-06-14",
+  "PurchaseOrder": "PO-9463",
+  "TotalAmount": 9912.14,
+  "Currency": "EUR",
+  "ExpenseCategory": "professional services",
+  "LineItems": [
+   {
+    "Description": "Contract review",
+    "Amount": 3224.65
+   },
+   {
+    "Description": "Security assessment",
+    "Amount": 703.25
+   },
+   {
+    "Description": "Project management",
+    "Amount": 4332.22
+   }
+  ]
+ },
+ "invoice-12.pdf": {
+  "InvoiceNumber": "HX-32810",
+  "SupplierName": "Lindqvist Office Interiors",
+  "InvoiceDate": "2026-05-28",
+  "DueDate": "2026-06-27",
+  "PurchaseOrder": "PO-9042",
+  "TotalAmount": 7372.9,
+  "Currency": "GBP",
+  "ExpenseCategory": "facilities",
+  "LineItems": [
+   {
+    "Description": "Air conditioning service",
+    "Amount": 1017.81
+   },
+   {
+    "Description": "Meeting room chairs",
+    "Amount": 3231.87
+   },
+   {
+    "Description": "Office cleaning, monthly",
+    "Amount": 1894.4
+   }
+  ]
+ },
+ "invoice-13.pdf": {
+  "InvoiceNumber": "HX-95813",
+  "SupplierName": "Brightwater Legal LLP",
+  "InvoiceDate": "2026-06-10",
+  "DueDate": "2026-07-10",
+  "PurchaseOrder": "PO-6639",
+  "TotalAmount": 5881.2,
+  "Currency": "USD",
+  "ExpenseCategory": "software",
+  "LineItems": [
+   {
+    "Description": "Extra user seats",
+    "Amount": 1103.65
+   },
+   {
+    "Description": "Premium support plan",
+    "Amount": 3797.35
+   }
+  ]
+ },
+ "invoice-14.pdf": {
+  "InvoiceNumber": "HX-21114",
+  "SupplierName": "Kestrel Networks",
+  "InvoiceDate": "2026-06-23",
+  "DueDate": "2026-07-23",
+  "PurchaseOrder": "PO-6324",
+  "TotalAmount": 14413.19,
+  "Currency": "EUR",
+  "ExpenseCategory": "hardware",
+  "LineItems": [
+   {
+    "Description": "Barcode scanner",
+    "Amount": 3834.68
+   },
+   {
+    "Description": "Laptop, 14 inch",
+    "Amount": 4612.01
+   },
+   {
+    "Description": "Network switch, 48 port",
+    "Amount": 3564.3
+   }
+  ]
+ },
+ "invoice-15.pdf": {
+  "InvoiceNumber": "INV-16057",
+  "SupplierName": "Maple & Stone Facilities",
+  "InvoiceDate": "2026-07-06",
+  "DueDate": "2026-08-05",
+  "PurchaseOrder": null,
+  "TotalAmount": 2667.9,
+  "Currency": "GBP",
+  "ExpenseCategory": "professional services",
+  "LineItems": [
+   {
+    "Description": "Project management",
+    "Amount": 1171.32
+   },
+   {
+    "Description": "Security assessment",
+    "Amount": 1051.93
+   }
+  ]
+ },
+ "invoice-16.pdf": {
+  "InvoiceNumber": "HX-60328",
+  "SupplierName": "Orchid Data Labs",
+  "InvoiceDate": "2026-07-19",
+  "DueDate": "2026-08-18",
+  "PurchaseOrder": "PO-8049",
+  "TotalAmount": 8497.51,
+  "Currency": "USD",
+  "ExpenseCategory": "facilities",
+  "LineItems": [
+   {
+    "Description": "Meeting room chairs",
+    "Amount": 4267.12
+   },
+   {
+    "Description": "Air conditioning service",
+    "Amount": 2814.14
+   }
+  ]
+ },
+ "invoice-17.pdf": {
+  "InvoiceNumber": "INV-65724",
+  "SupplierName": "Tallgrass Consulting",
+  "InvoiceDate": "2026-08-01",
+  "DueDate": "2026-08-31",
+  "PurchaseOrder": "PO-5792",
+  "TotalAmount": 10133.41,
+  "Currency": "EUR",
+  "ExpenseCategory": "software",
+  "LineItems": [
+   {
+    "Description": "Premium support plan",
+    "Amount": 4297.65
+   },
+   {
+    "Description": "Annual platform licence",
+    "Amount": 4146.86
+   }
+  ]
+ },
+ "invoice-18.pdf": {
+  "InvoiceNumber": "HX-88047",
+  "SupplierName": "Ironbridge Hardware",
+  "InvoiceDate": "2026-08-14",
+  "DueDate": "2026-09-13",
+  "PurchaseOrder": "PO-6599",
+  "TotalAmount": 11245.36,
+  "Currency": "GBP",
+  "ExpenseCategory": "hardware",
+  "LineItems": [
+   {
+    "Description": "Laptop, 14 inch",
+    "Amount": 2256.24
+   },
+   {
+    "Description": "Barcode scanner",
+    "Amount": 3870.63
+   },
+   {
+    "Description": "Network switch, 48 port",
+    "Amount": 3244.26
+   }
+  ]
+ },
+ "invoice-19.pdf": {
+  "InvoiceNumber": "INV-93579",
+  "SupplierName": "Silverline Software",
+  "InvoiceDate": "2026-08-27",
+  "DueDate": "2026-09-26",
+  "PurchaseOrder": "PO-6271",
+  "TotalAmount": 8729.77,
+  "Currency": "USD",
+  "ExpenseCategory": "professional services",
+  "LineItems": [
+   {
+    "Description": "Project management",
+    "Amount": 3600.31
+   },
+   {
+    "Description": "Security assessment",
+    "Amount": 2341.48
+   },
+   {
+    "Description": "Contract review",
+    "Amount": 1333.02
+   }
+  ]
+ },
+ "invoice-20.pdf": {
+  "InvoiceNumber": "B-54020",
+  "SupplierName": "Copperfield Security",
+  "InvoiceDate": "2026-09-09",
+  "DueDate": "2026-10-09",
+  "PurchaseOrder": null,
+  "TotalAmount": 2327.8,
+  "Currency": "EUR",
+  "ExpenseCategory": "facilities",
+  "LineItems": [
+   {
+    "Description": "Meeting room chairs",
+    "Amount": 482.62
+   },
+   {
+    "Description": "Air conditioning service",
+    "Amount": 1457.21
+   }
+  ]
+ },
+ "agreement-01.pdf": {
+  "AgreementNumber": "MSA-2026-2320",
+  "MerchantName": "Bluefin Travel LLC",
+  "EffectiveDate": "2026-02-01",
+  "TermMonths": 12,
+  "ProcessingFeePercent": 1.7,
+  "RollingReservePercent": 7.5,
+  "TerminationNoticeDays": 90,
+  "GoverningLaw": "New York",
+  "AutoRenewal": "yes"
+ },
+ "agreement-02.pdf": {
+  "AgreementNumber": "MSA-2026-7678",
+  "MerchantName": "Cedar Lane Bakery LLC",
+  "EffectiveDate": "2026-02-12",
+  "TermMonths": 24,
+  "ProcessingFeePercent": 2.49,
+  "RollingReservePercent": 7.5,
+  "TerminationNoticeDays": 30,
+  "GoverningLaw": "New York",
+  "AutoRenewal": "no"
+ },
+ "agreement-03.pdf": {
+  "AgreementNumber": "MSA-2026-1320",
+  "MerchantName": "Northstar Tickets LLC",
+  "EffectiveDate": "2026-02-23",
+  "TermMonths": 36,
+  "ProcessingFeePercent": 2.16,
+  "RollingReservePercent": 5,
+  "TerminationNoticeDays": 60,
+  "GoverningLaw": "Texas",
+  "AutoRenewal": "no"
+ },
+ "agreement-04.pdf": {
+  "AgreementNumber": "MSA-2026-9947",
+  "MerchantName": "Velvet Thread Apparel LLC",
+  "EffectiveDate": "2026-03-06",
+  "TermMonths": 36,
+  "ProcessingFeePercent": 3.2,
+  "RollingReservePercent": null,
+  "TerminationNoticeDays": 60,
+  "GoverningLaw": "New York",
+  "AutoRenewal": "no"
+ },
+ "agreement-05.pdf": {
+  "AgreementNumber": "MSA-2026-1475",
+  "MerchantName": "Quarry Fitness LLC",
+  "EffectiveDate": "2026-03-17",
+  "TermMonths": 24,
+  "ProcessingFeePercent": 2.07,
+  "RollingReservePercent": 10,
+  "TerminationNoticeDays": 60,
+  "GoverningLaw": "New York",
+  "AutoRenewal": "no"
+ },
+ "agreement-06.pdf": {
+  "AgreementNumber": "MSA-2026-9751",
+  "MerchantName": "Lumen Electronics LLC",
+  "EffectiveDate": "2026-03-28",
+  "TermMonths": 12,
+  "ProcessingFeePercent": 3.21,
+  "RollingReservePercent": 10,
+  "TerminationNoticeDays": 90,
+  "GoverningLaw": "Delaware",
+  "AutoRenewal": "yes"
+ },
+ "agreement-07.pdf": {
+  "AgreementNumber": "MSA-2026-8564",
+  "MerchantName": "Pinewood Pet Supply LLC",
+  "EffectiveDate": "2026-04-08",
+  "TermMonths": 12,
+  "ProcessingFeePercent": 1.5,
+  "RollingReservePercent": 7.5,
+  "TerminationNoticeDays": 60,
+  "GoverningLaw": "New York",
+  "AutoRenewal": "no"
+ },
+ "agreement-08.pdf": {
+  "AgreementNumber": "MSA-2026-7211",
+  "MerchantName": "Atlas Car Rental LLC",
+  "EffectiveDate": "2026-04-19",
+  "TermMonths": 24,
+  "ProcessingFeePercent": 2.9,
+  "RollingReservePercent": null,
+  "TerminationNoticeDays": 60,
+  "GoverningLaw": "Texas",
+  "AutoRenewal": "yes"
+ },
+ "agreement-09.pdf": {
+  "AgreementNumber": "MSA-2026-9837",
+  "MerchantName": "Juniper Skincare LLC",
+  "EffectiveDate": "2026-04-30",
+  "TermMonths": 12,
+  "ProcessingFeePercent": 3.4,
+  "RollingReservePercent": 7.5,
+  "TerminationNoticeDays": 30,
+  "GoverningLaw": "Delaware",
+  "AutoRenewal": "yes"
+ },
+ "agreement-10.pdf": {
+  "AgreementNumber": "MSA-2026-4266",
+  "MerchantName": "Redwood Furniture LLC",
+  "EffectiveDate": "2026-05-11",
+  "TermMonths": 12,
+  "ProcessingFeePercent": 2.64,
+  "RollingReservePercent": 5,
+  "TerminationNoticeDays": 30,
+  "GoverningLaw": "California",
+  "AutoRenewal": "yes"
+ },
+ "agreement-11.pdf": {
+  "AgreementNumber": "MSA-2026-5198",
+  "MerchantName": "Bluefin Travel Holdings Inc.",
+  "EffectiveDate": "2026-05-22",
+  "TermMonths": 24,
+  "ProcessingFeePercent": 1.74,
+  "RollingReservePercent": 10,
+  "TerminationNoticeDays": 90,
+  "GoverningLaw": "Delaware",
+  "AutoRenewal": "yes"
+ },
+ "agreement-12.pdf": {
+  "AgreementNumber": "MSA-2026-1420",
+  "MerchantName": "Cedar Lane Bakery Holdings Inc.",
+  "EffectiveDate": "2026-06-02",
+  "TermMonths": 24,
+  "ProcessingFeePercent": 2.55,
+  "RollingReservePercent": null,
+  "TerminationNoticeDays": 60,
+  "GoverningLaw": "California",
+  "AutoRenewal": "yes"
+ },
+ "agreement-13.pdf": {
+  "AgreementNumber": "MSA-2026-4978",
+  "MerchantName": "Northstar Tickets Holdings Inc.",
+  "EffectiveDate": "2026-06-13",
+  "TermMonths": 12,
+  "ProcessingFeePercent": 2.79,
+  "RollingReservePercent": 7.5,
+  "TerminationNoticeDays": 90,
+  "GoverningLaw": "Delaware",
+  "AutoRenewal": "yes"
+ },
+ "agreement-14.pdf": {
+  "AgreementNumber": "MSA-2026-8018",
+  "MerchantName": "Velvet Thread Apparel Holdings Inc.",
+  "EffectiveDate": "2026-06-24",
+  "TermMonths": 36,
+  "ProcessingFeePercent": 2.14,
+  "RollingReservePercent": 10,
+  "TerminationNoticeDays": 90,
+  "GoverningLaw": "Texas",
+  "AutoRenewal": "yes"
+ },
+ "agreement-15.pdf": {
+  "AgreementNumber": "MSA-2026-2729",
+  "MerchantName": "Quarry Fitness Holdings Inc.",
+  "EffectiveDate": "2026-07-05",
+  "TermMonths": 24,
+  "ProcessingFeePercent": 3.32,
+  "RollingReservePercent": 10,
+  "TerminationNoticeDays": 60,
+  "GoverningLaw": "New York",
+  "AutoRenewal": "no"
+ },
+ "agreement-16.pdf": {
+  "AgreementNumber": "MSA-2026-9548",
+  "MerchantName": "Lumen Electronics Holdings Inc.",
+  "EffectiveDate": "2026-07-16",
+  "TermMonths": 36,
+  "ProcessingFeePercent": 1.94,
+  "RollingReservePercent": null,
+  "TerminationNoticeDays": 90,
+  "GoverningLaw": "California",
+  "AutoRenewal": "no"
+ },
+ "agreement-17.pdf": {
+  "AgreementNumber": "MSA-2026-5397",
+  "MerchantName": "Pinewood Pet Supply Holdings Inc.",
+  "EffectiveDate": "2026-07-27",
+  "TermMonths": 24,
+  "ProcessingFeePercent": 3.1,
+  "RollingReservePercent": 5,
+  "TerminationNoticeDays": 60,
+  "GoverningLaw": "California",
+  "AutoRenewal": "yes"
+ },
+ "agreement-18.pdf": {
+  "AgreementNumber": "MSA-2026-7209",
+  "MerchantName": "Atlas Car Rental Holdings Inc.",
+  "EffectiveDate": "2026-08-07",
+  "TermMonths": 24,
+  "ProcessingFeePercent": 1.46,
+  "RollingReservePercent": 7.5,
+  "TerminationNoticeDays": 30,
+  "GoverningLaw": "California",
+  "AutoRenewal": "yes"
+ },
+ "agreement-19.pdf": {
+  "AgreementNumber": "MSA-2026-6576",
+  "MerchantName": "Juniper Skincare Holdings Inc.",
+  "EffectiveDate": "2026-08-18",
+  "TermMonths": 24,
+  "ProcessingFeePercent": 3.16,
+  "RollingReservePercent": 10,
+  "TerminationNoticeDays": 60,
+  "GoverningLaw": "Delaware",
+  "AutoRenewal": "yes"
+ },
+ "agreement-20.pdf": {
+  "AgreementNumber": "MSA-2026-7658",
+  "MerchantName": "Redwood Furniture Holdings Inc.",
+  "EffectiveDate": "2026-08-29",
+  "TermMonths": 24,
+  "ProcessingFeePercent": 2.51,
+  "RollingReservePercent": null,
+  "TerminationNoticeDays": 30,
+  "GoverningLaw": "California",
+  "AutoRenewal": "no"
+ }
+}

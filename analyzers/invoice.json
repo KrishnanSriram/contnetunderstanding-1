@@ -1,0 +1,31 @@
+{
+  "description": "Supplier invoices",
+  "baseAnalyzerId": "prebuilt-document",
+  "models": { "completion": "gpt-5.2", "embedding": "text-embedding-3-large" },
+  "config": { "returnDetails": true, "estimateFieldSourceAndConfidence": true },
+  "fieldSchema": {
+    "name": "SupplierInvoice",
+    "fields": {
+      "InvoiceNumber": { "type": "string", "method": "extract", "description": "The supplier's own number for this invoice. May be labelled Invoice no, Bill number or Our reference." },
+      "SupplierName": { "type": "string", "method": "extract", "description": "Company that issued the invoice and will be paid, not the customer" },
+      "InvoiceDate": { "type": "date", "method": "extract", "description": "Date the invoice was issued" },
+      "DueDate": { "type": "date", "method": "extract", "description": "Date payment is due" },
+      "PurchaseOrder": { "type": "string", "method": "extract", "description": "Customer purchase order number, starting with PO-. Leave empty if the invoice does not show one." },
+      "TotalAmount": { "type": "number", "method": "extract", "description": "Final amount to pay, including tax" },
+      "Currency": { "type": "string", "method": "classify", "description": "Currency of the total", "enum": ["USD", "EUR", "GBP"] },
+      "ExpenseCategory": { "type": "string", "method": "classify", "description": "What was bought. Judge only by the line items and ignore the supplier's name.", "enum": ["software", "hardware", "professional services", "facilities"] },
+      "LineItems": {
+        "type": "array",
+        "method": "extract",
+        "description": "Every billed line, excluding subtotal, tax and total",
+        "items": {
+          "type": "object",
+          "properties": {
+            "Description": { "type": "string", "method": "extract", "description": "What was supplied" },
+            "Amount": { "type": "number", "method": "extract", "description": "Line amount before tax" }
+          }
+        }
+      }
+    }
+  }
+}
