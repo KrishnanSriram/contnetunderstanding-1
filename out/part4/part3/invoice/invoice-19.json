@@ -1,0 +1,11 @@
+{
+ "file": "invoice-19.pdf",
+ "decision": "PASS",
+ "reasons": [],
+ "personal_data": {
+  "Address": 1,
+  "Person": 1,
+  "Email": 1,
+  "PhoneNumber": 1
+ }
+}

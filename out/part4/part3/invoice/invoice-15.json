@@ -1,0 +1,13 @@
+{
+ "file": "invoice-15.pdf",
+ "decision": "REVIEW",
+ "reasons": [
+  "low confidence: ExpenseCategory"
+ ],
+ "personal_data": {
+  "Address": 1,
+  "Person": 1,
+  "Email": 1,
+  "PhoneNumber": 1
+ }
+}

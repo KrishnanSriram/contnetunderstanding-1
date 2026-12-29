@@ -1,0 +1,11 @@
+{
+ "file": "onboarding-review.pdf",
+ "decision": "PASS",
+ "reasons": [],
+ "personal_data": {
+  "Person": 2,
+  "Email": 1,
+  "PhoneNumber": 1,
+  "USDriversLicenseNumber": 16
+ }
+}
